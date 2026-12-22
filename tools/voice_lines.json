@@ -144,8 +144,8 @@
   "region": "village"
  },
  {
-  "key": "제 이름은 남이에요.",
-  "text": "제 이름은 남이에요.",
+  "key": "제 이름은 호앙이에요.",
+  "text": "제 이름은 호앙이에요.",
   "who": "",
   "region": "village"
  },
@@ -162,8 +162,8 @@
   "region": "village"
  },
  {
-  "key": "minjun|아, 남 씨! 어느 나라 사람이에요?",
-  "text": "아, 남 씨! 어느 나라 사람이에요?",
+  "key": "minjun|아, 호앙 씨! 어느 나라 사람이에요?",
+  "text": "아, 호앙 씨! 어느 나라 사람이에요?",
   "who": "minjun",
   "region": "village"
  },
@@ -204,8 +204,8 @@
   "region": "village"
  },
  {
-  "key": "minjun|만나서 반갑습니다, 남 씨!",
-  "text": "만나서 반갑습니다, 남 씨!",
+  "key": "minjun|만나서 반갑습니다, 호앙 씨!",
+  "text": "만나서 반갑습니다, 호앙 씨!",
   "who": "minjun",
   "region": "village"
  },
@@ -228,8 +228,8 @@
   "region": "village"
  },
  {
-  "key": "안녕하세요! 저는 남이에요.",
-  "text": "안녕하세요! 저는 남이에요.",
+  "key": "안녕하세요! 저는 호앙이에요.",
+  "text": "안녕하세요! 저는 호앙이에요.",
   "who": "",
   "region": "village"
  },
@@ -342,8 +342,8 @@
   "region": "village"
  },
  {
-  "key": "ajumma|여기가 남 씨 방이에요.",
-  "text": "여기가 남 씨 방이에요.",
+  "key": "ajumma|여기가 호앙 씨 방이에요.",
+  "text": "여기가 호앙 씨 방이에요.",
   "who": "ajumma",
   "region": "village"
  },
@@ -354,8 +354,8 @@
   "region": "village"
  },
  {
-  "key": "여기가 남 씨 방이에요.",
-  "text": "여기가 남 씨 방이에요.",
+  "key": "여기가 호앙 씨 방이에요.",
+  "text": "여기가 호앙 씨 방이에요.",
   "who": "",
   "region": "village"
  },
@@ -1014,14 +1014,14 @@
   "region": "school"
  },
  {
-  "key": "junho|학교에 어떻게 가요?",
-  "text": "학교에 어떻게 가요?",
+  "key": "junho|어떻게 해 드릴까요?",
+  "text": "어떻게 해 드릴까요?",
   "who": "junho",
   "region": "school"
  },
  {
-  "key": "학교에 어떻게 가요?",
-  "text": "학교에 어떻게 가요?",
+  "key": "어떻게 해 드릴까요?",
+  "text": "어떻게 해 드릴까요?",
   "who": "",
   "region": "school"
  },
@@ -1608,8 +1608,8 @@
   "region": "beach"
  },
  {
-  "key": "park|네, 남 씨. 여기 열쇠 있어요.",
-  "text": "네, 남 씨. 여기 열쇠 있어요.",
+  "key": "park|네, 호앙 씨. 여기 열쇠 있어요.",
+  "text": "네, 호앙 씨. 여기 열쇠 있어요.",
   "who": "park",
   "region": "beach"
  },
@@ -3744,6 +3744,654 @@
   "region": "jeju"
  },
  {
+  "key": "jang|어서 오세요. 신촌 부동산이에요. 뭘 찾으세요?",
+  "text": "어서 오세요. 신촌 부동산이에요. 뭘 찾으세요?",
+  "who": "jang",
+  "region": "campus"
+ },
+ {
+  "key": "원룸을 찾고 있어요.",
+  "text": "원룸을 찾고 있어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "원룸이에요.",
+  "text": "원룸이에요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "원룸을 찾았어요.",
+  "text": "원룸을 찾았어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "jang|지금 방은 어때요?",
+  "text": "지금 방은 어때요?",
+  "who": "jang",
+  "region": "campus"
+ },
+ {
+  "key": "지금 사는 방은 너무 좁아요.",
+  "text": "지금 사는 방은 너무 좁아요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "지금 살는 방은 너무 좁아요.",
+  "text": "지금 살는 방은 너무 좁아요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "지금 방은 너무 넓어요.",
+  "text": "지금 방은 너무 넓어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "jang|그럼 이 방을 보세요. 학교에서 가까워요.",
+  "text": "그럼 이 방을 보세요. 학교에서 가까워요.",
+  "who": "jang",
+  "region": "campus"
+ },
+ {
+  "key": "jang|세탁기하고 냉장고, 에어컨이 다 있어요. 창문도 커요.",
+  "text": "세탁기하고 냉장고, 에어컨이 다 있어요. 창문도 커요.",
+  "who": "jang",
+  "region": "campus"
+ },
+ {
+  "key": "창문이 커서 방이 밝겠어요.",
+  "text": "창문이 커서 방이 밝겠어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "창문이 커서 방이 밝았어요.",
+  "text": "창문이 커서 방이 밝았어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "창문이 커서 방이 어두워요.",
+  "text": "창문이 커서 방이 어두워요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "월세가 얼마예요?",
+  "text": "월세가 얼마예요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "월세예요.",
+  "text": "월세예요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "jang|보증금은 오백만 원이고 월세는 오십만 원이에요.",
+  "text": "보증금은 오백만 원이고 월세는 오십만 원이에요.",
+  "who": "jang",
+  "region": "campus"
+ },
+ {
+  "key": "언제 이사할 수 있어요?",
+  "text": "언제 이사할 수 있어요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "언제 이사했어요?",
+  "text": "언제 이사했어요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "이사해요.",
+  "text": "이사해요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "jang|이번 주말부터 괜찮아요.",
+  "text": "이번 주말부터 괜찮아요.",
+  "who": "jang",
+  "region": "campus"
+ },
+ {
+  "key": "이번 주말에 이사할게요.",
+  "text": "이번 주말에 이사할게요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "이번 주말에 이사했어요.",
+  "text": "이번 주말에 이사했어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "월세는 사십오만 원이에요. 보증금은 삼백만 원이에요.",
+  "text": "월세는 사십오만 원이에요. 보증금은 삼백만 원이에요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "jang|계약서는 내일 같이 써요.",
+  "text": "계약서는 내일 같이 써요.",
+  "who": "jang",
+  "region": "campus"
+ },
+ {
+  "key": "네, 내일 다시 올게요. 감사합니다.",
+  "text": "네, 내일 다시 올게요. 감사합니다.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "계약서예요.",
+  "text": "계약서예요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "yuri|어서 오세요! 무엇을 도와 드릴까요?",
+  "text": "어서 오세요! 무엇을 도와 드릴까요?",
+  "who": "yuri",
+  "region": "campus"
+ },
+ {
+  "key": "배터리가 없어요.",
+  "text": "배터리가 없어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "배터리예요.",
+  "text": "배터리예요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "배터리가 많아요.",
+  "text": "배터리가 많아요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "여기에서 충전해도 돼요?",
+  "text": "여기에서 충전해도 돼요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "충전해 봤어요.",
+  "text": "충전해 봤어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "충전하지 마세요.",
+  "text": "충전하지 마세요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "yuri|네, 여기 있어요. 잠깐만요.",
+  "text": "네, 여기 있어요. 잠깐만요.",
+  "who": "yuri",
+  "region": "campus"
+ },
+ {
+  "key": "yuri|휴대폰이 좀 오래됐네요.",
+  "text": "휴대폰이 좀 오래됐네요.",
+  "who": "yuri",
+  "region": "campus"
+ },
+ {
+  "key": "새 휴대폰을 사려고 해요.",
+  "text": "새 휴대폰을 사려고 해요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "새 휴대폰을 샀어요.",
+  "text": "새 휴대폰을 샀어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "새 휴대폰을 사려고 있어요.",
+  "text": "새 휴대폰을 사려고 있어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "yuri|이 휴대폰은 사진이 정말 예뻐요. 배터리도 오래가요.",
+  "text": "이 휴대폰은 사진이 정말 예뻐요. 배터리도 오래가요.",
+  "who": "yuri",
+  "region": "campus"
+ },
+ {
+  "key": "이걸로 할게요. 얼마예요?",
+  "text": "이걸로 할게요. 얼마예요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "사진이에요.",
+  "text": "사진이에요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "yuri|전화번호가 어떻게 돼요?",
+  "text": "전화번호가 어떻게 돼요?",
+  "who": "yuri",
+  "region": "campus"
+ },
+ {
+  "key": "전화번호가 어떻게 돼요?",
+  "text": "전화번호가 어떻게 돼요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "공일공의 일이삼사의 오육칠팔이에요.",
+  "text": "공일공의 일이삼사의 오육칠팔이에요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "제 전화번호예요.",
+  "text": "제 전화번호예요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "yuri|감사합니다. 지금 다른 손님이 있으니까 잠깐만 기다려 주세요.",
+  "text": "감사합니다. 지금 다른 손님이 있으니까 잠깐만 기다려 주세요.",
+  "who": "yuri",
+  "region": "campus"
+ },
+ {
+  "key": "yuri|어? 손님 휴대폰이 울려요. 전화 받으세요.",
+  "text": "어? 손님 휴대폰이 울려요. 전화 받으세요.",
+  "who": "yuri",
+  "region": "campus"
+ },
+ {
+  "key": "여보세요",
+  "text": "여보세요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "지금 바쁘니까 나중에 연락할게요.",
+  "text": "지금 바쁘니까 나중에 연락할게요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "지금 바쁘니까 나중에 연락했어요.",
+  "text": "지금 바쁘니까 나중에 연락했어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "지금 통화 중이에요.",
+  "text": "지금 통화 중이에요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "yuri|다 됐어요. 새 휴대폰이에요. 배터리도 백 퍼센트예요.",
+  "text": "다 됐어요. 새 휴대폰이에요. 배터리도 백 퍼센트예요.",
+  "who": "yuri",
+  "region": "campus"
+ },
+ {
+  "key": "제 전화번호는 공일공의 이삼사오의 육칠팔구예요.",
+  "text": "제 전화번호는 공일공의 이삼사오의 육칠팔구예요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "yuri|휴대폰에 문제가 있으면 연락하세요.",
+  "text": "휴대폰에 문제가 있으면 연락하세요.",
+  "who": "yuri",
+  "region": "campus"
+ },
+ {
+  "key": "네, 감사합니다. 안녕히 계세요.",
+  "text": "네, 감사합니다. 안녕히 계세요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "네, 연락했어요.",
+  "text": "네, 연락했어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "song|안녕하세요. 저는 이 도서관 사서예요.",
+  "text": "안녕하세요. 저는 이 도서관 사서예요.",
+  "who": "song",
+  "region": "campus"
+ },
+ {
+  "key": "song|도서관에서는 조용히 하세요.",
+  "text": "도서관에서는 조용히 하세요.",
+  "who": "song",
+  "region": "campus"
+ },
+ {
+  "key": "도서관에서는 조용히 하세요.",
+  "text": "도서관에서는 조용히 하세요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "네, 조용히 할게요.",
+  "text": "네, 조용히 할게요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "네, 시끄러워요.",
+  "text": "네, 시끄러워요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "song|책을 빌리고 싶어요? 학생증 있어요?",
+  "text": "책을 빌리고 싶어요? 학생증 있어요?",
+  "who": "song",
+  "region": "campus"
+ },
+ {
+  "key": "학생증이에요?",
+  "text": "학생증이에요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "며칠 동안 빌릴 수 있어요?",
+  "text": "며칠 동안 빌릴 수 있어요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "며칠에 빌릴 수 있어요?",
+  "text": "며칠에 빌릴 수 있어요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "며칠 동안 빌렸어요?",
+  "text": "며칠 동안 빌렸어요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "song|일주일 동안 빌릴 수 있어요.",
+  "text": "일주일 동안 빌릴 수 있어요.",
+  "who": "song",
+  "region": "campus"
+ },
+ {
+  "key": "일주일 동안 빌릴 수 있어요.",
+  "text": "일주일 동안 빌릴 수 있어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "song|일주일 후에 이 책을 반납하세요.",
+  "text": "일주일 후에 이 책을 반납하세요.",
+  "who": "song",
+  "region": "campus"
+ },
+ {
+  "key": "책은 어디에 반납해요?",
+  "text": "책은 어디에 반납해요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "책은 어디에서 빌려요?",
+  "text": "책은 어디에서 빌려요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "song|저기 입구 옆에 반납하세요.",
+  "text": "저기 입구 옆에 반납하세요.",
+  "who": "song",
+  "region": "campus"
+ },
+ {
+  "key": "song|한국 소설을 읽은 적이 있어요?",
+  "text": "한국 소설을 읽은 적이 있어요?",
+  "who": "song",
+  "region": "campus"
+ },
+ {
+  "key": "한국 소설을 읽은 적이 있어요?",
+  "text": "한국 소설을 읽은 적이 있어요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "아니요, 읽은 적이 없어요.",
+  "text": "아니요, 읽은 적이 없어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "아니요, 읽을 적이 없어요.",
+  "text": "아니요, 읽을 적이 없어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "아니요, 소설이 없어요.",
+  "text": "아니요, 소설이 없어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "song|그럼 이 소설을 읽어 보세요. 아주 재미있어요.",
+  "text": "그럼 이 소설을 읽어 보세요. 아주 재미있어요.",
+  "who": "song",
+  "region": "campus"
+ },
+ {
+  "key": "song|복사는 이 층 열람실 옆에서 할 수 있어요.",
+  "text": "복사는 이 층 열람실 옆에서 할 수 있어요.",
+  "who": "song",
+  "region": "campus"
+ },
+ {
+  "key": "저는 한국 영화를 본 적이 있어요. 하지만 한국 소설은 읽은 적이 없어요.",
+  "text": "저는 한국 영화를 본 적이 있어요. 하지만 한국 소설은 읽은 적이 없어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "song|안녕히 가세요. 다음에 또 오세요.",
+  "text": "안녕히 가세요. 다음에 또 오세요.",
+  "who": "song",
+  "region": "campus"
+ },
+ {
+  "key": "감사합니다. 안녕히 계세요.",
+  "text": "감사합니다. 안녕히 계세요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "안녕히 가세요.",
+  "text": "안녕히 가세요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "ryu|어서 오세요! 저는 미용사 류준이에요.",
+  "text": "어서 오세요! 저는 미용사 류준이에요.",
+  "who": "ryu",
+  "region": "campus"
+ },
+ {
+  "key": "ryu|어떻게 해 드릴까요?",
+  "text": "어떻게 해 드릴까요?",
+  "who": "ryu",
+  "region": "campus"
+ },
+ {
+  "key": "짧게 잘라 주세요.",
+  "text": "짧게 잘라 주세요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "짧아 잘라 주세요.",
+  "text": "짧아 잘라 주세요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "길게 잘라 주세요.",
+  "text": "길게 잘라 주세요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "ryu|앞머리도 자를까요?",
+  "text": "앞머리도 자를까요?",
+  "who": "ryu",
+  "region": "campus"
+ },
+ {
+  "key": "앞머리는 조금만 잘라 주세요.",
+  "text": "앞머리는 조금만 잘라 주세요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "앞머리를 많이 잘랐어요.",
+  "text": "앞머리를 많이 잘랐어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "ryu|파마나 염색도 해 드릴까요?",
+  "text": "파마나 염색도 해 드릴까요?",
+  "who": "ryu",
+  "region": "campus"
+ },
+ {
+  "key": "아니요, 오늘은 커트만 할게요.",
+  "text": "아니요, 오늘은 커트만 할게요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "네, 염색이에요.",
+  "text": "네, 염색이에요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "ryu|자, 다 됐어요. 거울을 보세요.",
+  "text": "자, 다 됐어요. 거울을 보세요.",
+  "who": "ryu",
+  "region": "campus"
+ },
+ {
+  "key": "ryu|와, 정말 시원해 보여요!",
+  "text": "와, 정말 시원해 보여요!",
+  "who": "ryu",
+  "region": "campus"
+ },
+ {
+  "key": "와, 정말 시원해 보여요!",
+  "text": "와, 정말 시원해 보여요!",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "네, 마음에 들어요.",
+  "text": "네, 마음에 들어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "마음에 들었어요?",
+  "text": "마음에 들었어요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "거울이에요.",
+  "text": "거울이에요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "ryu|저는 어때요? 어제 염색했어요.",
+  "text": "저는 어때요? 어제 염색했어요.",
+  "who": "ryu",
+  "region": "campus"
+ },
+ {
+  "key": "정말 멋있어 보여요!",
+  "text": "정말 멋있어 보여요!",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "정말 멋있어 봐요!",
+  "text": "정말 멋있어 봐요!",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "정말 멋있었어요.",
+  "text": "정말 멋있었어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "와, 머리를 잘랐어요? 정말 시원해 보여요.",
+  "text": "와, 머리를 잘랐어요? 정말 시원해 보여요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "ryu|다음에 또 오세요. 짧은 머리가 정말 잘 어울려요.",
+  "text": "다음에 또 오세요. 짧은 머리가 정말 잘 어울려요.",
+  "who": "ryu",
+  "region": "campus"
+ },
+ {
+  "key": "감사합니다. 또 올게요!",
+  "text": "감사합니다. 또 올게요!",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "네, 어울렸어요.",
+  "text": "네, 어울렸어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
   "key": "네",
   "text": "네",
   "who": "",
@@ -5280,12 +5928,6 @@
   "region": "river"
  },
  {
-  "key": "여보세요",
-  "text": "여보세요",
-  "who": "",
-  "region": "river"
- },
- {
   "key": "전화해요",
   "text": "전화해요",
   "who": "",
@@ -6816,6 +7458,306 @@
   "region": "jeju"
  },
  {
+  "key": "부동산",
+  "text": "부동산",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "원룸",
+  "text": "원룸",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "월세",
+  "text": "월세",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "보증금",
+  "text": "보증금",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "밝아요",
+  "text": "밝아요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "어두워요",
+  "text": "어두워요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "좁아요",
+  "text": "좁아요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "이사해요",
+  "text": "이사해요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "세탁기",
+  "text": "세탁기",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "냉장고",
+  "text": "냉장고",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "에어컨",
+  "text": "에어컨",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "문자",
+  "text": "문자",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "전화를 걸어요",
+  "text": "전화를 걸어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "끊어요",
+  "text": "끊어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "충전해요",
+  "text": "충전해요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "배터리",
+  "text": "배터리",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "잠깐만요",
+  "text": "잠깐만요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "통화 중",
+  "text": "통화 중",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "연락해요",
+  "text": "연락해요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "나중에",
+  "text": "나중에",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "사서",
+  "text": "사서",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "조용히",
+  "text": "조용히",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "빌려요",
+  "text": "빌려요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "반납해요",
+  "text": "반납해요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "학생증",
+  "text": "학생증",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "소설",
+  "text": "소설",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "잡지",
+  "text": "잡지",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "복사해요",
+  "text": "복사해요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "열람실",
+  "text": "열람실",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "미용실",
+  "text": "미용실",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "미용사",
+  "text": "미용사",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "잘라요",
+  "text": "잘라요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "짧게",
+  "text": "짧게",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "길게",
+  "text": "길게",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "앞머리",
+  "text": "앞머리",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "파마",
+  "text": "파마",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "염색",
+  "text": "염색",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "거울",
+  "text": "거울",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "신촌",
+  "text": "신촌",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "대학교",
+  "text": "대학교",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "정문",
+  "text": "정문",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "기숙사",
+  "text": "기숙사",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "강의실",
+  "text": "강의실",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "동아리",
+  "text": "동아리",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "게시판",
+  "text": "게시판",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "학생 식당",
+  "text": "학생 식당",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "잔디밭",
+  "text": "잔디밭",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "시계탑",
+  "text": "시계탑",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "은행나무",
+  "text": "은행나무",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "다람쥐",
+  "text": "다람쥐",
+  "who": "",
+  "region": "campus"
+ },
+ {
   "key": "학생이에요",
   "text": "학생이에요",
   "who": "",
@@ -7280,6 +8222,12 @@
  {
   "key": "로",
   "text": "로",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "학교에 어떻게 가요?",
+  "text": "학교에 어떻게 가요?",
   "who": "",
   "region": "school"
  },
@@ -8856,6 +9804,318 @@
   "region": "jeju"
  },
  {
+  "key": "지금 사는 방",
+  "text": "지금 사는 방",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "학교에 가는 버스",
+  "text": "학교에 가는 버스",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "제가 좋아하는 음식",
+  "text": "제가 좋아하는 음식",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "도서관에서 공부하는 학생",
+  "text": "도서관에서 공부하는 학생",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "자주 듣는 노래",
+  "text": "자주 듣는 노래",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "웃는",
+  "text": "웃는",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "제가 사는 집",
+  "text": "제가 사는 집",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "방이 밝겠어요",
+  "text": "방이 밝겠어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "맛있겠어요",
+  "text": "맛있겠어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "내일 비가 오겠어요",
+  "text": "내일 비가 오겠어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "많이 피곤하겠어요",
+  "text": "많이 피곤하겠어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "힘들었겠어요",
+  "text": "힘들었겠어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "많이 피곤하겠어요.",
+  "text": "많이 피곤하겠어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "새 휴대폰을 사려고 해요",
+  "text": "새 휴대폰을 사려고 해요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "주말에 이사하려고 해요",
+  "text": "주말에 이사하려고 해요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "책을 읽으려고 해요",
+  "text": "책을 읽으려고 해요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "머리를 자르려고 해요",
+  "text": "머리를 자르려고 해요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "뭐 하려고 해요?",
+  "text": "뭐 하려고 해요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "가려고",
+  "text": "가려고",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "비빔밥을 먹으려고 해요.",
+  "text": "비빔밥을 먹으려고 해요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "지금 바쁘니까 나중에 연락할게요",
+  "text": "지금 바쁘니까 나중에 연락할게요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "비가 오니까 우산을 가져가세요",
+  "text": "비가 오니까 우산을 가져가세요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "도서관이니까 조용히 하세요",
+  "text": "도서관이니까 조용히 하세요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "날씨가 좋으니까 산책할까요?",
+  "text": "날씨가 좋으니까 산책할까요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "배터리가 없으니까 충전해야 해요",
+  "text": "배터리가 없으니까 충전해야 해요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "추우니까 창문을 닫으세요.",
+  "text": "추우니까 창문을 닫으세요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "없으니까",
+  "text": "없으니까",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "일주일 동안 빌릴 수 있어요",
+  "text": "일주일 동안 빌릴 수 있어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "두 시간 동안 공부했어요",
+  "text": "두 시간 동안 공부했어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "방학 동안 고향에 있었어요",
+  "text": "방학 동안 고향에 있었어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "삼 년 동안 한국에서 살았어요",
+  "text": "삼 년 동안 한국에서 살았어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "동안",
+  "text": "동안",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "삼 일 동안 서울에 있었어요.",
+  "text": "삼 일 동안 서울에 있었어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "한국 소설을 읽은 적이 있어요",
+  "text": "한국 소설을 읽은 적이 있어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "읽은 적이 없어요",
+  "text": "읽은 적이 없어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "제주도에 간 적이 있어요?",
+  "text": "제주도에 간 적이 있어요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "김치를 만든 적이 있어요",
+  "text": "김치를 만든 적이 있어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "한복을 입어 본 적이 있어요",
+  "text": "한복을 입어 본 적이 있어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "탄",
+  "text": "탄",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "냉면을 먹은 적이 있어요?",
+  "text": "냉면을 먹은 적이 있어요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "짧게 잘라 주세요",
+  "text": "짧게 잘라 주세요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "길게 해 주세요",
+  "text": "길게 해 주세요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "예쁘게 해 주세요",
+  "text": "예쁘게 해 주세요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "맛있게 드세요",
+  "text": "맛있게 드세요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "재미있게 놀았어요",
+  "text": "재미있게 놀았어요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "시원해 보여요",
+  "text": "시원해 보여요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "멋있어 보여요",
+  "text": "멋있어 보여요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "피곤해 보여요",
+  "text": "피곤해 보여요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "맛있어 보여요",
+  "text": "맛있어 보여요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "어려 보여요",
+  "text": "어려 보여요",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "피곤해 보여요.",
+  "text": "피곤해 보여요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "예뻐 보여요",
+  "text": "예뻐 보여요",
+  "who": "",
+  "region": "campus"
+ },
+ {
   "key": "학생이에요?",
   "text": "학생이에요?",
   "who": "",
@@ -8876,12 +10136,6 @@
  {
   "key": "괜찮아요.",
   "text": "괜찮아요.",
-  "who": "",
-  "region": "village"
- },
- {
-  "key": "안녕히 가세요.",
-  "text": "안녕히 가세요.",
   "who": "",
   "region": "village"
  },
@@ -9216,6 +10470,48 @@
   "region": "jeju"
  },
  {
+  "key": "오십만 원이에요.",
+  "text": "오십만 원이에요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "네, 읽은 적이 있어요.",
+  "text": "네, 읽은 적이 있어요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "어떻게 잘라 드릴까요?",
+  "text": "어떻게 잘라 드릴까요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "주말에 뭐 하려고 해요?",
+  "text": "주말에 뭐 하려고 해요?",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "이사하려고 해요.",
+  "text": "이사하려고 해요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "지금 수업 중이니까 전화를 받을 수 없어요. 문자를 보내 주세요.",
+  "text": "지금 수업 중이니까 전화를 받을 수 없어요. 문자를 보내 주세요.",
+  "who": "",
+  "region": "campus"
+ },
+ {
+  "key": "보여요",
+  "text": "보여요",
+  "who": "",
+  "region": "campus"
+ },
+ {
   "key": "ijang|안녕하세요. 저는 이장이에요.",
   "text": "안녕하세요. 저는 이장이에요.",
   "who": "ijang",
@@ -9312,6 +10608,18 @@
   "region": "jeju"
  },
  {
+  "key": "gyosu|반가워요. 저는 이 대학교 한국어 교수예요.",
+  "text": "반가워요. 저는 이 대학교 한국어 교수예요.",
+  "who": "gyosu",
+  "region": "campus"
+ },
+ {
+  "key": "gyosu|이 시험은 토픽 1의 마지막 연습이에요. 화이팅!",
+  "text": "이 시험은 토픽 1의 마지막 연습이에요. 화이팅!",
+  "who": "gyosu",
+  "region": "campus"
+ },
+ {
   "key": "ijang|먼저 네 가지를 배워요!",
   "text": "먼저 네 가지를 배워요!",
   "who": "ijang",
@@ -9388,6 +10696,12 @@
   "text": "먼저 네 가지를 배워요!",
   "who": "haenyeo",
   "region": "jeju"
+ },
+ {
+  "key": "gyosu|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "gyosu",
+  "region": "campus"
  },
  {
   "key": "합격이에요! 축하해요!",

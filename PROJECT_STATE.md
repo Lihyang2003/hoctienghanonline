@@ -5,8 +5,9 @@
 - **Dự án:** game học tiếng Hàn cho người Việt. Người chơi đi lại trong một thế giới chia vùng, mỗi vùng là một nhóm chủ đề của một cấp TOPIK. Luyện nghe, đọc và viết. Điện thoại, màn hình ngang, miễn phí.
 - **Ngày khởi tạo:** 2026-12-22.
 - **Loại dự án:** Mới (Track A).
-- **Giai đoạn hiện tại:** bản 0.8 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju (TOPIK 1), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 vẫn CHỜ; chủ dự án bảo làm tiếp Vùng 2, 3, 4, 5, 6, 7 rồi 8 trước khi duyệt.
-- **Cổng:** Duyệt 1 = bản 0.1 Vùng 1. Không tự duyệt.
+- **Giai đoạn hiện tại:** bản 0.9 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
+- **Cổng:** Duyệt 1 = bản 0.1 Vùng 1, đã ĐỒNG Ý ngày 2026-12-22. Không tự duyệt.
+- **Phạm vi dùng:** chỉ dùng nội bộ, không phát hành (chủ dự án, 2026-12-22), nên giọng edge-tts dùng được.
 
 ## Quyết định của chủ dự án
 - 2026-12-22: thế giới mở kiểu bán mở. Mỗi cấp TOPIK có nhiều vùng, mỗi vùng chứa vài chủ đề của cấp đó.
@@ -15,7 +16,7 @@
 - 2026-12-22: làm tiếp Vùng 2 Khu chợ; thêm âm thanh (nhạc nền, tiếng bấm, giọng đọc để nghe); thêm học ngữ pháp.
 
 ## Lựa chọn Claude tự đặt (chủ dự án chưa chốt)
-- Tên game "Hàn Du Ký", làng "Làng Hoa Anh Đào (벚꽃 마을)", 2 nhân vật Mai (마이) và Nam (남).
+- Tên game "Hàn Du Ký", làng "Làng Hoa Anh Đào (벚꽃 마을)", 2 nhân vật Mai (마이) và Hoàng (호앙; đổi từ Nam theo Duyệt 1).
 - Web (canvas 2D, không thư viện), đăng làm artifact riêng tư trên claude.ai. Hình vẽ bằng code, không dùng ảnh AI, không tốn phí.
 - Giọng đọc (từ 0.2): giọng Microsoft Neural tạo sẵn bằng edge-tts (SunHi nữ, InJoon nam, Hyunsu nam), mỗi người dân một giọng và cao độ riêng, có bản đọc chậm. Câu chưa thu thì dùng giọng của máy (Web Speech). Lưu ý: edge-tts dùng dịch vụ đọc trong trình duyệt Edge, điều khoản cho dùng thương mại chưa rõ; trước khi phát hành chính thức nên đổi sang dịch vụ có giấy phép (Azure TTS trả phí, hoặc thu giọng người thật).
 - Viết: bàn phím Hangul tự làm trong game (kiểu 2 hàng chuẩn Hàn Quốc), có nút Gợi ý chỉ phím cần bấm. Chưa có tập viết tay theo nét.
@@ -114,6 +115,18 @@ Bản đồ 2400×1200: núi xa và mái ngói phía sau, tường đá; dãy nh
 
 Bản đồ 2400×1200: núi Halla phía sau; phía bắc là sân bay 공항 với hai tượng ông đá 돌하르방, nhà nghỉ mái tranh 초가집 có dây phơi đồ, hiệu thuốc, nhà tranh có cổng 정낭, vườn quýt 귤밭 và hai cối xay gió 풍차 quay; đường Olle lát đá đỏ có vạch xanh cam ở giữa; phía tây nam là sân bóng (hai cầu thủ chạy) và sân bóng rổ; giữa là ruộng hoa cải vàng 유채꽃 trong tường đá 밭담; bãi ngựa; phía đông nam là bờ đá đen và biển có phao tewak trôi. Đi từ cổng phía đông Làng Hanok (“Bay ra đảo Jeju”).
 
+## Nội dung Vùng 9 · Phố đại học Sinchon 신촌 (vùng cuối TOPIK 1)
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Thuê phòng 방 구하기 | Chú Jang cầm chìa khoá, văn phòng nhà đất 부동산 | 17 |
+| Gọi điện thoại 전화 | Chị Yuri đeo thẻ nhân viên, cửa hàng điện thoại 휴대폰 | 14 |
+| Thư viện 도서관 | Cô Song, thủ thư ôm sách | 15 |
+| Tiệm làm tóc 미용실 | Anh Ryu tóc nhuộm cầm kéo | 15 |
+| Khám phá 대학가 | 11 biển hiệu và đồ vật, con sóc 다람쥐 | 12 |
+| Thi thử | Giáo sư Lee trên bãi cỏ | 10 câu |
+
+Bản đồ 2400×1200: phía xa là nhà cao tầng và núi; phía bắc là văn phòng nhà đất, cửa hàng điện thoại, tiệm tóc có cột sọc xoay, thư viện, giảng đường gạch đỏ “한빛대학교” (trường đặt tên tự nghĩ) và ký túc xá 기숙사; phố đi bộ lát gạch đỏ ở giữa; phía tây nam là hội chợ câu lạc bộ 동아리 (âm nhạc, ảnh, bóng đá), bảng tin 게시판, bãi xe đạp; cổng chính 정문 dẫn vào bãi cỏ 잔디밭 có tháp đồng hồ 시계탑, cây ngân hạnh 은행나무 vàng lá rụng, nhà ăn sinh viên 학생 식당. Đi từ cổng phía đông đảo Jeju (“Bay về Seoul (Sinchon)”). Thi xong Vùng 9 là học xong TOPIK 1.
+
 ## Ngữ pháp (grammar.js)
 - Vùng 1: 이에요/예요, 은/는, đếm người 명, 이/가 있어요/없어요, 에 있어요.
 - Vùng 2: số Hán-Hàn, tiền 백/천/만 원, 을/를 좋아해요, 도, 이거/그거/저거, tính từ -아요/어요, 주세요, món + số đếm + 주세요, 하고.
@@ -123,6 +136,7 @@ Bản đồ 2400×1200: núi Halla phía sau; phía bắc là sân bay 공항 v�
 - Vùng 6 (trong city.js): kính ngữ -(으)세요?, N이/가 되고 싶어요, (으)로 = đổi sang / về phía, -아/어 드릴까요?, -아/어야 해요, -아/어서 (rồi), -(으)면, -아/어도 돼요?, tính từ + (으)ㄴ + N.
 - Vùng 7 (trong hanok.js): N 때 / -(으)ㄹ 때, -아/어 봤어요, -고 있어요, -아/어 보세요, -아/어서 (vì … nên), -네요, đuôi trang trọng -(스)ㅂ니다/-(스)ㅂ니까?, kính ngữ riêng 드세요/주무세요/계세요.
 - Vùng 8 (trong jeju.js): -는 것을 좋아해요, 못 + động từ, số thuần Hàn + 번 / 하루에, -기 전에 / -(으)ㄴ 후에, -지 않아요, -(으)ㄹ게요, N보다 (더), 제일 / 가장.
+- Vùng 9 (trong campus.js): động từ + 는 + N, -겠어요 (đoán), -(으)려고 해요, -(으)니까, N 동안, -(으)ㄴ 적이 있어요/없어요, tính từ + 게, tính từ + 아/어 보여요.
 - Mỗi điểm: thẻ ngữ pháp trong bài (bảng ví dụ chạm để nghe + giải thích tiếng Việt) rồi 1–2 câu luyện; Ôn nhanh xen 2 câu ngữ pháp; Sổ từ có tab Ngữ pháp theo vùng.
 
 ## Trạng thái artifact
@@ -154,11 +168,14 @@ Bản đồ 2400×1200: núi Halla phía sau; phía bắc là sân bay 공항 v�
 | Bản 0.8 | Frontend | Vùng 8 Đảo Jeju (jeju.js, art_jeju.js, bố cục trong world.js), cổng Jeonju ↔ Jeju (đi máy bay), nhạc riêng (nhanh, có tiếng hi-hat), 32 biểu tượng mới, cây quýt và cây cọ, nhà mái tranh, tượng ông đá, cổng 정낭, cối xay gió quay, ngựa lùn, biển có phao; 5 giọng mới | 2026-12-22 |
 | Kiểm tra 0.8 | Tester | Kiểm tra dữ liệu 0 lỗi (682 từ, 64 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn nào trùng cái cũ); bot học hết 4 chủ đề Vùng 8 đều 3 sao, thi thử 10/10; đi cổng Jeonju → Jeju tới đúng chỗ; chỗ đứng nói chuyện với 5 nhân vật đều đi tới được; giọng v_jeju.mp3 tạo xong | 2026-12-22 |
 | Artifact bản 0.8 | DevOps | Version 1797925828-bcae, 39 file | 2026-12-22 |
+| Bản 0.9 | Frontend | Vùng 9 Phố đại học Sinchon (campus.js, art_campus.js, bố cục trong world.js), cổng Jeju ↔ Sinchon (đi máy bay), nhạc riêng, 28 biểu tượng mới, cây ngân hạnh vàng, giảng đường, tháp đồng hồ, cổng trường, hội chợ câu lạc bộ, con sóc; 5 giọng mới; đổi nhân vật Nam → Hoàng (호앙) và thu lại các câu có tên; giấy chứng nhận vùng cuối báo xong TOPIK 1 | 2026-12-22 |
+| Kiểm tra 0.9 | Tester | Kiểm tra dữ liệu 0 lỗi (754 từ, 72 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn nào trùng cái cũ); bot học hết 4 chủ đề Vùng 9 đều 3 sao, thi thử 10/10, giấy chứng nhận báo “Bạn đã học xong TOPIK 1”; đi cổng Jeju → Sinchon tới đúng chỗ; dò đường từ chỗ đến: 5 nhân vật, 11 biển hiệu và con sóc đều tới được; ảnh chụp phố, cổng trường, bãi cỏ, hội chợ, lưới biểu tượng; giọng v_campus.mp3 tạo xong. Chưa thử điện thoại thật | 2026-12-22 |
+| Artifact bản 0.9 | DevOps | Version 1797928008-e201, 43 file | 2026-12-22 |
 
 ## Log phê duyệt (chỉ con người)
 | Cổng | Kết quả | Người duyệt | Ngày | Ghi chú |
 |---|---|---|---|---|
-| Duyệt 1 (bản 0.1 Vùng 1) | CHỜ | | | |
+| Duyệt 1 (bản 0.1 Vùng 1) | ĐỒNG Ý | Chủ dự án | 2026-12-22 | Giữ tên game Hàn Du Ký; đổi nhân vật Nam → Hoàng (호앙); game chỉ dùng nội bộ, không phát hành |
 
 ## Ghi chú kỹ thuật
 - `game/js/data.js`: nội dung Vùng 1 và bảng REGIONS. `school.js`, `river.js`, `beach.js`, `city.js`: nội dung và ngữ pháp Vùng 3, 4, 5, 6. `market.js`: nội dung Vùng 2 (gắn thêm vào W, TOPICS, NPCS, QUEST, TESTS). `grammar.js`: ngữ pháp. Thêm vùng mới = thêm một file dữ liệu như market.js + bố cục trong world.js + đường đi trong ARRIVE (main.js).
@@ -175,5 +192,5 @@ Bản đồ 2400×1200: núi Halla phía sau; phía bắc là sân bay 공항 v�
 ## Việc tiếp theo (sau Duyệt 1)
 - Thử trên điện thoại thật: giọng đọc tiếng Hàn trên iOS và Android, cỡ chữ, nút bấm.
 - Nhờ người giỏi tiếng Hàn soát lại toàn bộ câu chữ.
-- Vùng 9: còn TOPIK 1 (gợi ý: nhà ở và chuyển nhà, điện thoại và hẹn gặp) hoặc mở TOPIK 2.
+- TOPIK 2: đề xuất 6–8 vùng (tổng cả game khoảng 40–50 vùng), chủ dự án chưa chốt con số.
 - Trước khi phát hành thật: đổi nguồn giọng đọc sang dịch vụ có giấy phép rõ ràng.

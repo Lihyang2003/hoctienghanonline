@@ -120,7 +120,8 @@
     beach: { scale: [392, 440, 494, 587, 659, 784, 880, 988, 1175], bass: [196, 147, 165, 131], beat: .34, p: .64, len: .55, vol: .085, hat: true },
     city: { scale: [330, 370, 415, 494, 554, 659, 740, 831, 988], bass: [165, 124, 139, 110], beat: .28, p: .72, len: .4, vol: .08, hat: true },
     hanok: { scale: [294, 330, 392, 440, 494, 587, 659, 784, 880], bass: [147, 110, 131, 98], beat: .42, p: .55, len: .75, vol: .08, hat: false },
-    jeju: { scale: [349, 392, 440, 523, 587, 698, 784, 880, 1047], bass: [175, 131, 147, 117], beat: .32, p: .66, len: .5, vol: .08, hat: true }
+    jeju: { scale: [349, 392, 440, 523, 587, 698, 784, 880, 1047], bass: [175, 131, 147, 117], beat: .32, p: .66, len: .5, vol: .08, hat: true },
+    campus: { scale: [392, 440, 494, 587, 659, 784, 880, 988, 1175], bass: [196, 165, 131, 147], beat: .3, p: .7, len: .45, vol: .08, hat: true }
   };
   let mStep = 0, mNote = 4, mNext = 0, noise = null;
   function hat(at) {
@@ -297,7 +298,7 @@
     state.near = near;
     const act = $('#act');
     act.classList.toggle('show', !!near);
-    if (near) act.textContent = near.type === 'npc' ? 'Nói chuyện' : near.type === 'pet' ? ({ dog: 'Vuốt cún', cat: 'Vuốt mèo', pigeon: 'Cho chim ăn', ducks: 'Cho vịt ăn', gull: 'Cho hải âu ăn', sparrows: 'Cho chim sẻ ăn', kkachi: 'Cho chim ác là ăn', horse: 'Vuốt ngựa' })[near.kind] : near.type === 'gate' ? near.act : 'Đọc';
+    if (near) act.textContent = near.type === 'npc' ? 'Nói chuyện' : near.type === 'pet' ? ({ dog: 'Vuốt cún', cat: 'Vuốt mèo', pigeon: 'Cho chim ăn', ducks: 'Cho vịt ăn', gull: 'Cho hải âu ăn', sparrows: 'Cho chim sẻ ăn', kkachi: 'Cho chim ác là ăn', horse: 'Vuốt ngựa', squirrel: 'Cho sóc ăn' })[near.kind] : near.type === 'gate' ? near.act : 'Đọc';
     follow(dt, P.x, P.y - 30);
     World.updateFx(dt, cam);
     S.pos = { x: Math.round(P.x), y: Math.round(P.y), r: S.region };
@@ -346,7 +347,7 @@
   }
 
   // ───── đi sang vùng khác ─────
-  const ARRIVE = { village: { market: [1850, 1050, 'left'] }, market: { village: [150, 560, 'down'], school: [2070, 560, 'left'] }, school: { market: [125, 820, 'right'], river: [2085, 820, 'left'] }, river: { school: [130, 600, 'right'], beach: [2280, 530, 'left'] }, beach: { river: [130, 560, 'right'], city: [2280, 520, 'left'] }, city: { beach: [130, 640, 'right'], hanok: [2280, 640, 'left'] }, hanok: { city: [130, 640, 'right'], jeju: [2280, 640, 'left'] }, jeju: { hanok: [130, 640, 'right'] } };
+  const ARRIVE = { village: { market: [1850, 1050, 'left'] }, market: { village: [150, 560, 'down'], school: [2070, 560, 'left'] }, school: { market: [125, 820, 'right'], river: [2085, 820, 'left'] }, river: { school: [130, 600, 'right'], beach: [2280, 530, 'left'] }, beach: { river: [130, 560, 'right'], city: [2280, 520, 'left'] }, city: { beach: [130, 640, 'right'], hanok: [2280, 640, 'left'] }, hanok: { city: [130, 640, 'right'], jeju: [2280, 640, 'left'] }, jeju: { hanok: [130, 640, 'right'], campus: [2280, 640, 'left'] }, campus: { jeju: [130, 640, 'right'] } };
   let travelling = false;
   function travel(to) {
     if (travelling) return;
@@ -457,7 +458,7 @@
     $('#cert .ctop').textContent = REGIONS[R].topics.map(t => TOPIC_NAME[t].toLowerCase()).join(', ');
     $('#cert .cby').textContent = `${NPCS[REGIONS[R].test].ko} · ${NPCS[REGIONS[R].test].name}`;
     const nx = nextRegion(R);
-    $('#cert .cnext').textContent = nx ? `${REGIONS[nx].name} (${REGIONS[nx].ko}) đã mở. ${QUEST['done_' + R].text}.` : `Vùng ${REGIONS[R].n + 1} sẽ mở ở bản sau.`;
+    $('#cert .cnext').textContent = nx ? `${REGIONS[nx].name} (${REGIONS[nx].ko}) đã mở. ${QUEST['done_' + R].text}.` : (QUEST['done_' + R] ? `${QUEST['done_' + R].text}.` : `Vùng ${REGIONS[R].n + 1} sẽ mở ở bản sau.`);
     $('#cert .who').textContent = `${nm.Nv} · ${nm.N}`;
     const d = new Date();
     $('#cert .date').textContent = `${d.getDate()}/${d.getMonth() + 1}/${d.getFullYear()}`;

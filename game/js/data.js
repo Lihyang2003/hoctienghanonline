@@ -4,7 +4,7 @@
 
 const NAMES = {
   mai: { N: '마이', Nr: 'mai', Nv: 'Mai', Nieyo: '마이예요', Nrieyo: 'maiyeyo' },
-  nam: { N: '남', Nr: 'nam', Nv: 'Nam', Nieyo: '남이에요', Nrieyo: 'namieyo' }
+  nam: { N: '호앙', Nr: 'hoang', Nv: 'Hoàng', Nieyo: '호앙이에요', Nrieyo: 'hoangieyo' }
 };
 
 const W = {

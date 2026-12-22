@@ -26,6 +26,7 @@ VOICES = {
     'hana': (F, 2, 6), 'yoon': (M, 2, 0), 'cho': (M, -8, -12), 'ara': (F, 6, 16), 'shin': (H, -14, -18),
     'sunja': (F, -8, -16), 'oksun': (F, 0, -4), 'jiho': (F, 8, 24), 'han': (M, -10, -14), 'bae': (H, -6, -8),
     'dohyun': (M, 4, 4), 'seo': (F, -2, 0), 'mira': (F, 4, 10), 'taeho': (M, -4, -8), 'haenyeo': (F, -12, -20),
+    'jang': (H, -6, -10), 'yuri': (F, 6, 14), 'song': (F, -4, -2), 'ryu': (M, 6, 8), 'gyosu': (H, -10, -12),
 }
 SLOW = -34  # đọc chậm: giảm thêm
 
