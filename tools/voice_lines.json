@@ -1,0 +1,9410 @@
+[
+ {
+  "key": "kim|안녕하세요",
+  "text": "안녕하세요",
+  "who": "kim",
+  "region": "village"
+ },
+ {
+  "key": "안녕하세요",
+  "text": "안녕하세요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "안녕하세요!",
+  "text": "안녕하세요!",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "감사합니다",
+  "text": "감사합니다",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "아니요",
+  "text": "아니요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "kim|만나서 반갑습니다",
+  "text": "만나서 반갑습니다",
+  "who": "kim",
+  "region": "village"
+ },
+ {
+  "key": "만나서 반갑습니다",
+  "text": "만나서 반갑습니다",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "네, 만나서 반갑습니다.",
+  "text": "네, 만나서 반갑습니다.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "죄송합니다",
+  "text": "죄송합니다",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "안녕히 계세요",
+  "text": "안녕히 계세요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "kim|우리 마을에 잘 왔어요!",
+  "text": "우리 마을에 잘 왔어요!",
+  "who": "kim",
+  "region": "village"
+ },
+ {
+  "key": "우리 마을에 잘 왔어요!",
+  "text": "우리 마을에 잘 왔어요!",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "감사합니다!",
+  "text": "감사합니다!",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "괜찮아요",
+  "text": "괜찮아요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "kim|자, 같이 배워요!",
+  "text": "자, 같이 배워요!",
+  "who": "kim",
+  "region": "village"
+ },
+ {
+  "key": "안녕히 가세요",
+  "text": "안녕히 가세요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "네, 만나서 반갑습니다",
+  "text": "네, 만나서 반갑습니다",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "kim|그럼, 안녕히 가세요!",
+  "text": "그럼, 안녕히 가세요!",
+  "who": "kim",
+  "region": "village"
+ },
+ {
+  "key": "안녕히 계세요!",
+  "text": "안녕히 계세요!",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "안녕히 가세요!",
+  "text": "안녕히 가세요!",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "minjun|안녕하세요! 저는 민준이에요.",
+  "text": "안녕하세요! 저는 민준이에요.",
+  "who": "minjun",
+  "region": "village"
+ },
+ {
+  "key": "minjun|이름이 뭐예요?",
+  "text": "이름이 뭐예요?",
+  "who": "minjun",
+  "region": "village"
+ },
+ {
+  "key": "이름이 뭐예요?",
+  "text": "이름이 뭐예요?",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "제 이름은 마이예요.",
+  "text": "제 이름은 마이예요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "제 이름은 남이에요.",
+  "text": "제 이름은 남이에요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "저는 의사예요.",
+  "text": "저는 의사예요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "minjun|아, 마이 씨! 어느 나라 사람이에요?",
+  "text": "아, 마이 씨! 어느 나라 사람이에요?",
+  "who": "minjun",
+  "region": "village"
+ },
+ {
+  "key": "minjun|아, 남 씨! 어느 나라 사람이에요?",
+  "text": "아, 남 씨! 어느 나라 사람이에요?",
+  "who": "minjun",
+  "region": "village"
+ },
+ {
+  "key": "저는 베트남 사람이에요.",
+  "text": "저는 베트남 사람이에요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "저는 한국 사람이에요.",
+  "text": "저는 한국 사람이에요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "minjun|저는 한국 사람이에요. 학생이에요.",
+  "text": "저는 한국 사람이에요. 학생이에요.",
+  "who": "minjun",
+  "region": "village"
+ },
+ {
+  "key": "베트남 사람이에요.",
+  "text": "베트남 사람이에요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "저는 학생이에요.",
+  "text": "저는 학생이에요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "minjun|만나서 반갑습니다, 마이 씨!",
+  "text": "만나서 반갑습니다, 마이 씨!",
+  "who": "minjun",
+  "region": "village"
+ },
+ {
+  "key": "minjun|만나서 반갑습니다, 남 씨!",
+  "text": "만나서 반갑습니다, 남 씨!",
+  "who": "minjun",
+  "region": "village"
+ },
+ {
+  "key": "네, 만나서 반갑습니다!",
+  "text": "네, 만나서 반갑습니다!",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "jiwoo|안녕하세요! 저는 지우예요.",
+  "text": "안녕하세요! 저는 지우예요.",
+  "who": "jiwoo",
+  "region": "village"
+ },
+ {
+  "key": "안녕하세요! 저는 마이예요.",
+  "text": "안녕하세요! 저는 마이예요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "안녕하세요! 저는 남이에요.",
+  "text": "안녕하세요! 저는 남이에요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "jiwoo|이거 우리 가족 사진이에요.",
+  "text": "이거 우리 가족 사진이에요.",
+  "who": "jiwoo",
+  "region": "village"
+ },
+ {
+  "key": "jiwoo|할아버지, 할머니, 아버지, 어머니, 오빠, 그리고 저예요!",
+  "text": "할아버지, 할머니, 아버지, 어머니, 오빠, 그리고 저예요!",
+  "who": "jiwoo",
+  "region": "village"
+ },
+ {
+  "key": "jiwoo|우리 가족은 여섯 명이에요.",
+  "text": "우리 가족은 여섯 명이에요.",
+  "who": "jiwoo",
+  "region": "village"
+ },
+ {
+  "key": "우리 가족은 여섯 명이에요.",
+  "text": "우리 가족은 여섯 명이에요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "오빠",
+  "text": "오빠",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "형",
+  "text": "형",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "언니",
+  "text": "언니",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "누나",
+  "text": "누나",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "동생이 있어요",
+  "text": "동생이 있어요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "가족",
+  "text": "가족",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "jiwoo|동생이 있어요?",
+  "text": "동생이 있어요?",
+  "who": "jiwoo",
+  "region": "village"
+ },
+ {
+  "key": "동생이 있어요?",
+  "text": "동생이 있어요?",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "네, 동생이 있어요.",
+  "text": "네, 동생이 있어요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "아니요, 동생이 없어요.",
+  "text": "아니요, 동생이 없어요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "jiwoo|아, 그래요! 또 놀러 오세요!",
+  "text": "아, 그래요! 또 놀러 오세요!",
+  "who": "jiwoo",
+  "region": "village"
+ },
+ {
+  "key": "ajumma|어서 오세요",
+  "text": "어서 오세요",
+  "who": "ajumma",
+  "region": "village"
+ },
+ {
+  "key": "어서 오세요",
+  "text": "어서 오세요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "ajumma|여기가 마이 씨 방이에요.",
+  "text": "여기가 마이 씨 방이에요.",
+  "who": "ajumma",
+  "region": "village"
+ },
+ {
+  "key": "ajumma|여기가 남 씨 방이에요.",
+  "text": "여기가 남 씨 방이에요.",
+  "who": "ajumma",
+  "region": "village"
+ },
+ {
+  "key": "여기가 마이 씨 방이에요.",
+  "text": "여기가 마이 씨 방이에요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "여기가 남 씨 방이에요.",
+  "text": "여기가 남 씨 방이에요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "ajumma|방에 침대, 책상, 의자가 있어요.",
+  "text": "방에 침대, 책상, 의자가 있어요.",
+  "who": "ajumma",
+  "region": "village"
+ },
+ {
+  "key": "화장실이 어디에 있어요?",
+  "text": "화장실이 어디에 있어요?",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "화장실이 있어요.",
+  "text": "화장실이 있어요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "화장실이에요.",
+  "text": "화장실이에요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "ajumma|화장실은 저기에 있어요.",
+  "text": "화장실은 저기에 있어요.",
+  "who": "ajumma",
+  "region": "village"
+ },
+ {
+  "key": "방에 침대가 있어요.",
+  "text": "방에 침대가 있어요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "의자",
+  "text": "의자",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "ajumma|편히 쉬세요!",
+  "text": "편히 쉬세요!",
+  "who": "ajumma",
+  "region": "village"
+ },
+ {
+  "key": "tteok|어서 오세요! 떡 사세요!",
+  "text": "어서 오세요! 떡 사세요!",
+  "who": "tteok",
+  "region": "market"
+ },
+ {
+  "key": "tteok|처음 왔어요? 시장에서는 숫자를 알아야 해요.",
+  "text": "처음 왔어요? 시장에서는 숫자를 알아야 해요.",
+  "who": "tteok",
+  "region": "market"
+ },
+ {
+  "key": "tteok|천 원이에요.",
+  "text": "천 원이에요.",
+  "who": "tteok",
+  "region": "market"
+ },
+ {
+  "key": "천 원이에요.",
+  "text": "천 원이에요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "오천 원이에요.",
+  "text": "오천 원이에요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "이거 얼마예요?",
+  "text": "이거 얼마예요?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "tteok|자, 떡 하나 드세요. 이천 원이에요.",
+  "text": "자, 떡 하나 드세요. 이천 원이에요.",
+  "who": "tteok",
+  "region": "market"
+ },
+ {
+  "key": "여기 있어요.",
+  "text": "여기 있어요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "이천 원이 없어요.",
+  "text": "이천 원이 없어요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "tteok|감사합니다! 또 오세요!",
+  "text": "감사합니다! 또 오세요!",
+  "who": "tteok",
+  "region": "market"
+ },
+ {
+  "key": "fruit|어서 오세요! 과일이 싸요!",
+  "text": "어서 오세요! 과일이 싸요!",
+  "who": "fruit",
+  "region": "market"
+ },
+ {
+  "key": "fruit|뭐 좋아해요?",
+  "text": "뭐 좋아해요?",
+  "who": "fruit",
+  "region": "market"
+ },
+ {
+  "key": "뭐 좋아해요?",
+  "text": "뭐 좋아해요?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "사과를 좋아해요.",
+  "text": "사과를 좋아해요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "사과예요.",
+  "text": "사과예요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "사과가 없어요.",
+  "text": "사과가 없어요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "fruit|사과 좋아해요? 저도 좋아해요!",
+  "text": "사과 좋아해요? 저도 좋아해요!",
+  "who": "fruit",
+  "region": "market"
+ },
+ {
+  "key": "김치",
+  "text": "김치",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "fruit|이 딸기 드셔 보세요.",
+  "text": "이 딸기 드셔 보세요.",
+  "who": "fruit",
+  "region": "market"
+ },
+ {
+  "key": "정말 맛있어요!",
+  "text": "정말 맛있어요!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "맛없어요.",
+  "text": "맛없어요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "fruit|하하, 감사합니다!",
+  "text": "하하, 감사합니다!",
+  "who": "fruit",
+  "region": "market"
+ },
+ {
+  "key": "soyeon|어서 오세요! 구경하세요!",
+  "text": "어서 오세요! 구경하세요!",
+  "who": "soyeon",
+  "region": "market"
+ },
+ {
+  "key": "soyeon|이 모자 어때요? 예뻐요!",
+  "text": "이 모자 어때요? 예뻐요!",
+  "who": "soyeon",
+  "region": "market"
+ },
+ {
+  "key": "모자예요?",
+  "text": "모자예요?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "soyeon|삼만 원이에요.",
+  "text": "삼만 원이에요.",
+  "who": "soyeon",
+  "region": "market"
+ },
+ {
+  "key": "너무 비싸요! 좀 깎아 주세요.",
+  "text": "너무 비싸요! 좀 깎아 주세요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "너무 싸요!",
+  "text": "너무 싸요!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "soyeon|음… 그럼 이만 오천 원! 됐어요?",
+  "text": "음… 그럼 이만 오천 원! 됐어요?",
+  "who": "soyeon",
+  "region": "market"
+ },
+ {
+  "key": "이거 주세요.",
+  "text": "이거 주세요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "이거 있어요.",
+  "text": "이거 있어요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "이만 오천 원이에요.",
+  "text": "이만 오천 원이에요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "신발",
+  "text": "신발",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "soyeon|감사합니다! 잘 어울려요!",
+  "text": "감사합니다! 잘 어울려요!",
+  "who": "soyeon",
+  "region": "market"
+ },
+ {
+  "key": "sikdang|어서 오세요! 여기 앉으세요.",
+  "text": "어서 오세요! 여기 앉으세요.",
+  "who": "sikdang",
+  "region": "market"
+ },
+ {
+  "key": "감사합니다.",
+  "text": "감사합니다.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "sikdang|메뉴 여기 있어요.",
+  "text": "메뉴 여기 있어요.",
+  "who": "sikdang",
+  "region": "market"
+ },
+ {
+  "key": "sikdang|뭐 드릴까요?",
+  "text": "뭐 드릴까요?",
+  "who": "sikdang",
+  "region": "market"
+ },
+ {
+  "key": "뭐 드릴까요?",
+  "text": "뭐 드릴까요?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "김밥 하나 주세요.",
+  "text": "김밥 하나 주세요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "김밥 한 명 주세요.",
+  "text": "김밥 한 명 주세요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "김밥이에요.",
+  "text": "김밥이에요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "sikdang|떡볶이도 드릴까요? 조금 매워요.",
+  "text": "떡볶이도 드릴까요? 조금 매워요.",
+  "who": "sikdang",
+  "region": "market"
+ },
+ {
+  "key": "떡볶이하고 라면 주세요.",
+  "text": "떡볶이하고 라면 주세요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "여기요!",
+  "text": "여기요!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "비빔밥 하나하고 라면 둘 주세요.",
+  "text": "비빔밥 하나하고 라면 둘 주세요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "sikdang|맛있게 드세요.",
+  "text": "맛있게 드세요.",
+  "who": "sikdang",
+  "region": "market"
+ },
+ {
+  "key": "맛있게 드세요.",
+  "text": "맛있게 드세요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "잘 먹겠습니다.",
+  "text": "잘 먹겠습니다.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "안녕히 계세요.",
+  "text": "안녕히 계세요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "sikdang|맛있어요?",
+  "text": "맛있어요?",
+  "who": "sikdang",
+  "region": "market"
+ },
+ {
+  "key": "네, 정말 맛있어요!",
+  "text": "네, 정말 맛있어요!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "네, 매워요… 물 주세요!",
+  "text": "네, 매워요… 물 주세요!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "lee|안녕하세요! 한국어 학교에 온 걸 환영해요.",
+  "text": "안녕하세요! 한국어 학교에 온 걸 환영해요.",
+  "who": "lee",
+  "region": "school"
+ },
+ {
+  "key": "안녕하세요, 선생님!",
+  "text": "안녕하세요, 선생님!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "lee|저는 이 선생님이에요. 여기가 우리 교실이에요.",
+  "text": "저는 이 선생님이에요. 여기가 우리 교실이에요.",
+  "who": "lee",
+  "region": "school"
+ },
+ {
+  "key": "lee|이게 뭐예요?",
+  "text": "이게 뭐예요?",
+  "who": "lee",
+  "region": "school"
+ },
+ {
+  "key": "이게 뭐예요?",
+  "text": "이게 뭐예요?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "책이에요.",
+  "text": "책이에요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "책이 있어요.",
+  "text": "책이 있어요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "lee|한국어 공부 어때요?",
+  "text": "한국어 공부 어때요?",
+  "who": "lee",
+  "region": "school"
+ },
+ {
+  "key": "한국어 공부가 재미있어요.",
+  "text": "한국어 공부가 재미있어요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "한국어 공부가 없어요.",
+  "text": "한국어 공부가 없어요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "누구예요?",
+  "text": "누구예요?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "lee|내일 또 만나요!",
+  "text": "내일 또 만나요!",
+  "who": "lee",
+  "region": "school"
+ },
+ {
+  "key": "네, 선생님. 안녕히 계세요!",
+  "text": "네, 선생님. 안녕히 계세요!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "안녕히 주무세요.",
+  "text": "안녕히 주무세요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "guard|안녕하세요! 학생, 수업에 가요?",
+  "text": "안녕하세요! 학생, 수업에 가요?",
+  "who": "guard",
+  "region": "school"
+ },
+ {
+  "key": "네, 안녕하세요!",
+  "text": "네, 안녕하세요!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "guard|자, 시간을 배워요. 학교 시계를 보세요.",
+  "text": "자, 시간을 배워요. 학교 시계를 보세요.",
+  "who": "guard",
+  "region": "school"
+ },
+ {
+  "key": "세 시예요.",
+  "text": "세 시예요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "열 시 삼십 분이에요.",
+  "text": "열 시 삼십 분이에요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "guard|지금 몇 시예요?",
+  "text": "지금 몇 시예요?",
+  "who": "guard",
+  "region": "school"
+ },
+ {
+  "key": "지금 몇 시예요?",
+  "text": "지금 몇 시예요?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "세 분이에요.",
+  "text": "세 분이에요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "삼 시예요.",
+  "text": "삼 시예요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "화요일",
+  "text": "화요일",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "수업이 아홉 시에 시작해요.",
+  "text": "수업이 아홉 시에 시작해요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "guard|고마워요! 수업에 늦지 마세요!",
+  "text": "고마워요! 수업에 늦지 마세요!",
+  "who": "guard",
+  "region": "school"
+ },
+ {
+  "key": "네, 감사합니다!",
+  "text": "네, 감사합니다!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "yuki|안녕하세요! 저는 유키예요. 일본 사람이에요.",
+  "text": "안녕하세요! 저는 유키예요. 일본 사람이에요.",
+  "who": "yuki",
+  "region": "school"
+ },
+ {
+  "key": "yuki|어디에 가요?",
+  "text": "어디에 가요?",
+  "who": "yuki",
+  "region": "school"
+ },
+ {
+  "key": "어디에 가요?",
+  "text": "어디에 가요?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "학교에 가요.",
+  "text": "학교에 가요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "학교예요.",
+  "text": "학교예요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "yuki|저는 도서관에 가요. 도서관에서 공부해요.",
+  "text": "저는 도서관에 가요. 도서관에서 공부해요.",
+  "who": "yuki",
+  "region": "school"
+ },
+ {
+  "key": "도서관에서 공부해요.",
+  "text": "도서관에서 공부해요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "yuki|주말에 뭐 해요?",
+  "text": "주말에 뭐 해요?",
+  "who": "yuki",
+  "region": "school"
+ },
+ {
+  "key": "주말에 뭐 해요?",
+  "text": "주말에 뭐 해요?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "친구하고 영화를 봐요.",
+  "text": "친구하고 영화를 봐요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "주말이에요.",
+  "text": "주말이에요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "영화가 비싸요.",
+  "text": "영화가 비싸요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "일곱 시에 일어나요.",
+  "text": "일곱 시에 일어나요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "yuki|우리 같이 커피 마셔요!",
+  "text": "우리 같이 커피 마셔요!",
+  "who": "yuki",
+  "region": "school"
+ },
+ {
+  "key": "좋아요!",
+  "text": "좋아요!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "커피예요.",
+  "text": "커피예요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "junho|안녕하세요! 봄역이에요. 어디에 가요?",
+  "text": "안녕하세요! 봄역이에요. 어디에 가요?",
+  "who": "junho",
+  "region": "school"
+ },
+ {
+  "key": "시장에 가요.",
+  "text": "시장에 가요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "시장이에요.",
+  "text": "시장이에요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "junho|걸어서 십 분이에요.",
+  "text": "걸어서 십 분이에요.",
+  "who": "junho",
+  "region": "school"
+ },
+ {
+  "key": "걸어서 십 분이에요.",
+  "text": "걸어서 십 분이에요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "junho|학교에 어떻게 가요?",
+  "text": "학교에 어떻게 가요?",
+  "who": "junho",
+  "region": "school"
+ },
+ {
+  "key": "학교에 어떻게 가요?",
+  "text": "학교에 어떻게 가요?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "지하철로 가요.",
+  "text": "지하철로 가요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "지하철이에요.",
+  "text": "지하철이에요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "지하철을 좋아해요.",
+  "text": "지하철을 좋아해요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "버스 정류장은 왼쪽에 있어요.",
+  "text": "버스 정류장은 왼쪽에 있어요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "junho|조심히 가세요!",
+  "text": "조심히 가세요!",
+  "who": "junho",
+  "region": "school"
+ },
+ {
+  "key": "감사합니다! 안녕히 계세요!",
+  "text": "감사합니다! 안녕히 계세요!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "oh|허허, 바람이 좋네요! 연을 날려요.",
+  "text": "허허, 바람이 좋네요! 연을 날려요.",
+  "who": "oh",
+  "region": "river"
+ },
+ {
+  "key": "안녕하세요, 할아버지!",
+  "text": "안녕하세요, 할아버지!",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "oh|오늘 날씨가 어때요?",
+  "text": "오늘 날씨가 어때요?",
+  "who": "oh",
+  "region": "river"
+ },
+ {
+  "key": "오늘 날씨가 어때요?",
+  "text": "오늘 날씨가 어때요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "봄",
+  "text": "봄",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "oh|어느 계절을 좋아해요?",
+  "text": "어느 계절을 좋아해요?",
+  "who": "oh",
+  "region": "river"
+ },
+ {
+  "key": "어느 계절을 좋아해요?",
+  "text": "어느 계절을 좋아해요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "저는 봄을 좋아해요.",
+  "text": "저는 봄을 좋아해요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "봄이에요.",
+  "text": "봄이에요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "날씨가 맑고 따뜻해요.",
+  "text": "날씨가 맑고 따뜻해요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "내일은 비가 와요. 우산이 있어요?",
+  "text": "내일은 비가 와요. 우산이 있어요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "oh|바람이 불어요! 연이 높이 날아요!",
+  "text": "바람이 불어요! 연이 높이 날아요!",
+  "who": "oh",
+  "region": "river"
+ },
+ {
+  "key": "와, 정말 높아요!",
+  "text": "와, 정말 높아요!",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "추워요?",
+  "text": "추워요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "hyun|안녕하세요! 제 노래 어땠어요?",
+  "text": "안녕하세요! 제 노래 어땠어요?",
+  "who": "hyun",
+  "region": "river"
+ },
+ {
+  "key": "정말 좋았어요!",
+  "text": "정말 좋았어요!",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "노래예요.",
+  "text": "노래예요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "hyun|취미가 뭐예요?",
+  "text": "취미가 뭐예요?",
+  "who": "hyun",
+  "region": "river"
+ },
+ {
+  "key": "취미가 뭐예요?",
+  "text": "취미가 뭐예요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "hyun|제 취미는 기타예요. 기타를 칠 수 있어요?",
+  "text": "제 취미는 기타예요. 기타를 칠 수 있어요?",
+  "who": "hyun",
+  "region": "river"
+ },
+ {
+  "key": "아니요, 못 쳐요.",
+  "text": "아니요, 못 쳐요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "네, 기타예요.",
+  "text": "네, 기타예요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "hyun|같이 배워요! 어렵지 않아요.",
+  "text": "같이 배워요! 어렵지 않아요.",
+  "who": "hyun",
+  "region": "river"
+ },
+ {
+  "key": "저도 배우고 싶어요.",
+  "text": "저도 배우고 싶어요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "기타를 좋아해요?",
+  "text": "기타를 좋아해요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "hyun|주말에 뭐 했어요?",
+  "text": "주말에 뭐 했어요?",
+  "who": "hyun",
+  "region": "river"
+ },
+ {
+  "key": "주말에 뭐 했어요?",
+  "text": "주말에 뭐 했어요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "등산을 했어요.",
+  "text": "등산을 했어요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "등산해요.",
+  "text": "등산해요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "등산할 수 있어요.",
+  "text": "등산할 수 있어요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "hyun|같이 노래해요!",
+  "text": "같이 노래해요!",
+  "who": "hyun",
+  "region": "river"
+ },
+ {
+  "key": "nurse|어서 오세요. 여기는 의무실이에요.",
+  "text": "어서 오세요. 여기는 의무실이에요.",
+  "who": "nurse",
+  "region": "river"
+ },
+ {
+  "key": "nurse|어디가 아파요?",
+  "text": "어디가 아파요?",
+  "who": "nurse",
+  "region": "river"
+ },
+ {
+  "key": "어디가 아파요?",
+  "text": "어디가 아파요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "머리가 아파요.",
+  "text": "머리가 아파요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "머리예요.",
+  "text": "머리예요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "nurse|감기예요. 열이 나요?",
+  "text": "감기예요. 열이 나요?",
+  "who": "nurse",
+  "region": "river"
+ },
+ {
+  "key": "네, 열이 나요.",
+  "text": "네, 열이 나요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "네, 열이에요.",
+  "text": "네, 열이에요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "nurse|이 약을 드세요.",
+  "text": "이 약을 드세요.",
+  "who": "nurse",
+  "region": "river"
+ },
+ {
+  "key": "이 약을 드세요.",
+  "text": "이 약을 드세요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "nurse|푹 쉬세요.",
+  "text": "푹 쉬세요.",
+  "who": "nurse",
+  "region": "river"
+ },
+ {
+  "key": "푹 쉬세요.",
+  "text": "푹 쉬세요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "찬 물을 마시지 마세요. 그리고 푹 쉬세요.",
+  "text": "찬 물을 마시지 마세요. 그리고 푹 쉬세요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "nurse|빨리 나으세요!",
+  "text": "빨리 나으세요!",
+  "who": "nurse",
+  "region": "river"
+ },
+ {
+  "key": "아파요.",
+  "text": "아파요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "sora|안녕하세요! 저는 소라예요. 이 근처에 살아요.",
+  "text": "안녕하세요! 저는 소라예요. 이 근처에 살아요.",
+  "who": "sora",
+  "region": "river"
+ },
+ {
+  "key": "미안해요",
+  "text": "미안해요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "sora|전화번호가 뭐예요?",
+  "text": "전화번호가 뭐예요?",
+  "who": "sora",
+  "region": "river"
+ },
+ {
+  "key": "공일공 일이삼사 오육칠팔이에요.",
+  "text": "공일공 일이삼사 오육칠팔이에요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "휴대폰이에요.",
+  "text": "휴대폰이에요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "sora|토요일에 시간 있어요?",
+  "text": "토요일에 시간 있어요?",
+  "who": "sora",
+  "region": "river"
+ },
+ {
+  "key": "토요일에 시간 있어요?",
+  "text": "토요일에 시간 있어요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "sora|같이 자전거를 탈까요?",
+  "text": "같이 자전거를 탈까요?",
+  "who": "sora",
+  "region": "river"
+ },
+ {
+  "key": "같이 자전거를 탈까요?",
+  "text": "같이 자전거를 탈까요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "좋아요. 몇 시에 만날까요?",
+  "text": "좋아요. 몇 시에 만날까요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "자전거예요.",
+  "text": "자전거예요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "sora|열 시 어때요? 역 앞에서 만나요.",
+  "text": "열 시 어때요? 역 앞에서 만나요.",
+  "who": "sora",
+  "region": "river"
+ },
+ {
+  "key": "미안하지만 약속이 있어요.",
+  "text": "미안하지만 약속이 있어요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "좋아요, 열 시에 만나요.",
+  "text": "좋아요, 열 시에 만나요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "미안하고 약속이 있어요.",
+  "text": "미안하고 약속이 있어요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "sora|그럼 열두 시는 어때요? 같이 치킨 먹어요!",
+  "text": "그럼 열두 시는 어때요? 같이 치킨 먹어요!",
+  "who": "sora",
+  "region": "river"
+ },
+ {
+  "key": "좋아요! 열두 시에 만나요.",
+  "text": "좋아요! 열두 시에 만나요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "열두 명이에요.",
+  "text": "열두 명이에요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "미안해요, 조금 늦어요. 십 분만 기다려 주세요.",
+  "text": "미안해요, 조금 늦어요. 십 분만 기다려 주세요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "다음에 같이 가요.",
+  "text": "다음에 같이 가요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "sora|토요일에 봐요!",
+  "text": "토요일에 봐요!",
+  "who": "sora",
+  "region": "river"
+ },
+ {
+  "key": "네, 토요일에 봐요!",
+  "text": "네, 토요일에 봐요!",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "토요일이에요.",
+  "text": "토요일이에요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "yuna|안녕하세요! 해운대에 잘 왔어요. 저는 가이드 유나예요.",
+  "text": "안녕하세요! 해운대에 잘 왔어요. 저는 가이드 유나예요.",
+  "who": "yuna",
+  "region": "beach"
+ },
+ {
+  "key": "안녕하세요! 만나서 반가워요.",
+  "text": "안녕하세요! 만나서 반가워요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "yuna|해운대에 왜 왔어요?",
+  "text": "해운대에 왜 왔어요?",
+  "who": "yuna",
+  "region": "beach"
+ },
+ {
+  "key": "바다를 구경하러 왔어요.",
+  "text": "바다를 구경하러 왔어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "바다예요.",
+  "text": "바다예요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "바다를 구경했어요.",
+  "text": "바다를 구경했어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "yuna|어디에 여행을 갈 거예요?",
+  "text": "어디에 여행을 갈 거예요?",
+  "who": "yuna",
+  "region": "beach"
+ },
+ {
+  "key": "어디에 여행을 갈 거예요?",
+  "text": "어디에 여행을 갈 거예요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "제주도에 갈 거예요.",
+  "text": "제주도에 갈 거예요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "제주도에 갔어요.",
+  "text": "제주도에 갔어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "yuna|서울에서 부산까지 얼마나 걸려요?",
+  "text": "서울에서 부산까지 얼마나 걸려요?",
+  "who": "yuna",
+  "region": "beach"
+ },
+ {
+  "key": "서울에서 부산까지 얼마나 걸려요?",
+  "text": "서울에서 부산까지 얼마나 걸려요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "기차로 세 시간 걸려요.",
+  "text": "기차로 세 시간 걸려요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "기차예요.",
+  "text": "기차예요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "기차가 아홉 시에 떠나요. 표가 있어요?",
+  "text": "기차가 아홉 시에 떠나요. 표가 있어요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "yuna|즐거운 여행 되세요!",
+  "text": "즐거운 여행 되세요!",
+  "who": "yuna",
+  "region": "beach"
+ },
+ {
+  "key": "여행이에요.",
+  "text": "여행이에요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "park|어서 오세요. 바다 호텔입니다.",
+  "text": "어서 오세요. 바다 호텔입니다.",
+  "who": "park",
+  "region": "beach"
+ },
+ {
+  "key": "park|예약했어요?",
+  "text": "예약했어요?",
+  "who": "park",
+  "region": "beach"
+ },
+ {
+  "key": "예약했어요.",
+  "text": "예약했어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "예약이에요.",
+  "text": "예약이에요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "park|네, 마이 씨. 여기 열쇠 있어요.",
+  "text": "네, 마이 씨. 여기 열쇠 있어요.",
+  "who": "park",
+  "region": "beach"
+ },
+ {
+  "key": "park|네, 남 씨. 여기 열쇠 있어요.",
+  "text": "네, 남 씨. 여기 열쇠 있어요.",
+  "who": "park",
+  "region": "beach"
+ },
+ {
+  "key": "방이 몇 층이에요?",
+  "text": "방이 몇 층이에요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "열쇠예요?",
+  "text": "열쇠예요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "park|오 층이에요.",
+  "text": "오 층이에요.",
+  "who": "park",
+  "region": "beach"
+ },
+ {
+  "key": "오 층이에요.",
+  "text": "오 층이에요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "park|손님, 방에 휴대폰을 두고 왔어요?",
+  "text": "손님, 방에 휴대폰을 두고 왔어요?",
+  "who": "park",
+  "region": "beach"
+ },
+ {
+  "key": "네, 침대 위에 있어요.",
+  "text": "네, 침대 위에 있어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "네, 침대 위예요 있어요.",
+  "text": "네, 침대 위예요 있어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "park|내일 아침에 방을 청소해요.",
+  "text": "내일 아침에 방을 청소해요.",
+  "who": "park",
+  "region": "beach"
+ },
+ {
+  "key": "park|열쇠가 어디에 있어요?",
+  "text": "열쇠가 어디에 있어요?",
+  "who": "park",
+  "region": "beach"
+ },
+ {
+  "key": "열쇠가 어디에 있어요?",
+  "text": "열쇠가 어디에 있어요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "책상 위에 있어요.",
+  "text": "책상 위에 있어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "열쇠예요.",
+  "text": "열쇠예요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "위 책상에 있어요.",
+  "text": "위 책상에 있어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "고양이가 의자 아래에 있어요.",
+  "text": "고양이가 의자 아래에 있어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "park|편히 쉬세요. 바다가 아주 예뻐요!",
+  "text": "편히 쉬세요. 바다가 아주 예뻐요!",
+  "who": "park",
+  "region": "beach"
+ },
+ {
+  "key": "jung|어서 오세요. 해운대 우체국입니다.",
+  "text": "어서 오세요. 해운대 우체국입니다.",
+  "who": "jung",
+  "region": "beach"
+ },
+ {
+  "key": "jung|뭘 도와 드릴까요?",
+  "text": "뭘 도와 드릴까요?",
+  "who": "jung",
+  "region": "beach"
+ },
+ {
+  "key": "베트남에 소포를 보내고 싶어요.",
+  "text": "베트남에 소포를 보내고 싶어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "소포를 받았어요.",
+  "text": "소포를 받았어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "jung|소포가 무거워요. 이 킬로예요.",
+  "text": "소포가 무거워요. 이 킬로예요.",
+  "who": "jung",
+  "region": "beach"
+ },
+ {
+  "key": "jung|여기에 주소를 써 주세요.",
+  "text": "여기에 주소를 써 주세요.",
+  "who": "jung",
+  "region": "beach"
+ },
+ {
+  "key": "여기에 주소를 써 주세요.",
+  "text": "여기에 주소를 써 주세요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "네, 알겠어요.",
+  "text": "네, 알겠어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "주소예요.",
+  "text": "주소예요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "며칠 걸려요?",
+  "text": "며칠 걸려요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "며칠이에요?",
+  "text": "며칠이에요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "jung|일주일 걸려요.",
+  "text": "일주일 걸려요.",
+  "who": "jung",
+  "region": "beach"
+ },
+ {
+  "key": "일주일 걸려요.",
+  "text": "일주일 걸려요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "jung|누구에게 보내요?",
+  "text": "누구에게 보내요?",
+  "who": "jung",
+  "region": "beach"
+ },
+ {
+  "key": "어머니에게 편지를 보내요.",
+  "text": "어머니에게 편지를 보내요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "어머니가 보내요.",
+  "text": "어머니가 보내요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "어머니예요.",
+  "text": "어머니예요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "친구에게 엽서를 보내고 싶어요. 우표 한 장 주세요.",
+  "text": "친구에게 엽서를 보내고 싶어요. 우표 한 장 주세요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "jung|안녕히 가세요. 또 오세요!",
+  "text": "안녕히 가세요. 또 오세요!",
+  "who": "jung",
+  "region": "beach"
+ },
+ {
+  "key": "소포예요.",
+  "text": "소포예요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "dami|언니, 오빠! 오늘 제 생일이에요!",
+  "text": "언니, 오빠! 오늘 제 생일이에요!",
+  "who": "dami",
+  "region": "beach"
+ },
+ {
+  "key": "생일 축하해요!",
+  "text": "생일 축하해요!",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "생일이에요.",
+  "text": "생일이에요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "몇 살이에요?",
+  "text": "몇 살이에요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "생일이에요?",
+  "text": "생일이에요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "dami|여덟 살이에요.",
+  "text": "여덟 살이에요.",
+  "who": "dami",
+  "region": "beach"
+ },
+ {
+  "key": "여덟 살이에요.",
+  "text": "여덟 살이에요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "열 살",
+  "text": "열 살",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "dami|생일이 언제예요?",
+  "text": "생일이 언제예요?",
+  "who": "dami",
+  "region": "beach"
+ },
+ {
+  "key": "생일이 언제예요?",
+  "text": "생일이 언제예요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "시월 구 일이에요.",
+  "text": "시월 구 일이에요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "아홉 살이에요.",
+  "text": "아홉 살이에요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "십월 구 일이에요.",
+  "text": "십월 구 일이에요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "dami|엄마가 저에게 케이크를 줬어요!",
+  "text": "엄마가 저에게 케이크를 줬어요!",
+  "who": "dami",
+  "region": "beach"
+ },
+ {
+  "key": "이거 선물이에요.",
+  "text": "이거 선물이에요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "선물을 받았어요.",
+  "text": "선물을 받았어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "생일 선물로 인형을 받고 싶어요.",
+  "text": "생일 선물로 인형을 받고 싶어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "dami|같이 케이크 먹어요!",
+  "text": "같이 케이크 먹어요!",
+  "who": "dami",
+  "region": "beach"
+ },
+ {
+  "key": "좋아요! 고마워요.",
+  "text": "좋아요! 고마워요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "케이크예요.",
+  "text": "케이크예요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "hana|안녕하세요! 저는 기자예요. 이름은 하나예요.",
+  "text": "안녕하세요! 저는 기자예요. 이름은 하나예요.",
+  "who": "hana",
+  "region": "city"
+ },
+ {
+  "key": "hana|오늘 명동에서 사람들의 직업을 물어봐요.",
+  "text": "오늘 명동에서 사람들의 직업을 물어봐요.",
+  "who": "hana",
+  "region": "city"
+ },
+ {
+  "key": "안녕하세요! 반가워요.",
+  "text": "안녕하세요! 반가워요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "hana|무슨 일을 하세요?",
+  "text": "무슨 일을 하세요?",
+  "who": "hana",
+  "region": "city"
+ },
+ {
+  "key": "무슨 일을 하세요?",
+  "text": "무슨 일을 하세요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "저는 학생이세요.",
+  "text": "저는 학생이세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "무슨 일이에요?",
+  "text": "무슨 일이에요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "hana|저는 방송국에서 일해요. 아버지는 무슨 일을 하세요?",
+  "text": "저는 방송국에서 일해요. 아버지는 무슨 일을 하세요?",
+  "who": "hana",
+  "region": "city"
+ },
+ {
+  "key": "아버지는 회사에서 일하세요.",
+  "text": "아버지는 회사에서 일하세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "저는 회사에서 일해요.",
+  "text": "저는 회사에서 일해요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "아버지는 회사원이에요?",
+  "text": "아버지는 회사원이에요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "hana|꿈이 뭐예요?",
+  "text": "꿈이 뭐예요?",
+  "who": "hana",
+  "region": "city"
+ },
+ {
+  "key": "꿈이 뭐예요?",
+  "text": "꿈이 뭐예요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "가수가 되고 싶어요.",
+  "text": "가수가 되고 싶어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "가수예요.",
+  "text": "가수예요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "가수를 되고 싶어요.",
+  "text": "가수를 되고 싶어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "우리 아버지는 택시 운전기사세요. 매일 서울에서 일하세요.",
+  "text": "우리 아버지는 택시 운전기사세요. 매일 서울에서 일하세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "hana|인터뷰 고마워요! 꿈을 꼭 이루세요!",
+  "text": "인터뷰 고마워요! 꿈을 꼭 이루세요!",
+  "who": "hana",
+  "region": "city"
+ },
+ {
+  "key": "고맙습니다!",
+  "text": "고맙습니다!",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "기자예요.",
+  "text": "기자예요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "yoon|어서 오세요. 명동 은행입니다. 뭘 도와 드릴까요?",
+  "text": "어서 오세요. 명동 은행입니다. 뭘 도와 드릴까요?",
+  "who": "yoon",
+  "region": "city"
+ },
+ {
+  "key": "환전하고 싶어요.",
+  "text": "환전하고 싶어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "환전이에요.",
+  "text": "환전이에요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "달러를 원으로 바꿔 주세요.",
+  "text": "달러를 원으로 바꿔 주세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "원을 달러로 바꿔 주세요.",
+  "text": "원을 달러로 바꿔 주세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "달러를 원에 바꿔 주세요.",
+  "text": "달러를 원에 바꿔 주세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "yoon|얼마 바꿔 드릴까요?",
+  "text": "얼마 바꿔 드릴까요?",
+  "who": "yoon",
+  "region": "city"
+ },
+ {
+  "key": "얼마 바꿔 드릴까요?",
+  "text": "얼마 바꿔 드릴까요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "백 달러요.",
+  "text": "백 달러요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "백 원이에요.",
+  "text": "백 원이에요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "yoon|여권 좀 보여 주세요.",
+  "text": "여권 좀 보여 주세요.",
+  "who": "yoon",
+  "region": "city"
+ },
+ {
+  "key": "여권 좀 보여 주세요.",
+  "text": "여권 좀 보여 주세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "네, 여기 있어요.",
+  "text": "네, 여기 있어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "여권이에요?",
+  "text": "여권이에요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "yoon|십삼만 원이에요. 여기 있습니다.",
+  "text": "십삼만 원이에요. 여기 있습니다.",
+  "who": "yoon",
+  "region": "city"
+ },
+ {
+  "key": "통장을 만들고 싶어요.",
+  "text": "통장을 만들고 싶어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "통장이에요.",
+  "text": "통장이에요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "yoon|여권이 있어야 해요.",
+  "text": "여권이 있어야 해요.",
+  "who": "yoon",
+  "region": "city"
+ },
+ {
+  "key": "여권이 있어야 해요.",
+  "text": "여권이 있어야 해요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "yoon|비밀번호를 눌러 주세요.",
+  "text": "비밀번호를 눌러 주세요.",
+  "who": "yoon",
+  "region": "city"
+ },
+ {
+  "key": "비밀번호를 눌러 주세요.",
+  "text": "비밀번호를 눌러 주세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "네, 눌렀어요.",
+  "text": "네, 눌렀어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "비밀번호예요.",
+  "text": "비밀번호예요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "베트남 돈을 한국 돈으로 바꾸고 싶어요.",
+  "text": "베트남 돈을 한국 돈으로 바꾸고 싶어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "yoon|감사합니다. 좋은 하루 되세요!",
+  "text": "감사합니다. 좋은 하루 되세요!",
+  "who": "yoon",
+  "region": "city"
+ },
+ {
+  "key": "하루예요.",
+  "text": "하루예요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "cho|무슨 일이에요? 도와 드릴까요?",
+  "text": "무슨 일이에요? 도와 드릴까요?",
+  "who": "cho",
+  "region": "city"
+ },
+ {
+  "key": "길을 잃었어요.",
+  "text": "길을 잃었어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "길이에요.",
+  "text": "길이에요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "cho|어디에 가요?",
+  "text": "어디에 가요?",
+  "who": "cho",
+  "region": "city"
+ },
+ {
+  "key": "명동역에 어떻게 가요?",
+  "text": "명동역에 어떻게 가요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "명동역이에요.",
+  "text": "명동역이에요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "명동역에 갔어요.",
+  "text": "명동역에 갔어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "cho|쭉 가서 사거리에서 오른쪽으로 도세요.",
+  "text": "쭉 가서 사거리에서 오른쪽으로 도세요.",
+  "who": "cho",
+  "region": "city"
+ },
+ {
+  "key": "쭉 가서 사거리에서 오른쪽으로 도세요.",
+  "text": "쭉 가서 사거리에서 오른쪽으로 도세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "사거리에서 오른쪽이요?",
+  "text": "사거리에서 오른쪽이요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "사거리에서 왼쪽이요?",
+  "text": "사거리에서 왼쪽이요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "cho|오른쪽으로 돌면 명동역이 있어요.",
+  "text": "오른쪽으로 돌면 명동역이 있어요.",
+  "who": "cho",
+  "region": "city"
+ },
+ {
+  "key": "오른쪽으로 돌면 명동역이 있어요.",
+  "text": "오른쪽으로 돌면 명동역이 있어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "cho|또 궁금한 거 있어요?",
+  "text": "또 궁금한 거 있어요?",
+  "who": "cho",
+  "region": "city"
+ },
+ {
+  "key": "이 근처에 약국이 있어요?",
+  "text": "이 근처에 약국이 있어요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "약국이에요.",
+  "text": "약국이에요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "cho|은행 건너편에 있어요.",
+  "text": "은행 건너편에 있어요.",
+  "who": "cho",
+  "region": "city"
+ },
+ {
+  "key": "은행 건너편에 있어요.",
+  "text": "은행 건너편에 있어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "이 길로 쭉 가세요.",
+  "text": "이 길로 쭉 가세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "여기에서 쭉 가세요. 사거리에서 왼쪽으로 도세요.",
+  "text": "여기에서 쭉 가세요. 사거리에서 왼쪽으로 도세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "cho|조심히 가세요!",
+  "text": "조심히 가세요!",
+  "who": "cho",
+  "region": "city"
+ },
+ {
+  "key": "감사합니다! 안녕히 계세요.",
+  "text": "감사합니다! 안녕히 계세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "감사합니다! 안녕히 가세요.",
+  "text": "감사합니다! 안녕히 가세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "ara|어서 오세요! 천천히 구경하세요.",
+  "text": "어서 오세요! 천천히 구경하세요.",
+  "who": "ara",
+  "region": "city"
+ },
+ {
+  "key": "ara|무슨 색을 좋아해요?",
+  "text": "무슨 색을 좋아해요?",
+  "who": "ara",
+  "region": "city"
+ },
+ {
+  "key": "무슨 색을 좋아해요?",
+  "text": "무슨 색을 좋아해요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "파란색을 좋아해요.",
+  "text": "파란색을 좋아해요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "파란색이에요?",
+  "text": "파란색이에요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "ara|이 파란 티셔츠 어때요? 요즘 인기가 많아요.",
+  "text": "이 파란 티셔츠 어때요? 요즘 인기가 많아요.",
+  "who": "ara",
+  "region": "city"
+ },
+ {
+  "key": "입어 봐도 돼요?",
+  "text": "입어 봐도 돼요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "입어요.",
+  "text": "입어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "입지 마세요.",
+  "text": "입지 마세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "ara|네, 입어 보세요. 탈의실은 저기예요.",
+  "text": "네, 입어 보세요. 탈의실은 저기예요.",
+  "who": "ara",
+  "region": "city"
+ },
+ {
+  "key": "ara|어때요? 사이즈 괜찮아요?",
+  "text": "어때요? 사이즈 괜찮아요?",
+  "who": "ara",
+  "region": "city"
+ },
+ {
+  "key": "이 옷이 좀 커요.",
+  "text": "이 옷이 좀 커요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "이 옷이 좀 작아요.",
+  "text": "이 옷이 좀 작아요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "더 작은 거 있어요?",
+  "text": "더 작은 거 있어요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "더 큰 거 있어요?",
+  "text": "더 큰 거 있어요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "작아요 거 있어요?",
+  "text": "작아요 거 있어요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "ara|네, 여기 있어요. 입어 보세요.",
+  "text": "네, 여기 있어요. 입어 보세요.",
+  "who": "ara",
+  "region": "city"
+ },
+ {
+  "key": "ara|정말 잘 어울려요!",
+  "text": "정말 잘 어울려요!",
+  "who": "ara",
+  "region": "city"
+ },
+ {
+  "key": "정말 잘 어울려요!",
+  "text": "정말 잘 어울려요!",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "고마워요! 이거 살게요.",
+  "text": "고마워요! 이거 살게요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "어울려요.",
+  "text": "어울려요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "이 노란 모자 써 봐도 돼요?",
+  "text": "이 노란 모자 써 봐도 돼요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "ara|감사합니다. 또 오세요!",
+  "text": "감사합니다. 또 오세요!",
+  "who": "ara",
+  "region": "city"
+ },
+ {
+  "key": "색깔이에요.",
+  "text": "색깔이에요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "sunja|어서 와요. 한옥마을에 처음 왔어요?",
+  "text": "어서 와요. 한옥마을에 처음 왔어요?",
+  "who": "sunja",
+  "region": "hanok"
+ },
+ {
+  "key": "네, 처음이에요.",
+  "text": "네, 처음이에요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "네, 한옥이에요.",
+  "text": "네, 한옥이에요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "sunja|곧 설날이에요. 한국의 큰 명절이에요.",
+  "text": "곧 설날이에요. 한국의 큰 명절이에요.",
+  "who": "sunja",
+  "region": "hanok"
+ },
+ {
+  "key": "sunja|설날 때 가족들이 모두 고향에 와요.",
+  "text": "설날 때 가족들이 모두 고향에 와요.",
+  "who": "sunja",
+  "region": "hanok"
+ },
+ {
+  "key": "sunja|설날 아침에 떡국을 먹고 어른들께 세배를 해요.",
+  "text": "설날 아침에 떡국을 먹고 어른들께 세배를 해요.",
+  "who": "sunja",
+  "region": "hanok"
+ },
+ {
+  "key": "sunja|세배할 때 이렇게 말해요. 해 봐요!",
+  "text": "세배할 때 이렇게 말해요. 해 봐요!",
+  "who": "sunja",
+  "region": "hanok"
+ },
+ {
+  "key": "새해 복 많이 받으세요!",
+  "text": "새해 복 많이 받으세요!",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "sunja|아이고, 착하다! 여기 세뱃돈이에요.",
+  "text": "아이고, 착하다! 여기 세뱃돈이에요.",
+  "who": "sunja",
+  "region": "hanok"
+ },
+ {
+  "key": "감사합니다, 할머니!",
+  "text": "감사합니다, 할머니!",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "세뱃돈이에요.",
+  "text": "세뱃돈이에요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "sunja|한복을 입어 봤어요?",
+  "text": "한복을 입어 봤어요?",
+  "who": "sunja",
+  "region": "hanok"
+ },
+ {
+  "key": "한복을 입어 봤어요?",
+  "text": "한복을 입어 봤어요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "아니요, 아직 안 입어 봤어요.",
+  "text": "아니요, 아직 안 입어 봤어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "네, 한복이에요.",
+  "text": "네, 한복이에요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "한복을 입어 봐요.",
+  "text": "한복을 입어 봐요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "sunja|그럼 오늘 한번 입어 봐요. 정말 예뻐요.",
+  "text": "그럼 오늘 한번 입어 봐요. 정말 예뻐요.",
+  "who": "sunja",
+  "region": "hanok"
+ },
+ {
+  "key": "sunja|베트남에도 설날이 있어요?",
+  "text": "베트남에도 설날이 있어요?",
+  "who": "sunja",
+  "region": "hanok"
+ },
+ {
+  "key": "베트남에도 설날이 있어요?",
+  "text": "베트남에도 설날이 있어요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "네, 베트남에도 설날이 있어요.",
+  "text": "네, 베트남에도 설날이 있어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "아니요, 베트남 사람이에요.",
+  "text": "아니요, 베트남 사람이에요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "설날에 떡국을 먹어요.",
+  "text": "설날에 떡국을 먹어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "설날에 할머니께 세배를 했어요. 그리고 세뱃돈을 받았어요.",
+  "text": "설날에 할머니께 세배를 했어요. 그리고 세뱃돈을 받았어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "sunja|설날에 또 놀러 와요!",
+  "text": "설날에 또 놀러 와요!",
+  "who": "sunja",
+  "region": "hanok"
+ },
+ {
+  "key": "네, 할머니! 안녕히 계세요.",
+  "text": "네, 할머니! 안녕히 계세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "네, 안녕히 가세요.",
+  "text": "네, 안녕히 가세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "oksun|어서 오세요! 전주는 비빔밥이 유명해요.",
+  "text": "어서 오세요! 전주는 비빔밥이 유명해요.",
+  "who": "oksun",
+  "region": "hanok"
+ },
+ {
+  "key": "oksun|오늘은 같이 비빔밥을 만들어 봐요.",
+  "text": "오늘은 같이 비빔밥을 만들어 봐요.",
+  "who": "oksun",
+  "region": "hanok"
+ },
+ {
+  "key": "좋아요! 같이 만들어요.",
+  "text": "좋아요! 같이 만들어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "비빔밥이에요.",
+  "text": "비빔밥이에요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "oksun|저는 지금 채소를 썰고 있어요. 손님은 뭐 하고 있어요?",
+  "text": "저는 지금 채소를 썰고 있어요. 손님은 뭐 하고 있어요?",
+  "who": "oksun",
+  "region": "hanok"
+ },
+ {
+  "key": "저는 물을 끓이고 있어요.",
+  "text": "저는 물을 끓이고 있어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "물을 끓였어요?",
+  "text": "물을 끓였어요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "물을 끓이세요.",
+  "text": "물을 끓이세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "oksun|고추장을 넣어 보세요.",
+  "text": "고추장을 넣어 보세요.",
+  "who": "oksun",
+  "region": "hanok"
+ },
+ {
+  "key": "고추장을 넣어 보세요.",
+  "text": "고추장을 넣어 보세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "네, 조금 넣을게요.",
+  "text": "네, 조금 넣을게요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "고추장이 없어요.",
+  "text": "고추장이 없어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "oksun|잘 섞어 보세요.",
+  "text": "잘 섞어 보세요.",
+  "who": "oksun",
+  "region": "hanok"
+ },
+ {
+  "key": "잘 섞어 보세요.",
+  "text": "잘 섞어 보세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "oksun|맛이 어때요?",
+  "text": "맛이 어때요?",
+  "who": "oksun",
+  "region": "hanok"
+ },
+ {
+  "key": "맛이 어때요?",
+  "text": "맛이 어때요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "조금 짜요.",
+  "text": "조금 짜요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "짜요 맛이에요.",
+  "text": "짜요 맛이에요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "맛이 없어요?",
+  "text": "맛이 없어요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "oksun|그럼 밥을 조금 더 넣어 보세요. 이제 어때요?",
+  "text": "그럼 밥을 조금 더 넣어 보세요. 이제 어때요?",
+  "who": "oksun",
+  "region": "hanok"
+ },
+ {
+  "key": "고추장을 넣어요.",
+  "text": "고추장을 넣어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "지금 엄마는 부엌에서 떡국을 끓이고 있어요.",
+  "text": "지금 엄마는 부엌에서 떡국을 끓이고 있어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "oksun|잘했어요! 이제 같이 먹어요.",
+  "text": "잘했어요! 이제 같이 먹어요.",
+  "who": "oksun",
+  "region": "hanok"
+ },
+ {
+  "key": "잘 먹었습니다.",
+  "text": "잘 먹었습니다.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "jiho|흑흑…",
+  "text": "흑흑…",
+  "who": "jiho",
+  "region": "hanok"
+ },
+ {
+  "key": "왜요? 무슨 일이에요?",
+  "text": "왜요? 무슨 일이에요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "jiho|연이 나무에 걸렸어요. 너무 슬퍼요.",
+  "text": "연이 나무에 걸렸어요. 너무 슬퍼요.",
+  "who": "jiho",
+  "region": "hanok"
+ },
+ {
+  "key": "jiho|연이 나무에 걸려서 슬퍼요.",
+  "text": "연이 나무에 걸려서 슬퍼요.",
+  "who": "jiho",
+  "region": "hanok"
+ },
+ {
+  "key": "연이 나무에 걸려서 슬퍼요.",
+  "text": "연이 나무에 걸려서 슬퍼요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "걱정하지 마세요.",
+  "text": "걱정하지 마세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "기뻐요!",
+  "text": "기뻐요!",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "슬퍼서 좋아요.",
+  "text": "슬퍼서 좋아요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "jiho|기분이 어때요?",
+  "text": "기분이 어때요?",
+  "who": "jiho",
+  "region": "hanok"
+ },
+ {
+  "key": "기분이 어때요?",
+  "text": "기분이 어때요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "많이 걸어서 피곤해요.",
+  "text": "많이 걸어서 피곤해요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "피곤해서 많이 걸어요.",
+  "text": "피곤해서 많이 걸어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "피곤하지 마세요.",
+  "text": "피곤하지 마세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "jiho|어! 바람이 불어서 연이 떨어졌어요!",
+  "text": "어! 바람이 불어서 연이 떨어졌어요!",
+  "who": "jiho",
+  "region": "hanok"
+ },
+ {
+  "key": "jiho|이제 정말 기뻐요! 고마워요!",
+  "text": "이제 정말 기뻐요! 고마워요!",
+  "who": "jiho",
+  "region": "hanok"
+ },
+ {
+  "key": "와, 연이 정말 예쁘네요!",
+  "text": "와, 연이 정말 예쁘네요!",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "연이 예뻤어요.",
+  "text": "연이 예뻤어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "연이 예쁘세요.",
+  "text": "연이 예쁘세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "어제 잠을 못 자서 너무 피곤해요.",
+  "text": "어제 잠을 못 자서 너무 피곤해요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "jiho|같이 연 날려요! 진짜 신나요!",
+  "text": "같이 연 날려요! 진짜 신나요!",
+  "who": "jiho",
+  "region": "hanok"
+ },
+ {
+  "key": "좋아요! 같이 놀아요.",
+  "text": "좋아요! 같이 놀아요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "슬퍼요.",
+  "text": "슬퍼요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "han|어서 오십시오. 한옥 민박입니다.",
+  "text": "어서 오십시오. 한옥 민박입니다.",
+  "who": "han",
+  "region": "hanok"
+ },
+ {
+  "key": "han|신발을 벗고 들어오세요.",
+  "text": "신발을 벗고 들어오세요.",
+  "who": "han",
+  "region": "hanok"
+ },
+ {
+  "key": "신발을 벗고 들어오세요.",
+  "text": "신발을 벗고 들어오세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "네, 알겠습니다.",
+  "text": "네, 알겠습니다.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "신발을 신어요.",
+  "text": "신발을 신어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "han|처음 뵙겠습니다.",
+  "text": "처음 뵙겠습니다.",
+  "who": "han",
+  "region": "hanok"
+ },
+ {
+  "key": "처음 뵙겠습니다.",
+  "text": "처음 뵙겠습니다.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "han|저는 한민수입니다. 손님은 어디에서 오셨습니까?",
+  "text": "저는 한민수입니다. 손님은 어디에서 오셨습니까?",
+  "who": "han",
+  "region": "hanok"
+ },
+ {
+  "key": "저는 베트남에서 왔습니다.",
+  "text": "저는 베트남에서 왔습니다.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "저는 베트남에서 왔습니까?",
+  "text": "저는 베트남에서 왔습니까?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "한민수입니다.",
+  "text": "한민수입니다.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "han|여기 앉으세요. 차 좀 드세요.",
+  "text": "여기 앉으세요. 차 좀 드세요.",
+  "who": "han",
+  "region": "hanok"
+ },
+ {
+  "key": "여기 앉으세요. 차 좀 드세요.",
+  "text": "여기 앉으세요. 차 좀 드세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "잘 마시겠습니다.",
+  "text": "잘 마시겠습니다.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "차를 드세요.",
+  "text": "차를 드세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "han|한옥 방은 온돌이에요. 바닥이 따뜻해요.",
+  "text": "한옥 방은 온돌이에요. 바닥이 따뜻해요.",
+  "who": "han",
+  "region": "hanok"
+ },
+ {
+  "key": "와, 방이 정말 따뜻하네요!",
+  "text": "와, 방이 정말 따뜻하네요!",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "방이 따뜻했어요.",
+  "text": "방이 따뜻했어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "방이 추워요.",
+  "text": "방이 추워요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "han|저녁 드셨어요?",
+  "text": "저녁 드셨어요?",
+  "who": "han",
+  "region": "hanok"
+ },
+ {
+  "key": "네, 비빔밥을 먹었어요.",
+  "text": "네, 비빔밥을 먹었어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "네, 비빔밥을 드셨어요.",
+  "text": "네, 비빔밥을 드셨어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "저녁이에요.",
+  "text": "저녁이에요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "할아버지는 지금 방에서 주무세요.",
+  "text": "할아버지는 지금 방에서 주무세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "han|편하게 쉬세요. 안녕히 주무세요.",
+  "text": "편하게 쉬세요. 안녕히 주무세요.",
+  "who": "han",
+  "region": "hanok"
+ },
+ {
+  "key": "할아버지도 안녕히 주무세요.",
+  "text": "할아버지도 안녕히 주무세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "잘 자.",
+  "text": "잘 자.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "dohyun|안녕하세요! 저는 축구 코치 도현이에요.",
+  "text": "안녕하세요! 저는 축구 코치 도현이에요.",
+  "who": "dohyun",
+  "region": "jeju"
+ },
+ {
+  "key": "dohyun|오늘 우리 팀 경기가 있어요. 같이 연습해요!",
+  "text": "오늘 우리 팀 경기가 있어요. 같이 연습해요!",
+  "who": "dohyun",
+  "region": "jeju"
+ },
+ {
+  "key": "좋아요! 같이 연습해요.",
+  "text": "좋아요! 같이 연습해요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "경기예요.",
+  "text": "경기예요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "dohyun|무슨 운동을 좋아해요?",
+  "text": "무슨 운동을 좋아해요?",
+  "who": "dohyun",
+  "region": "jeju"
+ },
+ {
+  "key": "무슨 운동을 좋아해요?",
+  "text": "무슨 운동을 좋아해요?",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "농구하는 것을 좋아해요.",
+  "text": "농구하는 것을 좋아해요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "농구해요 좋아해요.",
+  "text": "농구해요 좋아해요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "농구예요.",
+  "text": "농구예요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "dohyun|그럼 수영도 해요? 제주도 바다는 정말 좋아요.",
+  "text": "그럼 수영도 해요? 제주도 바다는 정말 좋아요.",
+  "who": "dohyun",
+  "region": "jeju"
+ },
+ {
+  "key": "저는 수영을 못 해요.",
+  "text": "저는 수영을 못 해요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "수영을 못 좋아해요.",
+  "text": "수영을 못 좋아해요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "수영해요.",
+  "text": "수영해요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "dohyun|괜찮아요. 다음에 제가 가르쳐 줄게요.",
+  "text": "괜찮아요. 다음에 제가 가르쳐 줄게요.",
+  "who": "dohyun",
+  "region": "jeju"
+ },
+ {
+  "key": "dohyun|이제 경기 시작이에요! 같이 응원해요!",
+  "text": "이제 경기 시작이에요! 같이 응원해요!",
+  "who": "dohyun",
+  "region": "jeju"
+ },
+ {
+  "key": "우리 팀, 화이팅!",
+  "text": "우리 팀, 화이팅!",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "우리 팀이 졌어요.",
+  "text": "우리 팀이 졌어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "dohyun|골! 골! 경기가 끝났어요. 이 대 영!",
+  "text": "골! 골! 경기가 끝났어요. 이 대 영!",
+  "who": "dohyun",
+  "region": "jeju"
+ },
+ {
+  "key": "우리 팀이 이겼어요!",
+  "text": "우리 팀이 이겼어요!",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "우리 팀이 이겨요?",
+  "text": "우리 팀이 이겨요?",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "우리 팀이 응원해요.",
+  "text": "우리 팀이 응원해요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "어제 우리 팀이 축구 경기에서 이겼어요.",
+  "text": "어제 우리 팀이 축구 경기에서 이겼어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "dohyun|내일 또 같이 축구할까요?",
+  "text": "내일 또 같이 축구할까요?",
+  "who": "dohyun",
+  "region": "jeju"
+ },
+ {
+  "key": "내일 또 같이 축구할까요?",
+  "text": "내일 또 같이 축구할까요?",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "좋아요! 내일 봐요.",
+  "text": "좋아요! 내일 봐요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "축구했어요.",
+  "text": "축구했어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "seo|어서 오세요. 저는 약사 서지은이에요.",
+  "text": "어서 오세요. 저는 약사 서지은이에요.",
+  "who": "seo",
+  "region": "jeju"
+ },
+ {
+  "key": "seo|어디가 아파요?",
+  "text": "어디가 아파요?",
+  "who": "seo",
+  "region": "jeju"
+ },
+ {
+  "key": "목이 아프고 기침을 해요.",
+  "text": "목이 아프고 기침을 해요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "목이에요.",
+  "text": "목이에요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "기침이 아파요.",
+  "text": "기침이 아파요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "seo|감기네요. 이 알약을 드세요.",
+  "text": "감기네요. 이 알약을 드세요.",
+  "who": "seo",
+  "region": "jeju"
+ },
+ {
+  "key": "하루에 몇 번 먹어요?",
+  "text": "하루에 몇 번 먹어요?",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "몇 시예요?",
+  "text": "몇 시예요?",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "seo|하루에 세 번 드세요.",
+  "text": "하루에 세 번 드세요.",
+  "who": "seo",
+  "region": "jeju"
+ },
+ {
+  "key": "하루에 세 번 드세요.",
+  "text": "하루에 세 번 드세요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "네, 하루에 세 번 먹을게요.",
+  "text": "네, 하루에 세 번 먹을게요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "네, 하루에 삼 번 먹을게요.",
+  "text": "네, 하루에 삼 번 먹을게요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "네, 한 번 먹을게요.",
+  "text": "네, 한 번 먹을게요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "seo|식사 후에 드세요.",
+  "text": "식사 후에 드세요.",
+  "who": "seo",
+  "region": "jeju"
+ },
+ {
+  "key": "식사 후에 드세요.",
+  "text": "식사 후에 드세요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "seo|자기 전에 이 약을 드세요.",
+  "text": "자기 전에 이 약을 드세요.",
+  "who": "seo",
+  "region": "jeju"
+ },
+ {
+  "key": "자기 전에 이 약을 드세요.",
+  "text": "자기 전에 이 약을 드세요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "네, 자기 전에 먹을게요.",
+  "text": "네, 자기 전에 먹을게요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "네, 자고 전에 먹을게요.",
+  "text": "네, 자고 전에 먹을게요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "네, 잔 후에 먹을게요.",
+  "text": "네, 잔 후에 먹을게요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "seo|어머, 다리는 왜 그래요?",
+  "text": "어머, 다리는 왜 그래요?",
+  "who": "seo",
+  "region": "jeju"
+ },
+ {
+  "key": "넘어져서 다리를 다쳤어요.",
+  "text": "넘어져서 다리를 다쳤어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "다쳐서 넘어졌어요.",
+  "text": "다쳐서 넘어졌어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "다리예요.",
+  "text": "다리예요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "seo|여기 연고하고 밴드예요. 하루에 두 번 바르세요.",
+  "text": "여기 연고하고 밴드예요. 하루에 두 번 바르세요.",
+  "who": "seo",
+  "region": "jeju"
+ },
+ {
+  "key": "감사합니다. 모두 얼마예요?",
+  "text": "감사합니다. 모두 얼마예요?",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "연고예요.",
+  "text": "연고예요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "seo|모두 팔천 원이에요.",
+  "text": "모두 팔천 원이에요.",
+  "who": "seo",
+  "region": "jeju"
+ },
+ {
+  "key": "seo|빨리 나으세요.",
+  "text": "빨리 나으세요.",
+  "who": "seo",
+  "region": "jeju"
+ },
+ {
+  "key": "빨리 나으세요.",
+  "text": "빨리 나으세요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "어제 계단에서 넘어져서 팔을 다쳤어요.",
+  "text": "어제 계단에서 넘어져서 팔을 다쳤어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "고맙습니다. 안녕히 계세요.",
+  "text": "고맙습니다. 안녕히 계세요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "mira|어서 와요! 제주 게스트하우스예요.",
+  "text": "어서 와요! 제주 게스트하우스예요.",
+  "who": "mira",
+  "region": "jeju"
+ },
+ {
+  "key": "mira|아이고, 오늘 집안일이 너무 많아요.",
+  "text": "아이고, 오늘 집안일이 너무 많아요.",
+  "who": "mira",
+  "region": "jeju"
+ },
+ {
+  "key": "mira|혹시 오늘 바빠요?",
+  "text": "혹시 오늘 바빠요?",
+  "who": "mira",
+  "region": "jeju"
+ },
+ {
+  "key": "오늘은 바쁘지 않아요.",
+  "text": "오늘은 바쁘지 않아요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "바쁘지 않았어요.",
+  "text": "바쁘지 않았어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "안 바쁘지 않아요.",
+  "text": "안 바쁘지 않아요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "제가 도와 드릴게요.",
+  "text": "제가 도와 드릴게요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "도와 주세요.",
+  "text": "도와 주세요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "제가 도와 드렸어요.",
+  "text": "제가 도와 드렸어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "mira|고마워요! 그럼 같이 해요.",
+  "text": "고마워요! 그럼 같이 해요.",
+  "who": "mira",
+  "region": "jeju"
+ },
+ {
+  "key": "mira|저는 빨래할게요. 설거지는 누가 할까요?",
+  "text": "저는 빨래할게요. 설거지는 누가 할까요?",
+  "who": "mira",
+  "region": "jeju"
+ },
+ {
+  "key": "설거지는 제가 할게요.",
+  "text": "설거지는 제가 할게요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "설거지는 제가 했어요.",
+  "text": "설거지는 제가 했어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "설거지해 주세요.",
+  "text": "설거지해 주세요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "mira|설거지 후에 쓰레기도 버려 주세요.",
+  "text": "설거지 후에 쓰레기도 버려 주세요.",
+  "who": "mira",
+  "region": "jeju"
+ },
+ {
+  "key": "쓰레기는 어디에 버려요?",
+  "text": "쓰레기는 어디에 버려요?",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "쓰레기를 버리세요.",
+  "text": "쓰레기를 버리세요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "mira|저기 문 옆에 버리세요. 제주도는 분리수거를 잘 해요.",
+  "text": "저기 문 옆에 버리세요. 제주도는 분리수거를 잘 해요.",
+  "who": "mira",
+  "region": "jeju"
+ },
+ {
+  "key": "mira|방도 다 정리했어요. 어때요?",
+  "text": "방도 다 정리했어요. 어때요?",
+  "who": "mira",
+  "region": "jeju"
+ },
+ {
+  "key": "와, 정말 깨끗하네요!",
+  "text": "와, 정말 깨끗하네요!",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "방이 더러워요.",
+  "text": "방이 더러워요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "정말 깨끗했어요.",
+  "text": "정말 깨끗했어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "설거지는 제가 할게요. 엄마는 좀 쉬세요.",
+  "text": "설거지는 제가 할게요. 엄마는 좀 쉬세요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "mira|정말 고마워요. 덕분에 일이 빨리 끝났어요!",
+  "text": "정말 고마워요. 덕분에 일이 빨리 끝났어요!",
+  "who": "mira",
+  "region": "jeju"
+ },
+ {
+  "key": "아니에요. 다음에 또 도와 드릴게요.",
+  "text": "아니에요. 다음에 또 도와 드릴게요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "네, 고마워요.",
+  "text": "네, 고마워요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "taeho|반가워요! 저는 올레길 안내원 태호예요.",
+  "text": "반가워요! 저는 올레길 안내원 태호예요.",
+  "who": "taeho",
+  "region": "jeju"
+ },
+ {
+  "key": "taeho|같이 올레길을 걸어요. 제주도는 자연이 정말 아름다워요.",
+  "text": "같이 올레길을 걸어요. 제주도는 자연이 정말 아름다워요.",
+  "who": "taeho",
+  "region": "jeju"
+ },
+ {
+  "key": "taeho|여기 보세요. 바다하고 산이 다 보여요.",
+  "text": "여기 보세요. 바다하고 산이 다 보여요.",
+  "who": "taeho",
+  "region": "jeju"
+ },
+ {
+  "key": "경치가 정말 아름답네요!",
+  "text": "경치가 정말 아름답네요!",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "경치가 아름다웠어요.",
+  "text": "경치가 아름다웠어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "경치가 아름답어요.",
+  "text": "경치가 아름답어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "taeho|오늘은 하늘이 맑고 구름이 없어요. 밤에는 별이 정말 많아요.",
+  "text": "오늘은 하늘이 맑고 구름이 없어요. 밤에는 별이 정말 많아요.",
+  "who": "taeho",
+  "region": "jeju"
+ },
+ {
+  "key": "taeho|제주도에는 돌하고 바람이 많아요. 저기 말도 있어요!",
+  "text": "제주도에는 돌하고 바람이 많아요. 저기 말도 있어요!",
+  "who": "taeho",
+  "region": "jeju"
+ },
+ {
+  "key": "taeho|저기 한라산이에요. 서울의 남산을 알아요? 어느 산이 더 높아요?",
+  "text": "저기 한라산이에요. 서울의 남산을 알아요? 어느 산이 더 높아요?",
+  "who": "taeho",
+  "region": "jeju"
+ },
+ {
+  "key": "한라산이 남산보다 더 높아요.",
+  "text": "한라산이 남산보다 더 높아요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "남산이 한라산보다 더 높아요.",
+  "text": "남산이 한라산보다 더 높아요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "한라산보다 남산이 더 높아요.",
+  "text": "한라산보다 남산이 더 높아요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "taeho|한라산은 한국에서 제일 높은 산이에요.",
+  "text": "한라산은 한국에서 제일 높은 산이에요.",
+  "who": "taeho",
+  "region": "jeju"
+ },
+ {
+  "key": "한라산은 한국에서 제일 높은 산이에요.",
+  "text": "한라산은 한국에서 제일 높은 산이에요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "taeho|어느 계절이 제일 좋아요?",
+  "text": "어느 계절이 제일 좋아요?",
+  "who": "taeho",
+  "region": "jeju"
+ },
+ {
+  "key": "어느 계절이 제일 좋아요?",
+  "text": "어느 계절이 제일 좋아요?",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "저는 가을이 제일 좋아요.",
+  "text": "저는 가을이 제일 좋아요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "가을이에요.",
+  "text": "가을이에요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "가을보다 좋아요.",
+  "text": "가을보다 좋아요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "taeho|저는 봄이 제일 좋아요. 봄에는 유채꽃이 정말 예뻐요.",
+  "text": "저는 봄이 제일 좋아요. 봄에는 유채꽃이 정말 예뻐요.",
+  "who": "taeho",
+  "region": "jeju"
+ },
+ {
+  "key": "오늘은 어제보다 더 추워요. 바람도 많이 불어요.",
+  "text": "오늘은 어제보다 더 추워요. 바람도 많이 불어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "taeho|오늘 같이 걸어서 정말 좋았어요.",
+  "text": "오늘 같이 걸어서 정말 좋았어요.",
+  "who": "taeho",
+  "region": "jeju"
+ },
+ {
+  "key": "저도요! 정말 감사합니다.",
+  "text": "저도요! 정말 감사합니다.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "네, 걸었어요.",
+  "text": "네, 걸었어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "네",
+  "text": "네",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "이름",
+  "text": "이름",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "저",
+  "text": "저",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "나라",
+  "text": "나라",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "사람",
+  "text": "사람",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "베트남 사람",
+  "text": "베트남 사람",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "한국 사람",
+  "text": "한국 사람",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "학생",
+  "text": "학생",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "선생님",
+  "text": "선생님",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "회사원",
+  "text": "회사원",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "의사",
+  "text": "의사",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "어느 나라 사람이에요?",
+  "text": "어느 나라 사람이에요?",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "할아버지",
+  "text": "할아버지",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "할머니",
+  "text": "할머니",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "아버지",
+  "text": "아버지",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "어머니",
+  "text": "어머니",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "동생",
+  "text": "동생",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "사진",
+  "text": "사진",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "있어요",
+  "text": "있어요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "없어요",
+  "text": "없어요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "몇 명",
+  "text": "몇 명",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "한 명",
+  "text": "한 명",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "두 명",
+  "text": "두 명",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "세 명",
+  "text": "세 명",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "네 명",
+  "text": "네 명",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "다섯 명",
+  "text": "다섯 명",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "여섯 명",
+  "text": "여섯 명",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "가족이 몇 명이에요?",
+  "text": "가족이 몇 명이에요?",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "집",
+  "text": "집",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "방",
+  "text": "방",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "거실",
+  "text": "거실",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "부엌",
+  "text": "부엌",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "화장실",
+  "text": "화장실",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "침대",
+  "text": "침대",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "책상",
+  "text": "책상",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "창문",
+  "text": "창문",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "여기",
+  "text": "여기",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "저기",
+  "text": "저기",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "어디",
+  "text": "어디",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "정류장",
+  "text": "정류장",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "벚꽃 마을",
+  "text": "벚꽃 마을",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "하숙집",
+  "text": "하숙집",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "연못",
+  "text": "연못",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "우체통",
+  "text": "우체통",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "마을 회관",
+  "text": "마을 회관",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "시장",
+  "text": "시장",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "자판기",
+  "text": "자판기",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "고양이",
+  "text": "고양이",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "꽃",
+  "text": "꽃",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "나무",
+  "text": "나무",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "일",
+  "text": "일",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "이",
+  "text": "이",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "삼",
+  "text": "삼",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "사",
+  "text": "사",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "오",
+  "text": "오",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "육",
+  "text": "육",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "칠",
+  "text": "칠",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "팔",
+  "text": "팔",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "구",
+  "text": "구",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "십",
+  "text": "십",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "백",
+  "text": "백",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "천",
+  "text": "천",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "만",
+  "text": "만",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "원",
+  "text": "원",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "돈",
+  "text": "돈",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "얼마",
+  "text": "얼마",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "과일",
+  "text": "과일",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "사과",
+  "text": "사과",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "바나나",
+  "text": "바나나",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "딸기",
+  "text": "딸기",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "수박",
+  "text": "수박",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "귤",
+  "text": "귤",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "포도",
+  "text": "포도",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "빵",
+  "text": "빵",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "우유",
+  "text": "우유",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "물",
+  "text": "물",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "밥",
+  "text": "밥",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "고기",
+  "text": "고기",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "좋아해요",
+  "text": "좋아해요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "맛있어요",
+  "text": "맛있어요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "딸기도 좋아해요.",
+  "text": "딸기도 좋아해요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "옷",
+  "text": "옷",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "모자",
+  "text": "모자",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "가방",
+  "text": "가방",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "치마",
+  "text": "치마",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "바지",
+  "text": "바지",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "이거",
+  "text": "이거",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "그거",
+  "text": "그거",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "저거",
+  "text": "저거",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "비싸요",
+  "text": "비싸요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "싸요",
+  "text": "싸요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "예뻐요",
+  "text": "예뻐요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "주세요",
+  "text": "주세요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "좀 깎아 주세요.",
+  "text": "좀 깎아 주세요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "식당",
+  "text": "식당",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "메뉴",
+  "text": "메뉴",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "떡볶이",
+  "text": "떡볶이",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "김밥",
+  "text": "김밥",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "라면",
+  "text": "라면",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "비빔밥",
+  "text": "비빔밥",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "하나",
+  "text": "하나",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "둘",
+  "text": "둘",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "셋",
+  "text": "셋",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "매워요",
+  "text": "매워요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "입구",
+  "text": "입구",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "편의점",
+  "text": "편의점",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "빵집",
+  "text": "빵집",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "약국",
+  "text": "약국",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "은행",
+  "text": "은행",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "꽃집",
+  "text": "꽃집",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "채소",
+  "text": "채소",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "생선",
+  "text": "생선",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "호떡",
+  "text": "호떡",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "다리",
+  "text": "다리",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "등",
+  "text": "등",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "강아지",
+  "text": "강아지",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "학교",
+  "text": "학교",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "교실",
+  "text": "교실",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "책",
+  "text": "책",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "공책",
+  "text": "공책",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "연필",
+  "text": "연필",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "볼펜",
+  "text": "볼펜",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "지우개",
+  "text": "지우개",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "시계",
+  "text": "시계",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "친구",
+  "text": "친구",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "수업",
+  "text": "수업",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "숙제",
+  "text": "숙제",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "시험",
+  "text": "시험",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "한국어",
+  "text": "한국어",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "공부해요",
+  "text": "공부해요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "어려워요",
+  "text": "어려워요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "쉬워요",
+  "text": "쉬워요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "재미있어요",
+  "text": "재미있어요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "누구",
+  "text": "누구",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "넷",
+  "text": "넷",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "다섯",
+  "text": "다섯",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "여섯",
+  "text": "여섯",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "일곱",
+  "text": "일곱",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "여덟",
+  "text": "여덟",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "아홉",
+  "text": "아홉",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "열",
+  "text": "열",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "시",
+  "text": "시",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "분",
+  "text": "분",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "반",
+  "text": "반",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "몇 시",
+  "text": "몇 시",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "지금",
+  "text": "지금",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "오늘",
+  "text": "오늘",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "내일",
+  "text": "내일",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "어제",
+  "text": "어제",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "아침",
+  "text": "아침",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "저녁",
+  "text": "저녁",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "월요일",
+  "text": "월요일",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "수요일",
+  "text": "수요일",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "목요일",
+  "text": "목요일",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "금요일",
+  "text": "금요일",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "토요일",
+  "text": "토요일",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "일요일",
+  "text": "일요일",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "무슨 요일",
+  "text": "무슨 요일",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "시작해요",
+  "text": "시작해요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "오늘 무슨 요일이에요?",
+  "text": "오늘 무슨 요일이에요?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "가요",
+  "text": "가요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "와요",
+  "text": "와요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "먹어요",
+  "text": "먹어요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "마셔요",
+  "text": "마셔요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "봐요",
+  "text": "봐요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "자요",
+  "text": "자요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "일어나요",
+  "text": "일어나요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "읽어요",
+  "text": "읽어요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "만나요",
+  "text": "만나요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "운동",
+  "text": "운동",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "도서관",
+  "text": "도서관",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "카페",
+  "text": "카페",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "커피",
+  "text": "커피",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "영화",
+  "text": "영화",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "주말",
+  "text": "주말",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "매일",
+  "text": "매일",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "버스",
+  "text": "버스",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "지하철",
+  "text": "지하철",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "택시",
+  "text": "택시",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "자전거",
+  "text": "자전거",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "기차",
+  "text": "기차",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "비행기",
+  "text": "비행기",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "역",
+  "text": "역",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "타요",
+  "text": "타요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "내려요",
+  "text": "내려요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "걸어서",
+  "text": "걸어서",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "멀어요",
+  "text": "멀어요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "가까워요",
+  "text": "가까워요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "어떻게",
+  "text": "어떻게",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "왼쪽",
+  "text": "왼쪽",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "오른쪽",
+  "text": "오른쪽",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "여기에서 멀어요?",
+  "text": "여기에서 멀어요?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "오른쪽으로 가세요.",
+  "text": "오른쪽으로 가세요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "여기에서 내려요.",
+  "text": "여기에서 내려요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "한국어 학교",
+  "text": "한국어 학교",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "서점",
+  "text": "서점",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "운동장",
+  "text": "운동장",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "신호등",
+  "text": "신호등",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "횡단보도",
+  "text": "횡단보도",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "봄역",
+  "text": "봄역",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "출구",
+  "text": "출구",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "아파트",
+  "text": "아파트",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "태극기",
+  "text": "태극기",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "화단",
+  "text": "화단",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "비둘기",
+  "text": "비둘기",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "날씨",
+  "text": "날씨",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "맑아요",
+  "text": "맑아요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "흐려요",
+  "text": "흐려요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "비가 와요",
+  "text": "비가 와요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "눈이 와요",
+  "text": "눈이 와요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "바람이 불어요",
+  "text": "바람이 불어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "더워요",
+  "text": "더워요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "추워요",
+  "text": "추워요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "따뜻해요",
+  "text": "따뜻해요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "시원해요",
+  "text": "시원해요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "여름",
+  "text": "여름",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "가을",
+  "text": "가을",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "겨울",
+  "text": "겨울",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "계절",
+  "text": "계절",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "어느",
+  "text": "어느",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "우산",
+  "text": "우산",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "취미",
+  "text": "취미",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "노래",
+  "text": "노래",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "노래해요",
+  "text": "노래해요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "춤을 춰요",
+  "text": "춤을 춰요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "음악",
+  "text": "음악",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "들어요",
+  "text": "들어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "기타",
+  "text": "기타",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "피아노",
+  "text": "피아노",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "쳐요",
+  "text": "쳐요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "그림을 그려요",
+  "text": "그림을 그려요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "사진을 찍어요",
+  "text": "사진을 찍어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "축구",
+  "text": "축구",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "수영",
+  "text": "수영",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "등산",
+  "text": "등산",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "요리",
+  "text": "요리",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "잘해요",
+  "text": "잘해요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "못해요",
+  "text": "못해요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "배워요",
+  "text": "배워요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "같이",
+  "text": "같이",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "몸",
+  "text": "몸",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "머리",
+  "text": "머리",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "눈",
+  "text": "눈",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "코",
+  "text": "코",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "입",
+  "text": "입",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "귀",
+  "text": "귀",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "손",
+  "text": "손",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "발",
+  "text": "발",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "배",
+  "text": "배",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "아파요",
+  "text": "아파요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "감기",
+  "text": "감기",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "열이 나요",
+  "text": "열이 나요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "약",
+  "text": "약",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "병원",
+  "text": "병원",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "간호사",
+  "text": "간호사",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "쉬어요",
+  "text": "쉬어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "여보세요",
+  "text": "여보세요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "전화해요",
+  "text": "전화해요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "휴대폰",
+  "text": "휴대폰",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "전화번호",
+  "text": "전화번호",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "약속",
+  "text": "약속",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "언제",
+  "text": "언제",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "시간 있어요?",
+  "text": "시간 있어요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "좋아요",
+  "text": "좋아요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "다음에",
+  "text": "다음에",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "기다려요",
+  "text": "기다려요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "늦어요",
+  "text": "늦어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "치킨",
+  "text": "치킨",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "한강",
+  "text": "한강",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "공원",
+  "text": "공원",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "매점",
+  "text": "매점",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "안내소",
+  "text": "안내소",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "분수",
+  "text": "분수",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "자전거 길",
+  "text": "자전거 길",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "유람선",
+  "text": "유람선",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "연",
+  "text": "연",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "텐트",
+  "text": "텐트",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "쓰레기통",
+  "text": "쓰레기통",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "수영 금지",
+  "text": "수영 금지",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "오리",
+  "text": "오리",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "여행",
+  "text": "여행",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "바다",
+  "text": "바다",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "산",
+  "text": "산",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "섬",
+  "text": "섬",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "구경해요",
+  "text": "구경해요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "표",
+  "text": "표",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "여권",
+  "text": "여권",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "서울",
+  "text": "서울",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "부산",
+  "text": "부산",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "제주도",
+  "text": "제주도",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "떠나요",
+  "text": "떠나요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "도착해요",
+  "text": "도착해요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "걸려요",
+  "text": "걸려요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "얼마나",
+  "text": "얼마나",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "호텔",
+  "text": "호텔",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "예약",
+  "text": "예약",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "열쇠",
+  "text": "열쇠",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "층",
+  "text": "층",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "엘리베이터",
+  "text": "엘리베이터",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "위",
+  "text": "위",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "아래",
+  "text": "아래",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "앞",
+  "text": "앞",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "뒤",
+  "text": "뒤",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "옆",
+  "text": "옆",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "안",
+  "text": "안",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "밖",
+  "text": "밖",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "우체국",
+  "text": "우체국",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "편지",
+  "text": "편지",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "소포",
+  "text": "소포",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "우표",
+  "text": "우표",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "엽서",
+  "text": "엽서",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "주소",
+  "text": "주소",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "보내요",
+  "text": "보내요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "받아요",
+  "text": "받아요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "써요",
+  "text": "써요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "무거워요",
+  "text": "무거워요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "가벼워요",
+  "text": "가벼워요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "일주일",
+  "text": "일주일",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "생일",
+  "text": "생일",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "선물",
+  "text": "선물",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "케이크",
+  "text": "케이크",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "축하해요",
+  "text": "축하해요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "파티",
+  "text": "파티",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "몇 월",
+  "text": "몇 월",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "며칠",
+  "text": "며칠",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "유월",
+  "text": "유월",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "시월",
+  "text": "시월",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "살",
+  "text": "살",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "나이",
+  "text": "나이",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "줘요",
+  "text": "줘요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "해운대",
+  "text": "해운대",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "해변",
+  "text": "해변",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "등대",
+  "text": "등대",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "모래",
+  "text": "모래",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "파도",
+  "text": "파도",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "조개",
+  "text": "조개",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "파라솔",
+  "text": "파라솔",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "횟집",
+  "text": "횟집",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "매표소",
+  "text": "매표소",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "항구",
+  "text": "항구",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "구조대",
+  "text": "구조대",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "갈매기",
+  "text": "갈매기",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "직업",
+  "text": "직업",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "기자",
+  "text": "기자",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "경찰",
+  "text": "경찰",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "요리사",
+  "text": "요리사",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "가수",
+  "text": "가수",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "배우",
+  "text": "배우",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "운전기사",
+  "text": "운전기사",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "회사",
+  "text": "회사",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "일해요",
+  "text": "일해요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "꿈",
+  "text": "꿈",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "되고 싶어요",
+  "text": "되고 싶어요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "환전",
+  "text": "환전",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "달러",
+  "text": "달러",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "동",
+  "text": "동",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "바꿔요",
+  "text": "바꿔요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "통장",
+  "text": "통장",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "카드",
+  "text": "카드",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "현금",
+  "text": "현금",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "찾아요",
+  "text": "찾아요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "비밀번호",
+  "text": "비밀번호",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "눌러요",
+  "text": "눌러요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "만들어요",
+  "text": "만들어요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "길",
+  "text": "길",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "지도",
+  "text": "지도",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "근처",
+  "text": "근처",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "똑바로",
+  "text": "똑바로",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "쭉",
+  "text": "쭉",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "사거리",
+  "text": "사거리",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "돌아요",
+  "text": "돌아요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "건너요",
+  "text": "건너요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "건너편",
+  "text": "건너편",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "색깔",
+  "text": "색깔",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "빨간색",
+  "text": "빨간색",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "파란색",
+  "text": "파란색",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "노란색",
+  "text": "노란색",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "하얀색",
+  "text": "하얀색",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "검은색",
+  "text": "검은색",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "초록색",
+  "text": "초록색",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "티셔츠",
+  "text": "티셔츠",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "입어요",
+  "text": "입어요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "신어요",
+  "text": "신어요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "커요",
+  "text": "커요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "작아요",
+  "text": "작아요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "어울려요",
+  "text": "어울려요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "명동",
+  "text": "명동",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "백화점",
+  "text": "백화점",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "화장품",
+  "text": "화장품",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "환전소",
+  "text": "환전소",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "파출소",
+  "text": "파출소",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "노점",
+  "text": "노점",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "어묵",
+  "text": "어묵",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "명동역",
+  "text": "명동역",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "광장",
+  "text": "광장",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "남산 타워",
+  "text": "남산 타워",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "동상",
+  "text": "동상",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "참새",
+  "text": "참새",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "명절",
+  "text": "명절",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "설날",
+  "text": "설날",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "추석",
+  "text": "추석",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "한복",
+  "text": "한복",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "고향",
+  "text": "고향",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "떡국",
+  "text": "떡국",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "세배",
+  "text": "세배",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "세뱃돈",
+  "text": "세뱃돈",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "송편",
+  "text": "송편",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "윷놀이",
+  "text": "윷놀이",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "냄비",
+  "text": "냄비",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "그릇",
+  "text": "그릇",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "숟가락",
+  "text": "숟가락",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "젓가락",
+  "text": "젓가락",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "썰어요",
+  "text": "썰어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "끓여요",
+  "text": "끓여요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "넣어요",
+  "text": "넣어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "섞어요",
+  "text": "섞어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "고추장",
+  "text": "고추장",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "맛",
+  "text": "맛",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "달아요",
+  "text": "달아요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "짜요",
+  "text": "짜요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "셔요",
+  "text": "셔요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "싱거워요",
+  "text": "싱거워요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "기분",
+  "text": "기분",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "기뻐요",
+  "text": "기뻐요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "슬퍼요",
+  "text": "슬퍼요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "화가 나요",
+  "text": "화가 나요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "피곤해요",
+  "text": "피곤해요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "심심해요",
+  "text": "심심해요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "무서워요",
+  "text": "무서워요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "행복해요",
+  "text": "행복해요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "걱정돼요",
+  "text": "걱정돼요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "왜",
+  "text": "왜",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "손님",
+  "text": "손님",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "들어오세요",
+  "text": "들어오세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "벗어요",
+  "text": "벗어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "차",
+  "text": "차",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "앉으세요",
+  "text": "앉으세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "드세요",
+  "text": "드세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "온돌",
+  "text": "온돌",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "이불",
+  "text": "이불",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "주무세요",
+  "text": "주무세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "잘 먹었습니다",
+  "text": "잘 먹었습니다",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "전주",
+  "text": "전주",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "한옥마을",
+  "text": "한옥마을",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "장독대",
+  "text": "장독대",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "한지",
+  "text": "한지",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "부채",
+  "text": "부채",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "민박",
+  "text": "민박",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "돌담",
+  "text": "돌담",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "정자",
+  "text": "정자",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "우물",
+  "text": "우물",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "그네",
+  "text": "그네",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "연꽃",
+  "text": "연꽃",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "홍시",
+  "text": "홍시",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "까치",
+  "text": "까치",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "경기",
+  "text": "경기",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "선수",
+  "text": "선수",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "팀",
+  "text": "팀",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "공",
+  "text": "공",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "차요",
+  "text": "차요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "던져요",
+  "text": "던져요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "달려요",
+  "text": "달려요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "이겨요",
+  "text": "이겨요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "져요",
+  "text": "져요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "응원해요",
+  "text": "응원해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "농구",
+  "text": "농구",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "야구",
+  "text": "야구",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "약사",
+  "text": "약사",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "목",
+  "text": "목",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "기침",
+  "text": "기침",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "콧물",
+  "text": "콧물",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "알약",
+  "text": "알약",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "하루에",
+  "text": "하루에",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "번",
+  "text": "번",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "식후",
+  "text": "식후",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "다쳤어요",
+  "text": "다쳤어요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "밴드",
+  "text": "밴드",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "연고",
+  "text": "연고",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "집안일",
+  "text": "집안일",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "청소해요",
+  "text": "청소해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "빨래해요",
+  "text": "빨래해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "설거지해요",
+  "text": "설거지해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "쓰레기",
+  "text": "쓰레기",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "버려요",
+  "text": "버려요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "분리수거",
+  "text": "분리수거",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "정리해요",
+  "text": "정리해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "깨끗해요",
+  "text": "깨끗해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "더러워요",
+  "text": "더러워요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "자연",
+  "text": "자연",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "경치",
+  "text": "경치",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "아름다워요",
+  "text": "아름다워요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "하늘",
+  "text": "하늘",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "구름",
+  "text": "구름",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "별",
+  "text": "별",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "돌",
+  "text": "돌",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "말",
+  "text": "말",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "높아요",
+  "text": "높아요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "낮아요",
+  "text": "낮아요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "넓어요",
+  "text": "넓어요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "조용해요",
+  "text": "조용해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "한라산",
+  "text": "한라산",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "돌하르방",
+  "text": "돌하르방",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "귤밭",
+  "text": "귤밭",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "유채꽃",
+  "text": "유채꽃",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "올레길",
+  "text": "올레길",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "초가집",
+  "text": "초가집",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "밭담",
+  "text": "밭담",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "바위",
+  "text": "바위",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "풍차",
+  "text": "풍차",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "공항",
+  "text": "공항",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "정낭",
+  "text": "정낭",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "조랑말",
+  "text": "조랑말",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "학생이에요",
+  "text": "학생이에요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "회사원이에요",
+  "text": "회사원이에요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "의사예요",
+  "text": "의사예요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "이에요",
+  "text": "이에요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "예요",
+  "text": "예요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "저는",
+  "text": "저는",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "이름은",
+  "text": "이름은",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "저는 학생이에요",
+  "text": "저는 학생이에요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "는",
+  "text": "는",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "은",
+  "text": "은",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "오빠가 있어요",
+  "text": "오빠가 있어요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "사진이 없어요",
+  "text": "사진이 없어요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "가",
+  "text": "가",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "저기에 있어요",
+  "text": "저기에 있어요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "방에 침대가 있어요",
+  "text": "방에 침대가 있어요",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "에",
+  "text": "에",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "백 원",
+  "text": "백 원",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "천 원",
+  "text": "천 원",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "오천 원",
+  "text": "오천 원",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "만 원",
+  "text": "만 원",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "만 오천 원",
+  "text": "만 오천 원",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "삼만 원",
+  "text": "삼만 원",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "삼천 원",
+  "text": "삼천 원",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "사과를 좋아해요",
+  "text": "사과를 좋아해요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "빵을 좋아해요",
+  "text": "빵을 좋아해요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "뭐를 좋아해요?",
+  "text": "뭐를 좋아해요?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "를",
+  "text": "를",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "을",
+  "text": "을",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "딸기도 좋아해요",
+  "text": "딸기도 좋아해요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "저도요",
+  "text": "저도요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "우유도 주세요",
+  "text": "우유도 주세요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "도",
+  "text": "도",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "이 모자",
+  "text": "이 모자",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "저거 얼마예요?",
+  "text": "저거 얼마예요?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "이거 주세요",
+  "text": "이거 주세요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "물 주세요",
+  "text": "물 주세요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "물 좀 주세요",
+  "text": "물 좀 주세요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "이 모자 주세요.",
+  "text": "이 모자 주세요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "김밥 하나 주세요",
+  "text": "김밥 하나 주세요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "라면 둘 주세요",
+  "text": "라면 둘 주세요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "떡볶이 셋 주세요",
+  "text": "떡볶이 셋 주세요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "라면 둘 주세요.",
+  "text": "라면 둘 주세요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "떡볶이하고 김밥",
+  "text": "떡볶이하고 김밥",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "우유하고 빵 주세요",
+  "text": "우유하고 빵 주세요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "아버지하고 어머니",
+  "text": "아버지하고 어머니",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "하고",
+  "text": "하고",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "안 어려워요",
+  "text": "안 어려워요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "안 가요",
+  "text": "안 가요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "안 비싸요",
+  "text": "안 비싸요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "공부 안 해요",
+  "text": "공부 안 해요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "공부 안 해요.",
+  "text": "공부 안 해요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "안 어려워요.",
+  "text": "안 어려워요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "한 시",
+  "text": "한 시",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "두 시",
+  "text": "두 시",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "세 시",
+  "text": "세 시",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "네 시",
+  "text": "네 시",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "다섯 시 십 분",
+  "text": "다섯 시 십 분",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "열두 시 반",
+  "text": "열두 시 반",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "아홉 시",
+  "text": "아홉 시",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "세 시 십 분",
+  "text": "세 시 십 분",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "세 시에",
+  "text": "세 시에",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "월요일에",
+  "text": "월요일에",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "아침에",
+  "text": "아침에",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "주말에",
+  "text": "주말에",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "오늘에 가요.",
+  "text": "오늘에 가요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "운동해요",
+  "text": "운동해요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "학교에 가요",
+  "text": "학교에 가요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "도서관에 가요",
+  "text": "도서관에 가요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "집에 와요",
+  "text": "집에 와요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "도서관에서 공부해요",
+  "text": "도서관에서 공부해요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "카페에서 커피를 마셔요",
+  "text": "카페에서 커피를 마셔요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "집에서 자요",
+  "text": "집에서 자요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "에서",
+  "text": "에서",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "버스로 가요",
+  "text": "버스로 가요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "지하철로 가요",
+  "text": "지하철로 가요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "택시로 와요",
+  "text": "택시로 와요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "걸어서 가요",
+  "text": "걸어서 가요",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "로",
+  "text": "로",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "춥다 → 추워요",
+  "text": "춥다 → 추워요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "덥다 → 더워요",
+  "text": "덥다 → 더워요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "쉽다 → 쉬워요",
+  "text": "쉽다 → 쉬워요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "어렵다 → 어려워요",
+  "text": "어렵다 → 어려워요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "가깝다 → 가까워요",
+  "text": "가깝다 → 가까워요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "맑고 따뜻해요",
+  "text": "맑고 따뜻해요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "춥고 바람이 불어요",
+  "text": "춥고 바람이 불어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "싸고 맛있어요",
+  "text": "싸고 맛있어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "밥을 먹고 커피를 마셔요",
+  "text": "밥을 먹고 커피를 마셔요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "춥고 바람이 불어요.",
+  "text": "춥고 바람이 불어요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "먹고",
+  "text": "먹고",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "수영할 수 있어요",
+  "text": "수영할 수 있어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "기타를 칠 수 있어요",
+  "text": "기타를 칠 수 있어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "한국어를 읽을 수 있어요",
+  "text": "한국어를 읽을 수 있어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "오늘은 갈 수 없어요",
+  "text": "오늘은 갈 수 없어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "못 가요",
+  "text": "못 가요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "먹을 수 있어요",
+  "text": "먹을 수 있어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "수영할 수 없어요.",
+  "text": "수영할 수 없어요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "가고 싶어요",
+  "text": "가고 싶어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "먹고 싶어요",
+  "text": "먹고 싶어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "배우고 싶어요",
+  "text": "배우고 싶어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "보고 싶어요",
+  "text": "보고 싶어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "뭐 하고 싶어요?",
+  "text": "뭐 하고 싶어요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "커피를 마시고 싶어요.",
+  "text": "커피를 마시고 싶어요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "가요 → 갔어요",
+  "text": "가요 → 갔어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "봐요 → 봤어요",
+  "text": "봐요 → 봤어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "먹어요 → 먹었어요",
+  "text": "먹어요 → 먹었어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "마셔요 → 마셨어요",
+  "text": "마셔요 → 마셨어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "해요 → 했어요",
+  "text": "해요 → 했어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "봤어요",
+  "text": "봤어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "공부했어요",
+  "text": "공부했어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "쉬세요",
+  "text": "쉬세요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "가세요",
+  "text": "가세요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "읽으세요",
+  "text": "읽으세요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "앉으세요.",
+  "text": "앉으세요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "가지 마세요",
+  "text": "가지 마세요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "먹지 마세요",
+  "text": "먹지 마세요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "수영하지 마세요",
+  "text": "수영하지 마세요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "걱정하지 마세요",
+  "text": "걱정하지 마세요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "커피를 마시지 마세요.",
+  "text": "커피를 마시지 마세요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "같이 갈까요?",
+  "text": "같이 갈까요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "뭐 먹을까요?",
+  "text": "뭐 먹을까요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "몇 시에 만날까요?",
+  "text": "몇 시에 만날까요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "영화를 볼까요?",
+  "text": "영화를 볼까요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "네, 그래요.",
+  "text": "네, 그래요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "같이 밥을 먹을까요?",
+  "text": "같이 밥을 먹을까요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "미안하지만 시간이 없어요",
+  "text": "미안하지만 시간이 없어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "비싸지만 맛있어요",
+  "text": "비싸지만 맛있어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "한국어는 어렵지만 재미있어요",
+  "text": "한국어는 어렵지만 재미있어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "춥지만 날씨가 맑아요",
+  "text": "춥지만 날씨가 맑아요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "비싸지만 맛있어요.",
+  "text": "비싸지만 맛있어요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "바다를 보러 왔어요",
+  "text": "바다를 보러 왔어요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "밥을 먹으러 가요",
+  "text": "밥을 먹으러 가요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "사진을 찍으러 가요",
+  "text": "사진을 찍으러 가요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "책을 사러 서점에 가요",
+  "text": "책을 사러 서점에 가요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "수영하러 가요",
+  "text": "수영하러 가요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "먹으러 가요",
+  "text": "먹으러 가요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "보내러",
+  "text": "보내러",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "제주도에 갈 거예요",
+  "text": "제주도에 갈 거예요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "내일 수영할 거예요",
+  "text": "내일 수영할 거예요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "사진을 찍을 거예요",
+  "text": "사진을 찍을 거예요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "주말에 뭐 할 거예요?",
+  "text": "주말에 뭐 할 거예요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "만날 거예요",
+  "text": "만날 거예요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "읽을 거예요",
+  "text": "읽을 거예요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "서울에서 부산까지",
+  "text": "서울에서 부산까지",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "집에서 학교까지",
+  "text": "집에서 학교까지",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "아홉 시부터 다섯 시까지",
+  "text": "아홉 시부터 다섯 시까지",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "얼마나 걸려요?",
+  "text": "얼마나 걸려요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "한 시간 걸려요",
+  "text": "한 시간 걸려요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "집에서 우체국까지",
+  "text": "집에서 우체국까지",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "부터",
+  "text": "부터",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "책상 위에 있어요",
+  "text": "책상 위에 있어요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "의자 아래에 있어요",
+  "text": "의자 아래에 있어요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "호텔 앞에 있어요",
+  "text": "호텔 앞에 있어요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "우체국 뒤에 있어요",
+  "text": "우체국 뒤에 있어요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "은행 옆에 있어요",
+  "text": "은행 옆에 있어요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "가방 안에 있어요",
+  "text": "가방 안에 있어요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "가방 안에 있어요.",
+  "text": "가방 안에 있어요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "일 층",
+  "text": "일 층",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "이 층",
+  "text": "이 층",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "오 층",
+  "text": "오 층",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "십 층",
+  "text": "십 층",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "지하 일 층",
+  "text": "지하 일 층",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "몇 층이에요?",
+  "text": "몇 층이에요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "삼 층",
+  "text": "삼 층",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "써 주세요",
+  "text": "써 주세요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "기다려 주세요",
+  "text": "기다려 주세요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "보내 주세요",
+  "text": "보내 주세요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "사진 좀 찍어 주세요",
+  "text": "사진 좀 찍어 주세요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "도와주세요",
+  "text": "도와주세요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "사진 좀 찍어 주세요.",
+  "text": "사진 좀 찍어 주세요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "기다려",
+  "text": "기다려",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "친구에게 편지를 써요",
+  "text": "친구에게 편지를 써요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "어머니에게 소포를 보내요",
+  "text": "어머니에게 소포를 보내요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "동생한테 선물을 줘요",
+  "text": "동생한테 선물을 줘요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "할머니께 드려요",
+  "text": "할머니께 드려요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "에게",
+  "text": "에게",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "베트남에 소포를 보내요.",
+  "text": "베트남에 소포를 보내요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "일월, 이월, 삼월…",
+  "text": "일월, 이월, 삼월…",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "시월 구 일",
+  "text": "시월 구 일",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "몇 월 며칠이에요?",
+  "text": "몇 월 며칠이에요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "유월 십오 일",
+  "text": "유월 십오 일",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "한 살",
+  "text": "한 살",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "여덟 살",
+  "text": "여덟 살",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "스무 살",
+  "text": "스무 살",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "나이가 어떻게 되세요?",
+  "text": "나이가 어떻게 되세요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "세 살",
+  "text": "세 살",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "어디에서 일하세요?",
+  "text": "어디에서 일하세요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "아버지는 회사에서 일하세요",
+  "text": "아버지는 회사에서 일하세요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "할머니는 책을 읽으세요",
+  "text": "할머니는 책을 읽으세요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "선생님이세요?",
+  "text": "선생님이세요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "가수가 되고 싶어요",
+  "text": "가수가 되고 싶어요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "의사가 되고 싶어요",
+  "text": "의사가 되고 싶어요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "선생님이 되고 싶어요",
+  "text": "선생님이 되고 싶어요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "경찰이 되고 싶어요.",
+  "text": "경찰이 되고 싶어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "달러를 원으로 바꿔요",
+  "text": "달러를 원으로 바꿔요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "큰 거로 바꿔 주세요",
+  "text": "큰 거로 바꿔 주세요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "오른쪽으로 가세요",
+  "text": "오른쪽으로 가세요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "이 길로 쭉 가세요",
+  "text": "이 길로 쭉 가세요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "으로",
+  "text": "으로",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "왼쪽으로 가세요.",
+  "text": "왼쪽으로 가세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "도와 드릴까요?",
+  "text": "도와 드릴까요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "바꿔 드릴까요?",
+  "text": "바꿔 드릴까요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "사진 찍어 드릴까요?",
+  "text": "사진 찍어 드릴까요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "네, 바꿔 주세요",
+  "text": "네, 바꿔 주세요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "아니요, 괜찮아요",
+  "text": "아니요, 괜찮아요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "네, 포장해 주세요.",
+  "text": "네, 포장해 주세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "여권이 있어야 해요",
+  "text": "여권이 있어야 해요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "돈을 찾아야 해요",
+  "text": "돈을 찾아야 해요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "숙제를 해야 해요",
+  "text": "숙제를 해야 해요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "일찍 일어나야 해요",
+  "text": "일찍 일어나야 해요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "해야 해요",
+  "text": "해야 해요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "쭉 가서 오른쪽으로 도세요",
+  "text": "쭉 가서 오른쪽으로 도세요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "길을 건너서 왼쪽으로 가세요",
+  "text": "길을 건너서 왼쪽으로 가세요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "은행에 가서 돈을 찾아요",
+  "text": "은행에 가서 돈을 찾아요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "친구를 만나서 영화를 봐요",
+  "text": "친구를 만나서 영화를 봐요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "가서",
+  "text": "가서",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "길을 건너서",
+  "text": "길을 건너서",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "쭉 가면 은행이 있어요",
+  "text": "쭉 가면 은행이 있어요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "오른쪽으로 돌면 명동역이에요",
+  "text": "오른쪽으로 돌면 명동역이에요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "비가 오면 집에 있어요",
+  "text": "비가 오면 집에 있어요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "시간이 있으면 같이 가요",
+  "text": "시간이 있으면 같이 가요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "시간이 있으면",
+  "text": "시간이 있으면",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "쭉 가면 약국이 있어요.",
+  "text": "쭉 가면 약국이 있어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "여기 앉아도 돼요?",
+  "text": "여기 앉아도 돼요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "사진 찍어도 돼요?",
+  "text": "사진 찍어도 돼요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "네, 입어 보세요",
+  "text": "네, 입어 보세요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "아니요, 찍으면 안 돼요",
+  "text": "아니요, 찍으면 안 돼요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "신어 봐도 돼요?",
+  "text": "신어 봐도 돼요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "작은 가방",
+  "text": "작은 가방",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "큰 신발",
+  "text": "큰 신발",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "예쁜 옷",
+  "text": "예쁜 옷",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "빨간 모자",
+  "text": "빨간 모자",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "파란 티셔츠",
+  "text": "파란 티셔츠",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "예쁜 가방",
+  "text": "예쁜 가방",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "큰",
+  "text": "큰",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "설날 때 고향에 가요",
+  "text": "설날 때 고향에 가요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "추석 때 송편을 먹어요",
+  "text": "추석 때 송편을 먹어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "세배할 때 한복을 입어요",
+  "text": "세배할 때 한복을 입어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "비가 올 때 우산을 써요",
+  "text": "비가 올 때 우산을 써요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "어릴 때 부산에 살았어요",
+  "text": "어릴 때 부산에 살았어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "갈",
+  "text": "갈",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "먹을 때",
+  "text": "먹을 때",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "네, 입어 봤어요",
+  "text": "네, 입어 봤어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "아니요, 아직 안 입어 봤어요",
+  "text": "아니요, 아직 안 입어 봤어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "떡국을 먹어 봤어요",
+  "text": "떡국을 먹어 봤어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "제주도에 가 봤어요?",
+  "text": "제주도에 가 봤어요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "송편을 먹어 봤어요?",
+  "text": "송편을 먹어 봤어요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "서울에 가 봤어요.",
+  "text": "서울에 가 봤어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "채소를 썰고 있어요",
+  "text": "채소를 썰고 있어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "물을 끓이고 있어요",
+  "text": "물을 끓이고 있어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "지금 뭐 하고 있어요?",
+  "text": "지금 뭐 하고 있어요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "비가 오고 있어요",
+  "text": "비가 오고 있어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "먹고 있어요",
+  "text": "먹고 있어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "섞고 있어요",
+  "text": "섞고 있어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "고추장을 넣어 보세요",
+  "text": "고추장을 넣어 보세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "잘 섞어 보세요",
+  "text": "잘 섞어 보세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "한번 먹어 보세요",
+  "text": "한번 먹어 보세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "한복을 입어 보세요",
+  "text": "한복을 입어 보세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "이 길로 가 보세요",
+  "text": "이 길로 가 보세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "한번 먹어 보세요.",
+  "text": "한번 먹어 보세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "들어 보세요",
+  "text": "들어 보세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "연이 걸려서 슬퍼요",
+  "text": "연이 걸려서 슬퍼요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "많이 걸어서 피곤해요",
+  "text": "많이 걸어서 피곤해요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "친구를 만나서 기뻐요",
+  "text": "친구를 만나서 기뻐요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "왜 늦었어요?",
+  "text": "왜 늦었어요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "버스가 안 와서 늦었어요",
+  "text": "버스가 안 와서 늦었어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "피곤해서",
+  "text": "피곤해서",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "비가 와서 집에 있어요.",
+  "text": "비가 와서 집에 있어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "연이 정말 예쁘네요!",
+  "text": "연이 정말 예쁘네요!",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "방이 따뜻하네요",
+  "text": "방이 따뜻하네요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "한국어를 잘하네요!",
+  "text": "한국어를 잘하네요!",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "비가 오네요",
+  "text": "비가 오네요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "맛있네요!",
+  "text": "맛있네요!",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "와, 맛있네요!",
+  "text": "와, 맛있네요!",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "정말 크네요!",
+  "text": "정말 크네요!",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "한옥 민박입니다",
+  "text": "한옥 민박입니다",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "처음 뵙겠습니다",
+  "text": "처음 뵙겠습니다",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "저는 베트남에서 왔습니다",
+  "text": "저는 베트남에서 왔습니다",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "어디에서 왔습니까?",
+  "text": "어디에서 왔습니까?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "먹습니다",
+  "text": "먹습니다",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "어디에 갑니까?",
+  "text": "어디에 갑니까?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "차 좀 드세요",
+  "text": "차 좀 드세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "안녕히 주무세요",
+  "text": "안녕히 주무세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "할머니는 방에 계세요",
+  "text": "할머니는 방에 계세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "저녁 드셨어요?",
+  "text": "저녁 드셨어요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "네, 먹었어요",
+  "text": "네, 먹었어요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "할머니, 밥 드세요.",
+  "text": "할머니, 밥 드세요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "농구하는 것을 좋아해요",
+  "text": "농구하는 것을 좋아해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "책 읽는 것을 좋아해요",
+  "text": "책 읽는 것을 좋아해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "노래하는 것을 좋아해요",
+  "text": "노래하는 것을 좋아해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "뭐 하는 것을 좋아해요?",
+  "text": "뭐 하는 것을 좋아해요?",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "걷는 걸 좋아해요",
+  "text": "걷는 걸 좋아해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "찍는",
+  "text": "찍는",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "음식을 만드는 것을 좋아해요.",
+  "text": "음식을 만드는 것을 좋아해요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "저는 수영을 못 해요",
+  "text": "저는 수영을 못 해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "매운 음식을 못 먹어요",
+  "text": "매운 음식을 못 먹어요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "어제 잠을 못 잤어요",
+  "text": "어제 잠을 못 잤어요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "다리가 아파서 못 가요",
+  "text": "다리가 아파서 못 가요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "농구 못 해요",
+  "text": "농구 못 해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "못 해요",
+  "text": "못 해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "김치를 못 먹어요.",
+  "text": "김치를 못 먹어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "하루에 세 번 드세요",
+  "text": "하루에 세 번 드세요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "일주일에 두 번 운동해요",
+  "text": "일주일에 두 번 운동해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "한 달에 한 번 가요",
+  "text": "한 달에 한 번 가요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "제주도에 두 번 가 봤어요",
+  "text": "제주도에 두 번 가 봤어요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "세",
+  "text": "세",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "일주일에 두 번 운동해요.",
+  "text": "일주일에 두 번 운동해요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "자기 전에 이 약을 드세요",
+  "text": "자기 전에 이 약을 드세요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "식사 후에 드세요",
+  "text": "식사 후에 드세요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "밥을 먹은 후에 산책해요",
+  "text": "밥을 먹은 후에 산책해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "수업 전에 숙제를 해요",
+  "text": "수업 전에 숙제를 해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "운동한 후에 물을 마셔요",
+  "text": "운동한 후에 물을 마셔요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "밥을 먹기",
+  "text": "밥을 먹기",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "운동한 후에",
+  "text": "운동한 후에",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "오늘은 바쁘지 않아요",
+  "text": "오늘은 바쁘지 않아요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "방이 더럽지 않아요",
+  "text": "방이 더럽지 않아요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "저는 고기를 먹지 않아요",
+  "text": "저는 고기를 먹지 않아요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "별로 춥지 않아요",
+  "text": "별로 춥지 않아요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "안 바빠요",
+  "text": "안 바빠요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "더럽지 않아요",
+  "text": "더럽지 않아요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "커피를 마시지 않아요.",
+  "text": "커피를 마시지 않아요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "제가 도와 드릴게요",
+  "text": "제가 도와 드릴게요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "설거지는 제가 할게요",
+  "text": "설거지는 제가 할게요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "내일 다시 올게요",
+  "text": "내일 다시 올게요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "이거 먹을게요",
+  "text": "이거 먹을게요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "빨리 갈게요",
+  "text": "빨리 갈게요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "제가 우산을 빌려 줄게요.",
+  "text": "제가 우산을 빌려 줄게요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "먹을게요",
+  "text": "먹을게요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "한라산이 남산보다 더 높아요",
+  "text": "한라산이 남산보다 더 높아요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "오늘이 어제보다 추워요",
+  "text": "오늘이 어제보다 추워요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "저는 커피보다 차를 더 좋아해요",
+  "text": "저는 커피보다 차를 더 좋아해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "버스보다 지하철이 빨라요",
+  "text": "버스보다 지하철이 빨라요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "제주도가 서울보다 조용해요",
+  "text": "제주도가 서울보다 조용해요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "보다",
+  "text": "보다",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "저는 겨울보다 여름을 더 좋아해요.",
+  "text": "저는 겨울보다 여름을 더 좋아해요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "한라산은 한국에서 제일 높은 산이에요",
+  "text": "한라산은 한국에서 제일 높은 산이에요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "저는 가을이 제일 좋아요",
+  "text": "저는 가을이 제일 좋아요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "우리 반에서 민수가 가장 커요",
+  "text": "우리 반에서 민수가 가장 커요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "제일 맛있는 음식이 뭐예요?",
+  "text": "제일 맛있는 음식이 뭐예요?",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "제일",
+  "text": "제일",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "서울은 한국에서 제일 큰 도시예요.",
+  "text": "서울은 한국에서 제일 큰 도시예요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "학생이에요?",
+  "text": "학생이에요?",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "네, 학생이에요.",
+  "text": "네, 학생이에요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "죄송합니다.",
+  "text": "죄송합니다.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "괜찮아요.",
+  "text": "괜찮아요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "안녕히 가세요.",
+  "text": "안녕히 가세요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "우리 가족은 네 명이에요. 아버지, 어머니, 오빠가 있어요.",
+  "text": "우리 가족은 네 명이에요. 아버지, 어머니, 오빠가 있어요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "어느 나라",
+  "text": "어느 나라",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "사과 좋아해요?",
+  "text": "사과 좋아해요?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "네, 사과를 좋아해요.",
+  "text": "네, 사과를 좋아해요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "모자가 있어요?",
+  "text": "모자가 있어요?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "네, 모자가 있어요.",
+  "text": "네, 모자가 있어요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "사과, 딸기, 수박이 있어요. 다 맛있어요.",
+  "text": "사과, 딸기, 수박이 있어요. 다 맛있어요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "여기는 식당이에요. 비빔밥이 맛있어요.",
+  "text": "여기는 식당이에요. 비빔밥이 맛있어요.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "원이에요",
+  "text": "원이에요",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "금요일이에요.",
+  "text": "금요일이에요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "도서관에 가요.",
+  "text": "도서관에 가요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "버스로 가요.",
+  "text": "버스로 가요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "책, 공책, 연필이 있어요. 선생님도 있어요.",
+  "text": "책, 공책, 연필이 있어요. 선생님도 있어요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "저는 일곱 시에 일어나요. 그리고 여덟 시에 학교에 가요.",
+  "text": "저는 일곱 시에 일어나요. 그리고 여덟 시에 학교에 가요.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "두 시에",
+  "text": "두 시에",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "비가 와요.",
+  "text": "비가 와요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "등산이에요.",
+  "text": "등산이에요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "배가 아파요.",
+  "text": "배가 아파요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "영화를 봤어요.",
+  "text": "영화를 봤어요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "같이 점심을 먹을까요?",
+  "text": "같이 점심을 먹을까요?",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "좋아요. 같이 먹어요.",
+  "text": "좋아요. 같이 먹어요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "너무 추워요. 그리고 눈이 와요.",
+  "text": "너무 추워요. 그리고 눈이 와요.",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "마시지 마세요",
+  "text": "마시지 마세요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "약속이 있어요",
+  "text": "약속이 있어요",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "바다에 갈 거예요.",
+  "text": "바다에 갈 거예요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "유월 십 일이에요.",
+  "text": "유월 십 일이에요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "누구에게 편지를 써요?",
+  "text": "누구에게 편지를 써요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "친구에게 써요.",
+  "text": "친구에게 써요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "여기에서 공항까지 얼마나 걸려요?",
+  "text": "여기에서 공항까지 얼마나 걸려요?",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "한 시간 걸려요.",
+  "text": "한 시간 걸려요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "우표를 사러 우체국에 가요.",
+  "text": "우표를 사러 우체국에 가요.",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "찍어 주세요",
+  "text": "찍어 주세요",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "저는 경찰이에요.",
+  "text": "저는 경찰이에요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "오십 달러요.",
+  "text": "오십 달러요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "쭉 가서 왼쪽으로 도세요.",
+  "text": "쭉 가서 왼쪽으로 도세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "초록색을 좋아해요.",
+  "text": "초록색을 좋아해요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "이 신발 신어 봐도 돼요?",
+  "text": "이 신발 신어 봐도 돼요?",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "네, 신어 보세요.",
+  "text": "네, 신어 보세요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "사거리에서 오른쪽으로 돌면 은행이 있어요.",
+  "text": "사거리에서 오른쪽으로 돌면 은행이 있어요.",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "입어 봐도 돼요",
+  "text": "입어 봐도 돼요",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "빨간",
+  "text": "빨간",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "설날에 뭐 해요?",
+  "text": "설날에 뭐 해요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "떡국을 먹고 세배를 해요.",
+  "text": "떡국을 먹고 세배를 해요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "정말 기뻐요.",
+  "text": "정말 기뻐요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "왜 피곤해요?",
+  "text": "왜 피곤해요?",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "어제 많이 걸어서요.",
+  "text": "어제 많이 걸어서요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "지금 엄마는 부엌에서 비빔밥을 만들고 있어요.",
+  "text": "지금 엄마는 부엌에서 비빔밥을 만들고 있어요.",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "먹어 보세요",
+  "text": "먹어 보세요",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "세 번 먹어요.",
+  "text": "세 번 먹어요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "왜 다리를 다쳤어요?",
+  "text": "왜 다리를 다쳤어요?",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "넘어져서요.",
+  "text": "넘어져서요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "설거지는 누가 할까요?",
+  "text": "설거지는 누가 할까요?",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "제가 할게요.",
+  "text": "제가 할게요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "어제 우리 팀이 농구 경기에서 졌어요. 그래서 기분이 안 좋아요.",
+  "text": "어제 우리 팀이 농구 경기에서 졌어요. 그래서 기분이 안 좋아요.",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "버릴게요",
+  "text": "버릴게요",
+  "who": "",
+  "region": "jeju"
+ },
+ {
+  "key": "ijang|안녕하세요. 저는 이장이에요.",
+  "text": "안녕하세요. 저는 이장이에요.",
+  "who": "ijang",
+  "region": "village"
+ },
+ {
+  "key": "ijang|시험을 볼까요?",
+  "text": "시험을 볼까요?",
+  "who": "ijang",
+  "region": "village"
+ },
+ {
+  "key": "choi|어서 와요. 저는 시장 관리인이에요.",
+  "text": "어서 와요. 저는 시장 관리인이에요.",
+  "who": "choi",
+  "region": "market"
+ },
+ {
+  "key": "choi|시험을 볼까요?",
+  "text": "시험을 볼까요?",
+  "who": "choi",
+  "region": "market"
+ },
+ {
+  "key": "kang|안녕하세요. 저는 교장이에요.",
+  "text": "안녕하세요. 저는 교장이에요.",
+  "who": "kang",
+  "region": "school"
+ },
+ {
+  "key": "kang|시험을 볼까요?",
+  "text": "시험을 볼까요?",
+  "who": "kang",
+  "region": "school"
+ },
+ {
+  "key": "min|안녕하세요. 한강 공원 안내소예요.",
+  "text": "안녕하세요. 한강 공원 안내소예요.",
+  "who": "min",
+  "region": "river"
+ },
+ {
+  "key": "min|시험을 볼까요?",
+  "text": "시험을 볼까요?",
+  "who": "min",
+  "region": "river"
+ },
+ {
+  "key": "captain|허허, 바다 냄새 좋지요? 나는 배 선장이에요.",
+  "text": "허허, 바다 냄새 좋지요? 나는 배 선장이에요.",
+  "who": "captain",
+  "region": "beach"
+ },
+ {
+  "key": "captain|시험을 볼까요?",
+  "text": "시험을 볼까요?",
+  "who": "captain",
+  "region": "beach"
+ },
+ {
+  "key": "shin|허허, 그림 좋아해요? 나는 화가 신이에요.",
+  "text": "허허, 그림 좋아해요? 나는 화가 신이에요.",
+  "who": "shin",
+  "region": "city"
+ },
+ {
+  "key": "shin|그림을 그리기 전에 시험을 볼까요?",
+  "text": "그림을 그리기 전에 시험을 볼까요?",
+  "who": "shin",
+  "region": "city"
+ },
+ {
+  "key": "bae|어서 와요. 나는 부채 장인 배예요.",
+  "text": "어서 와요. 나는 부채 장인 배예요.",
+  "who": "bae",
+  "region": "hanok"
+ },
+ {
+  "key": "bae|시험을 잘 보면 부채를 줄게요.",
+  "text": "시험을 잘 보면 부채를 줄게요.",
+  "who": "bae",
+  "region": "hanok"
+ },
+ {
+  "key": "haenyeo|어서 와요. 나는 바다에서 일하는 해녀예요.",
+  "text": "어서 와요. 나는 바다에서 일하는 해녀예요.",
+  "who": "haenyeo",
+  "region": "jeju"
+ },
+ {
+  "key": "haenyeo|시험을 잘 보면 귤을 줄게요.",
+  "text": "시험을 잘 보면 귤을 줄게요.",
+  "who": "haenyeo",
+  "region": "jeju"
+ },
+ {
+  "key": "ijang|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "ijang",
+  "region": "village"
+ },
+ {
+  "key": "choi|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "choi",
+  "region": "market"
+ },
+ {
+  "key": "벚꽃 시장",
+  "text": "벚꽃 시장",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "kang|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "kang",
+  "region": "school"
+ },
+ {
+  "key": "min|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "min",
+  "region": "river"
+ },
+ {
+  "key": "한강 공원",
+  "text": "한강 공원",
+  "who": "",
+  "region": "river"
+ },
+ {
+  "key": "captain|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "captain",
+  "region": "beach"
+ },
+ {
+  "key": "해운대 해변",
+  "text": "해운대 해변",
+  "who": "",
+  "region": "beach"
+ },
+ {
+  "key": "shin|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "shin",
+  "region": "city"
+ },
+ {
+  "key": "명동 거리",
+  "text": "명동 거리",
+  "who": "",
+  "region": "city"
+ },
+ {
+  "key": "bae|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "bae",
+  "region": "hanok"
+ },
+ {
+  "key": "전주 한옥마을",
+  "text": "전주 한옥마을",
+  "who": "",
+  "region": "hanok"
+ },
+ {
+  "key": "haenyeo|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "haenyeo",
+  "region": "jeju"
+ },
+ {
+  "key": "합격이에요! 축하해요!",
+  "text": "합격이에요! 축하해요!",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "괜찮아요! 다시 해요.",
+  "text": "괜찮아요! 다시 해요.",
+  "who": "",
+  "region": "village"
+ },
+ {
+  "key": "안녕하세요! 만나서 반갑습니다.",
+  "text": "안녕하세요! 만나서 반갑습니다.",
+  "who": "",
+  "region": "village"
+ }
+]

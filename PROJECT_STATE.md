@@ -1,0 +1,179 @@
+# PROJECT_STATE — Hàn Du Ký (한유기 · 韓遊記)
+
+> File điều phối trung tâm. Không xoá lịch sử; chỉ thêm hoặc đổi trạng thái.
+
+- **Dự án:** game học tiếng Hàn cho người Việt. Người chơi đi lại trong một thế giới chia vùng, mỗi vùng là một nhóm chủ đề của một cấp TOPIK. Luyện nghe, đọc và viết. Điện thoại, màn hình ngang, miễn phí.
+- **Ngày khởi tạo:** 2026-12-22.
+- **Loại dự án:** Mới (Track A).
+- **Giai đoạn hiện tại:** bản 0.8 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju (TOPIK 1), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 vẫn CHỜ; chủ dự án bảo làm tiếp Vùng 2, 3, 4, 5, 6, 7 rồi 8 trước khi duyệt.
+- **Cổng:** Duyệt 1 = bản 0.1 Vùng 1. Không tự duyệt.
+
+## Quyết định của chủ dự án
+- 2026-12-22: thế giới mở kiểu bán mở. Mỗi cấp TOPIK có nhiều vùng, mỗi vùng chứa vài chủ đề của cấp đó.
+- 2026-12-22: người học là người Việt; chơi trên điện thoại; miễn phí; màn hình ngang; làm Vùng 1 TOPIK 1 trước.
+- 2026-12-22: chữ Hàn nào cũng phải xem được nghĩa tiếng Việt, có hướng dẫn tiếng Việt.
+- 2026-12-22: làm tiếp Vùng 2 Khu chợ; thêm âm thanh (nhạc nền, tiếng bấm, giọng đọc để nghe); thêm học ngữ pháp.
+
+## Lựa chọn Claude tự đặt (chủ dự án chưa chốt)
+- Tên game "Hàn Du Ký", làng "Làng Hoa Anh Đào (벚꽃 마을)", 2 nhân vật Mai (마이) và Nam (남).
+- Web (canvas 2D, không thư viện), đăng làm artifact riêng tư trên claude.ai. Hình vẽ bằng code, không dùng ảnh AI, không tốn phí.
+- Giọng đọc (từ 0.2): giọng Microsoft Neural tạo sẵn bằng edge-tts (SunHi nữ, InJoon nam, Hyunsu nam), mỗi người dân một giọng và cao độ riêng, có bản đọc chậm. Câu chưa thu thì dùng giọng của máy (Web Speech). Lưu ý: edge-tts dùng dịch vụ đọc trong trình duyệt Edge, điều khoản cho dùng thương mại chưa rõ; trước khi phát hành chính thức nên đổi sang dịch vụ có giấy phép (Azure TTS trả phí, hoặc thu giọng người thật).
+- Viết: bàn phím Hangul tự làm trong game (kiểu 2 hàng chuẩn Hàn Quốc), có nút Gợi ý chỉ phím cần bấm. Chưa có tập viết tay theo nét.
+- Thi thử: 10 câu dạng giống đề TOPIK I (6 nghe, 4 đọc), tự soạn, không chép đề thật. Đạt 7/10.
+- Lưu tiến trình trong trình duyệt (localStorage).
+
+## Nội dung Vùng 1
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Chào hỏi 인사 | Bà Kim, sân làng | 10 |
+| Giới thiệu 자기소개 | Minjun, bên ao sen | 15 |
+| Gia đình 가족 | Jiwoo, nhà mái xanh | 25 |
+| Nhà cửa 집 | Cô chủ nhà trọ | 17 |
+| Khám phá 마을 | 9 biển hiệu, cái cây, con mèo | 11 |
+| Thi thử | Trưởng thôn, nhà văn hoá | 10 câu |
+
+## Nội dung Vùng 2 · Chợ Hoa Anh Đào 벚꽃 시장
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Số và tiền 숫자 | Ông Han, sạp bánh gạo | 19 |
+| Đồ ăn 음식 | Cô Park, sạp hoa quả | 19 |
+| Mua sắm 쇼핑 | Chị Soyeon, sạp quần áo | 15 |
+| Gọi món 주문 | Bác chủ quán, quán Matna | 16 |
+| Khám phá 시장 | 11 biển hiệu, cầu, đèn lồng, chó con | 12 |
+| Thi thử | Ông Choi, phòng quản lý chợ | 10 câu |
+
+## Nội dung Vùng 3 · Trường tiếng Hàn 한국어 학교
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Trường lớp 학교 | Cô Lee, cửa trường | 21 |
+| Giờ và ngày 시간 | Chú bảo vệ, cổng trường | 30 |
+| Một ngày của tôi 하루 | Yuki (bạn người Nhật), trước thư viện | 21 |
+| Đi lại 교통 | Anh Junho, ga 봄역 | 21 |
+| Khám phá 거리 | 10 biển hiệu, cột cờ, đèn giao thông, chim bồ câu | 11 |
+| Thi thử | Thầy hiệu trưởng Kang, sân trường | 10 câu |
+
+Bản đồ 2200×1300: thư viện, hiệu sách, trường có đồng hồ chạy theo giờ thật, quán cà phê, ga tàu điện; sân trường có rào, cổng, cột cờ; đường hai làn có xe con, taxi, xe buýt chạy; đèn giao thông đổi màu, xe dừng khi đèn đỏ hoặc khi người chơi đứng trên vạch sang đường; phía nam là công viên, chung cư, bãi xe đạp.
+
+## Nội dung Vùng 4 · Công viên sông Hàn 한강 공원
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Thời tiết và mùa 날씨 | Ông Oh đang thả diều, bãi cỏ | 21 |
+| Sở thích 취미 | Anh Hyun hát rong với ghi-ta | 23 |
+| Cơ thể và sức khoẻ 몸과 건강 | Cô y tá Seo, lều sơ cứu | 21 |
+| Hẹn gặp, gọi điện 약속 | Sora, bến thuyền | 18 |
+| Khám phá 한강 | 11 biển hiệu và đồ vật, đàn vịt | 12 |
+| Thi thử | Chị Min, quầy thông tin 안내소 | 10 câu |
+
+Bản đồ 2400×1150: đường ven sông trên cao, quầy 매점, lều sơ cứu, quầy thông tin; đường xe đạp; bãi cỏ có đài phun nước chạy, lều cắm trại, diều bay, bàn ô; lối đi gỗ, lan can; sông có cầu xe chạy, bến thuyền đi ra được, du thuyền neo và một du thuyền chạy ngang. Cổng phía tây về trường; trường có cổng phía đông ra sông.
+
+## Nội dung Vùng 5 · Bãi biển Haeundae 해운대 해변
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Du lịch 여행 | Chị Yuna hướng dẫn viên, quầy vé 매표소 | 19 |
+| Khách sạn và vị trí 호텔 | Anh Park lễ tân, khách sạn 바다 호텔 | 17 |
+| Bưu điện 우체국 | Chú Jung, bưu điện và hòm thư | 18 |
+| Sinh nhật 생일 | Bé Dami, tiệc trên bãi cát | 18 |
+| Khám phá 해운대 | 11 biển hiệu và đồ vật, hải âu | 12 |
+| Thi thử | Thuyền trưởng Bae, ngọn hải đăng | 10 câu |
+
+Bản đồ 2400×1200: vỉa hè gạch đỏ có khách sạn, bưu điện, quán 횟집, tiệm bánh, quầy vé; lối gỗ ven biển; bãi cát có ô che nắng, chòi cứu hộ 구조대, lâu đài cát, tiệc sinh nhật có bóng bay; sóng vỗ bờ; đê chắn sóng đi ra được tới ngọn hải đăng, thuyền neo. Cổng phía tây về sông Hàn; sông Hàn có cổng phía đông ra biển.
+
+## Nội dung Vùng 6 · Phố Myeongdong 명동 거리
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Nghề nghiệp 직업 | Chị Hana phóng viên, trước bách hoá | 15 |
+| Ngân hàng 은행 | Anh Yoon, ngân hàng Myeongdong | 19 |
+| Hỏi đường 길 찾기 | Chú cảnh sát Cho, đồn cảnh sát 파출소 | 16 |
+| Màu sắc và thử đồ 색깔 | Chị Ara, cửa hàng quần áo | 19 |
+| Khám phá 명동 | 11 biển hiệu và đồ vật, chim sẻ | 12 |
+| Thi thử | Hoạ sĩ Shin, quảng trường | 10 câu |
+
+Bản đồ 2400×1200: dãy phía bắc có ngân hàng (máy ATM), quầy đổi tiền, cửa hàng mỹ phẩm, cửa hàng quần áo (giá áo ngoài phố), bách hoá; con hẻm có biển chỉ lên tháp Namsan; phố đi bộ lát đá có xe tteokbokki và chả cá bốc hơi, người đi đường qua lại; ngã tư có la bàn lát đá; phía tây nam là quảng trường có tượng, giá vẽ, ghế; phía đông nam là đồn cảnh sát và lối xuống ga tàu điện 명동역. Cổng phía tây đi tàu về Busan; biển Haeundae có cổng phía đông “Tàu KTX lên Seoul”.
+
+## Nội dung Vùng 7 · Làng Hanok Jeonju 전주 한옥마을
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Ngày lễ 명절 | Bà Sunja mặc hanbok, sân chum tương | 17 |
+| Nấu ăn và vị 요리 | Cô Oksun, quán cơm trộn 비빔밥 | 19 |
+| Cảm xúc 기분 | Bé Jiho, dưới cây hồng có diều mắc | 16 |
+| Làm khách 손님 | Ông Han đội mũ gat, nhà nghỉ hanok 민박 | 17 |
+| Khám phá 한옥마을 | 12 biển hiệu và đồ vật, chim ác là | 13 |
+| Thi thử | Nghệ nhân quạt Bae, đình bên hồ sen | 10 câu |
+
+Bản đồ 2400×1200: núi xa và mái ngói phía sau, tường đá; dãy nhà hanok phía bắc (tiệm giấy hanji có dây phơi giấy màu, quán cơm trộn, nhà nghỉ 민박, xưởng quạt 부채); phố lát đá có đèn lồng, khách mặc hanbok đi dạo; phía tây nam là sân chum tương 장독대, chiếu chơi yut, xích đu 그네; giữa là cây hồng có diều mắc, giếng 우물; phía đông nam là hồ sen và đình 정자 có giá quạt. Cổng phía tây đi tàu về Seoul; Myeongdong có cổng phía đông “Tàu KTX đi Jeonju”.
+
+## Nội dung Vùng 8 · Đảo Jeju 제주도
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Thể thao 운동 | Anh Dohyun, huấn luyện viên đeo còi, sân bóng | 19 |
+| Hiệu thuốc 약국 | Dược sĩ Seo, hiệu thuốc 약국 | 18 |
+| Việc nhà 집안일 | Chị Mira cầm chổi, nhà nghỉ mái tranh | 15 |
+| Thiên nhiên 자연 | Chú Taeho, hướng dẫn viên đường Olle | 17 |
+| Khám phá 제주도 | 11 biển hiệu và đồ vật, ngựa lùn 조랑말 | 12 |
+| Thi thử | Bà haenyeo Go đeo kính lặn, bờ đá đen | 10 câu |
+
+Bản đồ 2400×1200: núi Halla phía sau; phía bắc là sân bay 공항 với hai tượng ông đá 돌하르방, nhà nghỉ mái tranh 초가집 có dây phơi đồ, hiệu thuốc, nhà tranh có cổng 정낭, vườn quýt 귤밭 và hai cối xay gió 풍차 quay; đường Olle lát đá đỏ có vạch xanh cam ở giữa; phía tây nam là sân bóng (hai cầu thủ chạy) và sân bóng rổ; giữa là ruộng hoa cải vàng 유채꽃 trong tường đá 밭담; bãi ngựa; phía đông nam là bờ đá đen và biển có phao tewak trôi. Đi từ cổng phía đông Làng Hanok (“Bay ra đảo Jeju”).
+
+## Ngữ pháp (grammar.js)
+- Vùng 1: 이에요/예요, 은/는, đếm người 명, 이/가 있어요/없어요, 에 있어요.
+- Vùng 2: số Hán-Hàn, tiền 백/천/만 원, 을/를 좋아해요, 도, 이거/그거/저거, tính từ -아요/어요, 주세요, món + số đếm + 주세요, 하고.
+- Vùng 3 (trong school.js): phủ định 안, nói giờ 시/분, thời gian + 에, động từ -아요/어요/해요, nơi + 에 가요/와요, nơi + 에서 + động từ, phương tiện + 로/으로.
+- Vùng 4 (trong river.js): tính từ bất quy tắc ㅂ (덥다 → 더워요), nối câu -고, -(으)ㄹ 수 있어요/없어요, -고 싶어요, quá khứ -았/었어요, mệnh lệnh lịch sự -(으)세요, cấm -지 마세요, rủ -(으)ㄹ까요?, -지만.
+- Vùng 5 (trong beach.js): -(으)러 가요/와요, -(으)ㄹ 거예요, 에서~까지 / 부터~까지, vị trí 위/아래/앞/뒤/옆/안 + 에 있어요, số + 층, -아/어 주세요, 에게/한테, ngày tháng 월·일, số thuần Hàn + 살.
+- Vùng 6 (trong city.js): kính ngữ -(으)세요?, N이/가 되고 싶어요, (으)로 = đổi sang / về phía, -아/어 드릴까요?, -아/어야 해요, -아/어서 (rồi), -(으)면, -아/어도 돼요?, tính từ + (으)ㄴ + N.
+- Vùng 7 (trong hanok.js): N 때 / -(으)ㄹ 때, -아/어 봤어요, -고 있어요, -아/어 보세요, -아/어서 (vì … nên), -네요, đuôi trang trọng -(스)ㅂ니다/-(스)ㅂ니까?, kính ngữ riêng 드세요/주무세요/계세요.
+- Vùng 8 (trong jeju.js): -는 것을 좋아해요, 못 + động từ, số thuần Hàn + 번 / 하루에, -기 전에 / -(으)ㄴ 후에, -지 않아요, -(으)ㄹ게요, N보다 (더), 제일 / 가장.
+- Mỗi điểm: thẻ ngữ pháp trong bài (bảng ví dụ chạm để nghe + giải thích tiếng Việt) rồi 1–2 câu luyện; Ôn nhanh xen 2 câu ngữ pháp; Sổ từ có tab Ngữ pháp theo vùng.
+
+## Trạng thái artifact
+| Artifact | Role | Trạng thái | Cập nhật |
+|---|---|---|---|
+| game/ bản 0.1 | Frontend | Xong: màn mở đầu, chọn nhân vật, làng đi được (kéo hoặc chạm để đi), 5 nhân vật, 4 bài học, thi thử, Sổ từ có Ôn nhanh, cài đặt, giấy chứng nhận | 2026-12-22 |
+| Kiểm tra 0.1 | Tester | Chụp màn 844×390 trong Chromium không giọng Hàn: màn mở đầu, làng, lời thoại, chọn câu, câu hỏi hình, gõ chữ, thi thử, Sổ từ, màn kết. Bot chạy hết 4 chủ đề không kẹt. Kiểm tra ghép chữ Hangul cho mọi từ: 0 lỗi. Chưa thử trên điện thoại thật, chưa nghe giọng đọc thật | 2026-12-22 |
+| Artifact "Hàn Du Ký · Làng Hoa Anh Đào" | DevOps | Bản 0.1: https://claude.ai/artifact/3GTcLC26ePzKwD6Gq4woZG, slug 125ad514-6ece-4631-8cd3-65ff17c7c7a7, version 1797905781-2086, 7 file. Chủ dự án đã mở công khai (public): lần đăng sau phải kèm shared_live public và artifact_title. Đăng từ bản chép ở scratchpad vì thư mục HanDuKy chưa được thêm vào phiên | 2026-12-22 |
+
+| Bản 0.1.1 | Frontend | Chủ dự án yêu cầu: chữ Hàn nào cũng xem được nghĩa tiếng Việt. Thêm nút “Xem nghĩa” ở phần trả lời; trả lời xong thì hiện nghĩa mọi đáp án và nghĩa câu hỏi; câu thi thử có nghĩa từng đáp án; chú thích bàn phím (phụ âm, nguyên âm); bảng Hướng dẫn tiếng Việt (nút ? và tự mở lần đầu); nhãn tên kèm chủ đề trên đầu nhân vật. Version 1797907837-964f | 2026-12-22 |
+| Bản 0.2 | Frontend | Vùng 2 Khu chợ (bản đồ 2200×1200: dãy cửa hàng, hàng sạp mái sọc, xe hotteok, lều 포장마차, dây đèn lồng, kênh, cầu, công viên liễu); đi lại hai vùng qua cổng (chưa thi xong vẫn đi được sau khi hỏi); 14 điểm ngữ pháp; giọng Hàn thu sẵn 307 câu (4 tệp mp3, ~4,7 MB, bản chậm tải sau); nhạc riêng cho chợ; tiếng bấm cho mọi nút; mở tiếng khi iPhone để im lặng; lưu cũ tự chuyển sang dạng mới | 2026-12-22 |
+| Kiểm tra 0.2 | Tester | Playwright 844×390: kiểm tra dữ liệu (mọi từ đều học được, mọi đáp án tiếng Hàn có nghĩa), bot chạy hết 4 chủ đề chợ không kẹt, thi chợ 10/10 ra giấy chứng nhận đúng vùng, chợ → làng → chợ, Sổ từ tab Ngữ pháp, giọng thu sẵn phát được (cả bản chậm), ván mới từ đầu. Chưa thử điện thoại thật, chưa có người Hàn nghe lại giọng | 2026-12-22 |
+| Artifact bản 0.2 | DevOps | Version 1797909792-8f4f, 15 file (js, audio) | 2026-12-22 |
+| Bản 0.3 | Frontend | Vùng 3 Trường tiếng Hàn (school.js, art_school.js, bố cục và xe chạy trong world.js), cổng chợ ↔ trường, nhạc riêng, 21 biểu tượng mới, 3 hình minh hoạ (lớp học, sách, đồng hồ 3 giờ), giọng thu sẵn thêm 185 câu (5 giọng người mới); nhãn cổng và chữ nút cổng lấy từ dữ liệu cổng | 2026-12-22 |
+| Kiểm tra 0.3 | Tester | Kiểm tra dữ liệu 0 lỗi (262 từ, 21 điểm ngữ pháp); bot học hết 4 chủ đề Vùng 3 không kẹt, 3 sao; thi 10/10 ra giấy chứng nhận Vùng 3; chợ → trường (hỏi “Đi luôn” khi chưa thi chợ) → chợ; tệp giọng v_school tải được; ảnh chụp bản đồ, sân trường, vạch sang đường, ga, công viên. Chưa thử điện thoại thật | 2026-12-22 |
+| Artifact bản 0.3 | DevOps | Version 1797911223-3203, 19 file | 2026-12-22 |
+| Bản 0.4 | Frontend | Vùng 4 Công viên sông Hàn (river.js, art_river.js, bố cục trong world.js), cổng trường ↔ sông, nhạc riêng, 37 biểu tượng mới, 2 hình minh hoạ (bảng dự báo thời tiết, màn hình điện thoại), đồ cầm tay cho nhân vật (ghi-ta, điện thoại), giọng thu sẵn thêm 211 câu (5 giọng người mới); sửa lỗi gợn nước ao Vùng 1 vẽ nhầm lên các vùng khác | 2026-12-22 |
+| Kiểm tra 0.4 | Tester | Kiểm tra dữ liệu 0 lỗi (356 từ, 30 điểm ngữ pháp, mỗi vùng 10 câu thi); bot học hết 4 chủ đề Vùng 4 không kẹt, 3 sao; thi 10/10 ra giấy chứng nhận Vùng 4 (“Vùng 5 sẽ mở ở bản sau”); sông → trường → sông qua cổng; tệp giọng v_river tải được; ảnh chụp bãi cỏ, đài phun nước, lối gỗ, cầu, bến thuyền, biểu tượng. Chưa thử điện thoại thật | 2026-12-22 |
+| Artifact bản 0.4 | DevOps | Version 1797912596-a30f, 23 file | 2026-12-22 |
+| Bản 0.5 | Frontend | Vùng 5 Bãi biển Haeundae (beach.js, art_beach.js, bố cục trong world.js), cổng sông ↔ biển, nhạc riêng, 30 biểu tượng mới (có 7 biểu tượng vị trí: hộp + bóng đỏ), đồ cầm tay (cờ, gói hàng, mũ tiệc, mũ thuyền trưởng), sóng biển, hải âu, bóng bay, giọng thu sẵn thêm 208 câu (5 giọng người mới) | 2026-12-22 |
+| Kiểm tra 0.5 | Tester | Kiểm tra dữ liệu 0 lỗi (439 từ, 39 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới); bot học hết 4 chủ đề Vùng 5 không kẹt, 3 sao; thi 10/10 ra giấy chứng nhận Vùng 5 (“Vùng 6 sẽ mở ở bản sau”); sông → biển → sông qua cổng; tệp giọng v_beach tạo xong; ảnh chụp vỉa hè, bãi cát, tiệc sinh nhật, đê chắn sóng, hải đăng, cổng sông. Chưa thử điện thoại thật | 2026-12-22 |
+| Artifact bản 0.5 | DevOps | Version 1797914225-ddaa, 27 file | 2026-12-22 |
+| Bản 0.6 | Frontend | Vùng 6 Phố Myeongdong (city.js, art_city.js, bố cục trong world.js), cổng biển ↔ Myeongdong (đi tàu KTX), nhạc riêng, 23 biểu tượng mới, 9 nhân vật mới (5 người dạy, 4 hình nghề), đồ nghề cho nhân vật (micro, mũ cảnh sát, mũ đầu bếp, mũ nồi và bảng màu, kính râm, vô lăng, túi mua sắm), 4 người đi đường, hơi nóng xe đồ ăn, giọng thu sẵn thêm 211 câu (5 giọng người mới); biểu tượng nhân vật đội mũ cao được thu nhỏ cho khỏi mất đỉnh mũ | 2026-12-22 |
+| Kiểm tra 0.6 | Tester | Kiểm tra dữ liệu 0 lỗi (520 từ, 48 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id nào đè id cũ); bot học hết 4 chủ đề Vùng 6 không kẹt, 3 sao; thi 10/10 ra giấy chứng nhận Vùng 6 (“Vùng 7 sẽ mở ở bản sau”); biển → Myeongdong → biển qua cổng; ảnh chụp dãy cửa hàng, ngã tư, quảng trường, ga tàu điện, biểu tượng, lời thoại. Chưa thử điện thoại thật | 2026-12-22 |
+| Artifact bản 0.6 | DevOps | Version 1797916485-508d, 31 file | 2026-12-22 |
+| Bản 0.7 | Frontend | Vùng 7 Làng Hanok Jeonju (hanok.js, art_hanok.js, bố cục trong world.js), cổng Myeongdong ↔ Jeonju (đi tàu KTX), nhạc riêng (ngũ cung, chậm), 29 biểu tượng mới (8 mặt cảm xúc, đồ bếp, vị, ngày lễ, nhà hanok), 9 nhân vật mới (5 người dạy, 1 hình hanbok, 3 khách đi dạo), mũ gat, khăn trùm đầu, quạt cầm tay, hồ sen có mặt nước lấp lánh (không đi xuyên qua), giếng, xích đu, giá quạt, dây phơi giấy hanji, diều mắc trên cây, chim ác là; giọng thu sẵn thêm 219 câu (5 giọng người mới) | 2026-12-22 |
+| Kiểm tra 0.7 | Tester | Kiểm tra dữ liệu 0 lỗi (602 từ, 56 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn nào trùng cái cũ); bot học hết 4 chủ đề Vùng 7 không kẹt, 3 sao; thi 10/10 ra giấy chứng nhận Vùng 7 (“Vùng 8 sẽ mở ở bản sau”); Myeongdong → Jeonju → Myeongdong qua cổng; ảnh chụp lối vào, dãy nhà hanok, sân chum tương, cây hồng và giếng, hồ sen và đình, nhà nghỉ, lưới biểu tượng, màn kết quả thi. Chưa thử điện thoại thật | 2026-12-22 |
+| Artifact bản 0.7 | DevOps | Version 1797923761-7211, 35 file | 2026-12-22 |
+| Bản 0.8 | Frontend | Vùng 8 Đảo Jeju (jeju.js, art_jeju.js, bố cục trong world.js), cổng Jeonju ↔ Jeju (đi máy bay), nhạc riêng (nhanh, có tiếng hi-hat), 32 biểu tượng mới, cây quýt và cây cọ, nhà mái tranh, tượng ông đá, cổng 정낭, cối xay gió quay, ngựa lùn, biển có phao; 5 giọng mới | 2026-12-22 |
+| Kiểm tra 0.8 | Tester | Kiểm tra dữ liệu 0 lỗi (682 từ, 64 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn nào trùng cái cũ); bot học hết 4 chủ đề Vùng 8 đều 3 sao, thi thử 10/10; đi cổng Jeonju → Jeju tới đúng chỗ; chỗ đứng nói chuyện với 5 nhân vật đều đi tới được; giọng v_jeju.mp3 tạo xong | 2026-12-22 |
+| Artifact bản 0.8 | DevOps | Version 1797925828-bcae, 39 file | 2026-12-22 |
+
+## Log phê duyệt (chỉ con người)
+| Cổng | Kết quả | Người duyệt | Ngày | Ghi chú |
+|---|---|---|---|---|
+| Duyệt 1 (bản 0.1 Vùng 1) | CHỜ | | | |
+
+## Ghi chú kỹ thuật
+- `game/js/data.js`: nội dung Vùng 1 và bảng REGIONS. `school.js`, `river.js`, `beach.js`, `city.js`: nội dung và ngữ pháp Vùng 3, 4, 5, 6. `market.js`: nội dung Vùng 2 (gắn thêm vào W, TOPICS, NPCS, QUEST, TESTS). `grammar.js`: ngữ pháp. Thêm vùng mới = thêm một file dữ liệu như market.js + bố cục trong world.js + đường đi trong ARRIVE (main.js).
+- Giọng đọc: `node tools/voice_lines.js > tools/voice_lines.json` rồi `python tools/gen_voice.py` (cần edge-tts, ffmpeg). Ra `game/audio/`. Câu đã tạo được giữ trong `tools/voice_cache/`, chạy lại chỉ tạo câu mới. Đổi câu chữ trong dữ liệu thì phải chạy lại.
+- `game/js/art_market.js`: người bán, 27 biểu tượng đồ ăn, quần áo, món ăn, mặt tiền cửa hàng, sạp, cổng chợ, chó con, cây liễu.
+- `game/js/hangul.js`: ghép phím thành chữ Hangul và tách chữ thành phím (cho Gợi ý).
+- `game/js/art.js`: nhân vật chibi, biểu tượng từ, nhà hanok, nhà mái tôn, đình, cây.
+- `game/js/world.js`: bản đồ 2000×1300, va chạm, vẽ theo chiều sâu, cánh hoa, bóng mây, mũi tên chỉ đường.
+- `game/js/lesson.js`: các dạng bài: lời thoại, chọn câu trả lời, thẻ từ, thẻ ngữ pháp, nghe/đọc chọn đáp án, chọn hình, xếp câu, gõ chữ, nghe rồi gõ, thi thử, ôn nhanh.
+- `game/js/main.js`: lưu, giọng đọc, âm thanh tự tạo, điều khiển, HUD, hộp thoại.
+- Chạy thử: `python -m http.server` trong `game/` rồi mở trình duyệt ở cỡ 844×390. Thêm `?dev` vào địa chỉ để có `window.__hdk` (dịch chuyển người chơi, đi vùng) và `Lesson._L` cho bot kiểm thử; không có `?dev` thì hai thứ này tắt.
+- Mỗi cổng mang sẵn label, lx, ly, arrow, act (chữ nút) trong world.js; vùng mới chỉ cần thêm cổng và dòng ARRIVE.
+
+## Việc tiếp theo (sau Duyệt 1)
+- Thử trên điện thoại thật: giọng đọc tiếng Hàn trên iOS và Android, cỡ chữ, nút bấm.
+- Nhờ người giỏi tiếng Hàn soát lại toàn bộ câu chữ.
+- Vùng 9: còn TOPIK 1 (gợi ý: nhà ở và chuyển nhà, điện thoại và hẹn gặp) hoặc mở TOPIK 2.
+- Trước khi phát hành thật: đổi nguồn giọng đọc sang dịch vụ có giấy phép rõ ràng.
