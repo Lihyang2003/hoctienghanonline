@@ -5,7 +5,7 @@
 - **Dự án:** game học tiếng Hàn cho người Việt. Người chơi đi lại trong một thế giới chia vùng, mỗi vùng là một nhóm chủ đề của một cấp TOPIK. Luyện nghe, đọc và viết. Điện thoại, màn hình ngang, miễn phí.
 - **Ngày khởi tạo:** 2026-12-22.
 - **Loại dự án:** Mới (Track A).
-- **Giai đoạn hiện tại:** bản 0.9 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
+- **Giai đoạn hiện tại:** bản 0.10 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
 - **Cổng:** Duyệt 1 = bản 0.1 Vùng 1, đã ĐỒNG Ý ngày 2026-12-22. Không tự duyệt.
 - **Phạm vi dùng:** chỉ dùng nội bộ, không phát hành (chủ dự án, 2026-12-22), nên giọng edge-tts dùng được.
 
@@ -14,6 +14,7 @@
 - 2026-12-22: người học là người Việt; chơi trên điện thoại; miễn phí; màn hình ngang; làm Vùng 1 TOPIK 1 trước.
 - 2026-12-22: chữ Hàn nào cũng phải xem được nghĩa tiếng Việt, có hướng dẫn tiếng Việt.
 - 2026-12-22: làm tiếp Vùng 2 Khu chợ; thêm âm thanh (nhạc nền, tiếng bấm, giọng đọc để nghe); thêm học ngữ pháp.
+- 2026-12-22: TOPIK 2 có 6 vùng; làm vùng 1 của TOPIK 2 trước (Claude chọn chủ đề khu trượt tuyết Pyeongchang).
 
 ## Lựa chọn Claude tự đặt (chủ dự án chưa chốt)
 - Tên game "Hàn Du Ký", làng "Làng Hoa Anh Đào (벚꽃 마을)", 2 nhân vật Mai (마이) và Hoàng (호앙; đổi từ Nam theo Duyệt 1).
@@ -127,6 +128,18 @@ Bản đồ 2400×1200: núi Halla phía sau; phía bắc là sân bay 공항 v�
 
 Bản đồ 2400×1200: phía xa là nhà cao tầng và núi; phía bắc là văn phòng nhà đất, cửa hàng điện thoại, tiệm tóc có cột sọc xoay, thư viện, giảng đường gạch đỏ “한빛대학교” (trường đặt tên tự nghĩ) và ký túc xá 기숙사; phố đi bộ lát gạch đỏ ở giữa; phía tây nam là hội chợ câu lạc bộ 동아리 (âm nhạc, ảnh, bóng đá), bảng tin 게시판, bãi xe đạp; cổng chính 정문 dẫn vào bãi cỏ 잔디밭 có tháp đồng hồ 시계탑, cây ngân hạnh 은행나무 vàng lá rụng, nhà ăn sinh viên 학생 식당. Đi từ cổng phía đông đảo Jeju (“Bay về Seoul (Sinchon)”). Thi xong Vùng 9 là học xong TOPIK 1.
 
+## Nội dung Vùng 10 · Khu trượt tuyết Pyeongchang 평창 스키장 (TOPIK 2 · vùng 1)
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Đặt phòng nhà nghỉ 펜션 예약 | Bà Hwang, chủ nhà nghỉ gỗ 펜션 | 17 |
+| Thuê đồ trượt tuyết 장비 대여 | Anh Woojin, tiệm cho thuê đồ | 18 |
+| Phòng y tế 의무실 | Bác sĩ Moon | 13 |
+| Đồ thất lạc 분실물 | Chị Eunji, quầy đồ thất lạc trong nhà trượt tuyết | 16 |
+| Khám phá 스키장 | biển hiệu và đồ vật, con thỏ 토끼 | 12 |
+| Thi thử | Thầy Baek dưới chân dốc trượt | 10 câu |
+
+Bản đồ 2400×1200 phủ tuyết: núi tuyết có đường trượt và cáp treo ở phía xa; phía bắc là nhà nghỉ gỗ, giá cắm ván, tiệm cho thuê đồ, phòng y tế, nhà trượt tuyết 스키하우스 có quầy đồ thất lạc, nhà nghỉ trên núi 산장 và quán cà phê; lối đi rải cát ở giữa; phía tây nam có người tuyết, xe trượt, trẻ con ném tuyết, hồ băng; phía đông nam là dốc trượt có vệt chải tuyết, người trượt tuyết đi xuống và ghế cáp treo chạy lên. Tuyết rơi. Đi từ cổng phía đông Sinchon (“Tàu KTX lên Pyeongchang”).
+
 ## Ngữ pháp (grammar.js)
 - Vùng 1: 이에요/예요, 은/는, đếm người 명, 이/가 있어요/없어요, 에 있어요.
 - Vùng 2: số Hán-Hàn, tiền 백/천/만 원, 을/를 좋아해요, 도, 이거/그거/저거, tính từ -아요/어요, 주세요, món + số đếm + 주세요, 하고.
@@ -137,6 +150,7 @@ Bản đồ 2400×1200: phía xa là nhà cao tầng và núi; phía bắc là v
 - Vùng 7 (trong hanok.js): N 때 / -(으)ㄹ 때, -아/어 봤어요, -고 있어요, -아/어 보세요, -아/어서 (vì … nên), -네요, đuôi trang trọng -(스)ㅂ니다/-(스)ㅂ니까?, kính ngữ riêng 드세요/주무세요/계세요.
 - Vùng 8 (trong jeju.js): -는 것을 좋아해요, 못 + động từ, số thuần Hàn + 번 / 하루에, -기 전에 / -(으)ㄴ 후에, -지 않아요, -(으)ㄹ게요, N보다 (더), 제일 / 가장.
 - Vùng 9 (trong campus.js): động từ + 는 + N, -겠어요 (đoán), -(으)려고 해요, -(으)니까, N 동안, -(으)ㄴ 적이 있어요/없어요, tính từ + 게, tính từ + 아/어 보여요.
+- Vùng 10 (trong ski.js, TOPIK 2): -기로 했어요, -아/어 주시겠어요?, -(으)ㄴ데요/-는데요, -(으)ㄹ 줄 알아요/몰라요, -(으)ㄴ 지 ~ 됐어요, -(으)면 안 돼요, -(으)ㄴ/는 것 같아요, -아/어 있어요.
 - Mỗi điểm: thẻ ngữ pháp trong bài (bảng ví dụ chạm để nghe + giải thích tiếng Việt) rồi 1–2 câu luyện; Ôn nhanh xen 2 câu ngữ pháp; Sổ từ có tab Ngữ pháp theo vùng.
 
 ## Trạng thái artifact
@@ -171,6 +185,9 @@ Bản đồ 2400×1200: phía xa là nhà cao tầng và núi; phía bắc là v
 | Bản 0.9 | Frontend | Vùng 9 Phố đại học Sinchon (campus.js, art_campus.js, bố cục trong world.js), cổng Jeju ↔ Sinchon (đi máy bay), nhạc riêng, 28 biểu tượng mới, cây ngân hạnh vàng, giảng đường, tháp đồng hồ, cổng trường, hội chợ câu lạc bộ, con sóc; 5 giọng mới; đổi nhân vật Nam → Hoàng (호앙) và thu lại các câu có tên; giấy chứng nhận vùng cuối báo xong TOPIK 1 | 2026-12-22 |
 | Kiểm tra 0.9 | Tester | Kiểm tra dữ liệu 0 lỗi (754 từ, 72 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn nào trùng cái cũ); bot học hết 4 chủ đề Vùng 9 đều 3 sao, thi thử 10/10, giấy chứng nhận báo “Bạn đã học xong TOPIK 1”; đi cổng Jeju → Sinchon tới đúng chỗ; dò đường từ chỗ đến: 5 nhân vật, 11 biển hiệu và con sóc đều tới được; ảnh chụp phố, cổng trường, bãi cỏ, hội chợ, lưới biểu tượng; giọng v_campus.mp3 tạo xong. Chưa thử điện thoại thật | 2026-12-22 |
 | Artifact bản 0.9 | DevOps | Version 1797928008-e201, 43 file | 2026-12-22 |
+| Bản 0.10 | Frontend | Vùng 10 Khu trượt tuyết Pyeongchang, vùng 1 của TOPIK 2 (ski.js, art_ski.js, bố cục trong world.js), cổng Sinchon ↔ Pyeongchang (đi tàu KTX), nhạc riêng, 35 biểu tượng mới, cây thông phủ tuyết, nhà gỗ mái tuyết có cột băng, cáp treo chạy có người ngồi, người trượt tuyết, người tuyết, xe trượt, hồ băng, con thỏ, tuyết rơi; đồ mới cho nhân vật (mũ len, khăn quàng, mũ bảo hiểm, kính trượt tuyết, gậy trượt); 5 giọng mới; giấy chứng nhận ghi đúng cấp TOPIK của vùng; hàng nút vùng trong Sổ từ cuộn ngang và tự cuộn tới vùng đang xem | 2026-12-22 |
+| Kiểm tra 0.10 | Tester | Kiểm tra dữ liệu 0 lỗi (830 từ, 80 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ); bot học hết 4 chủ đề Vùng 10 đều 3 sao, 0 lỗi; thi thử 10/10; giấy chứng nhận ghi TOPIK 2; đi cổng Sinchon → Pyeongchang tới đúng chỗ; ảnh chụp dãy nhà gỗ, nhà trượt tuyết, hồ băng, dốc trượt và cáp treo, lưới biểu tượng, Sổ từ; giọng v_ski.mp3 tạo xong. Chưa thử điện thoại thật | 2026-12-22 |
+| Artifact bản 0.10 | DevOps | Version 1797930855-e1a2, 47 file | 2026-12-22 |
 
 ## Log phê duyệt (chỉ con người)
 | Cổng | Kết quả | Người duyệt | Ngày | Ghi chú |
@@ -192,5 +209,5 @@ Bản đồ 2400×1200: phía xa là nhà cao tầng và núi; phía bắc là v
 ## Việc tiếp theo (sau Duyệt 1)
 - Thử trên điện thoại thật: giọng đọc tiếng Hàn trên iOS và Android, cỡ chữ, nút bấm.
 - Nhờ người giỏi tiếng Hàn soát lại toàn bộ câu chữ.
-- TOPIK 2: đề xuất 6–8 vùng (tổng cả game khoảng 40–50 vùng), chủ dự án chưa chốt con số.
+- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10); còn vùng 2–6 (Vùng 11–15), chủ đề chưa chốt.
 - Trước khi phát hành thật: đổi nguồn giọng đọc sang dịch vụ có giấy phép rõ ràng.
