@@ -5658,6 +5658,654 @@
   "region": "apt"
  },
  {
+  "key": "kwon|안녕하세요. 한빛무역 인사팀 권 과장입니다. 면접 보러 오셨죠?",
+  "text": "안녕하세요. 한빛무역 인사팀 권 과장입니다. 면접 보러 오셨죠?",
+  "who": "kwon",
+  "region": "yeouido"
+ },
+ {
+  "key": "네, 오늘 면접 보러 왔어요. 여기 이력서예요.",
+  "text": "네, 오늘 면접 보러 왔어요. 여기 이력서예요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "네, 면접을 봤어요.",
+  "text": "네, 면접을 봤어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "kwon|간단하게 자기소개를 해 주시겠어요?",
+  "text": "간단하게 자기소개를 해 주시겠어요?",
+  "who": "kwon",
+  "region": "yeouido"
+ },
+ {
+  "key": "간단하게 자기소개를 해 주시겠어요?",
+  "text": "간단하게 자기소개를 해 주시겠어요?",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "안녕하세요. 저는 베트남에서 온 마이예요.",
+  "text": "안녕하세요. 저는 베트남에서 온 마이예요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "안녕하세요. 저는 베트남에서 온 호앙이에요.",
+  "text": "안녕하세요. 저는 베트남에서 온 호앙이에요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "안녕하세요. 이력서예요.",
+  "text": "안녕하세요. 이력서예요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "kwon|우리 회사에 왜 지원했어요?",
+  "text": "우리 회사에 왜 지원했어요?",
+  "who": "kwon",
+  "region": "yeouido"
+ },
+ {
+  "key": "한국 회사에서 일하기 위해서 한국어를 열심히 공부했어요.",
+  "text": "한국 회사에서 일하기 위해서 한국어를 열심히 공부했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "한국 회사에서 일하기 위해서 한국어를 공부할 거예요.",
+  "text": "한국 회사에서 일하기 위해서 한국어를 공부할 거예요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "한국어를 공부하기 위해서 일했어요.",
+  "text": "한국어를 공부하기 위해서 일했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "kwon|관련 경력이 있어요?",
+  "text": "관련 경력이 있어요?",
+  "who": "kwon",
+  "region": "yeouido"
+ },
+ {
+  "key": "베트남에서 무역 회사에 이 년 동안 다녔어요.",
+  "text": "베트남에서 무역 회사에 이 년 동안 다녔어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "아니요, 경력이 없어요.",
+  "text": "아니요, 경력이 없어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "베트남에서 무역 회사에 이 년 동안 다닐 거예요.",
+  "text": "베트남에서 무역 회사에 이 년 동안 다닐 거예요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "kwon|장점과 단점을 말해 보세요.",
+  "text": "장점과 단점을 말해 보세요.",
+  "who": "kwon",
+  "region": "yeouido"
+ },
+ {
+  "key": "저는 성실한 편이에요.",
+  "text": "저는 성실한 편이에요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "저는 성실한 편해요.",
+  "text": "저는 성실한 편해요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "저는 성실하지 않아요.",
+  "text": "저는 성실하지 않아요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "단점은 성격이 좀 급한 편이에요.",
+  "text": "단점은 성격이 좀 급한 편이에요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "단점은 성격이 좀 급하는 편이에요.",
+  "text": "단점은 성격이 좀 급하는 편이에요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "단점은 없어요.",
+  "text": "단점은 없어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "kwon|솔직하게 말해 줘서 좋네요.",
+  "text": "솔직하게 말해 줘서 좋네요.",
+  "who": "kwon",
+  "region": "yeouido"
+ },
+ {
+  "key": "kwon|합격하면 다음 주 월요일부터 출근하게 될 거예요.",
+  "text": "합격하면 다음 주 월요일부터 출근하게 될 거예요.",
+  "who": "kwon",
+  "region": "yeouido"
+ },
+ {
+  "key": "합격하면 다음 주 월요일부터 출근하게 될 거예요.",
+  "text": "합격하면 다음 주 월요일부터 출근하게 될 거예요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "저는 꼼꼼한 편이라서 실수를 잘 안 해요.",
+  "text": "저는 꼼꼼한 편이라서 실수를 잘 안 해요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "kwon|결과는 다음 주에 이메일로 알려 드릴게요.",
+  "text": "결과는 다음 주에 이메일로 알려 드릴게요.",
+  "who": "kwon",
+  "region": "yeouido"
+ },
+ {
+  "key": "네, 감사합니다. 안녕히 계세요!",
+  "text": "네, 감사합니다. 안녕히 계세요!",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "네, 합격했어요.",
+  "text": "네, 합격했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "jaewon|합격 축하해요! 저는 마케팅팀 팀장 이재원이에요.",
+  "text": "합격 축하해요! 저는 마케팅팀 팀장 이재원이에요.",
+  "who": "jaewon",
+  "region": "yeouido"
+ },
+ {
+  "key": "감사합니다. 앞으로 잘 부탁드립니다!",
+  "text": "감사합니다. 앞으로 잘 부탁드립니다!",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "네, 팀장이에요.",
+  "text": "네, 팀장이에요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "jaewon|회의는 오후 세 시에 이 층 회의실에서 해요.",
+  "text": "회의는 오후 세 시에 이 층 회의실에서 해요.",
+  "who": "jaewon",
+  "region": "yeouido"
+ },
+ {
+  "key": "회의는 오후 세 시에 이 층 회의실에서 해요.",
+  "text": "회의는 오후 세 시에 이 층 회의실에서 해요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "네, 저도 참석할게요.",
+  "text": "네, 저도 참석할게요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "네, 회의실이에요.",
+  "text": "네, 회의실이에요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "jaewon|회의 자료는 준비했어요?",
+  "text": "회의 자료는 준비했어요?",
+  "who": "jaewon",
+  "region": "yeouido"
+ },
+ {
+  "key": "회의 자료는 제가 미리 복사해 놓았어요.",
+  "text": "회의 자료는 제가 미리 복사해 놓았어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "회의 자료는 제가 미리 복사해 버렸어요.",
+  "text": "회의 자료는 제가 미리 복사해 버렸어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "회의 자료가 없어요.",
+  "text": "회의 자료가 없어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "jaewon|오늘은 새 제품 광고에 대해서 이야기해 봅시다.",
+  "text": "오늘은 새 제품 광고에 대해서 이야기해 봅시다.",
+  "who": "jaewon",
+  "region": "yeouido"
+ },
+ {
+  "key": "오늘은 새 제품 광고에 대해서 이야기해 봅시다.",
+  "text": "오늘은 새 제품 광고에 대해서 이야기해 봅시다.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "jaewon|새 제품 광고에 대해서 좋은 의견이 있어요?",
+  "text": "새 제품 광고에 대해서 좋은 의견이 있어요?",
+  "who": "jaewon",
+  "region": "yeouido"
+ },
+ {
+  "key": "인터넷으로 광고하는 게 좋겠어요.",
+  "text": "인터넷으로 광고하는 게 좋겠어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "인터넷으로 광고하는 게 좋았어요.",
+  "text": "인터넷으로 광고하는 게 좋았어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "광고에 대해서 몰라요.",
+  "text": "광고에 대해서 몰라요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "jaewon|그런데 준비할 시간이 좀 부족하네요.",
+  "text": "그런데 준비할 시간이 좀 부족하네요.",
+  "who": "jaewon",
+  "region": "yeouido"
+ },
+ {
+  "key": "일정을 다음 주로 미루는 게 좋겠어요.",
+  "text": "일정을 다음 주로 미루는 게 좋겠어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "일정을 다음 주로 미루는 게 좋았어요.",
+  "text": "일정을 다음 주로 미루는 게 좋았어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "일정을 어제로 미루는 게 좋겠어요.",
+  "text": "일정을 어제로 미루는 게 좋겠어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "jaewon|좋아요. 그럼 그렇게 결정합시다.",
+  "text": "좋아요. 그럼 그렇게 결정합시다.",
+  "who": "jaewon",
+  "region": "yeouido"
+ },
+ {
+  "key": "좋아요. 그럼 그렇게 결정합시다.",
+  "text": "좋아요. 그럼 그렇게 결정합시다.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "회의가 내일로 미뤄졌어요. 자료는 내일 아침까지 보내 주세요.",
+  "text": "회의가 내일로 미뤄졌어요. 자료는 내일 아침까지 보내 주세요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "jaewon|첫 회의 잘했어요. 수고했어요!",
+  "text": "첫 회의 잘했어요. 수고했어요!",
+  "who": "jaewon",
+  "region": "yeouido"
+ },
+ {
+  "key": "감사합니다, 팀장님. 수고하셨습니다!",
+  "text": "감사합니다, 팀장님. 수고하셨습니다!",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "네, 수고했어요.",
+  "text": "네, 수고했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "sumin|어, 얼굴이 피곤해 보여요. 무슨 일 있어요?",
+  "text": "어, 얼굴이 피곤해 보여요. 무슨 일 있어요?",
+  "who": "sumin",
+  "region": "yeouido"
+ },
+ {
+  "key": "보고서를 쓰느라고 어젯밤에 잠을 못 잤어요.",
+  "text": "보고서를 쓰느라고 어젯밤에 잠을 못 잤어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "보고서를 썼느라고 어젯밤에 잠을 못 잤어요.",
+  "text": "보고서를 썼느라고 어젯밤에 잠을 못 잤어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "보고서를 쓰느라고 어젯밤에 잘 잤어요.",
+  "text": "보고서를 쓰느라고 어젯밤에 잘 잤어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "sumin|보고서 마감이 언제예요?",
+  "text": "보고서 마감이 언제예요?",
+  "who": "sumin",
+  "region": "yeouido"
+ },
+ {
+  "key": "오늘 오후 다섯 시까지 제출해야 돼요.",
+  "text": "오늘 오후 다섯 시까지 제출해야 돼요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "어제 오후 다섯 시까지 제출했어요.",
+  "text": "어제 오후 다섯 시까지 제출했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "다섯 시에 퇴근해요.",
+  "text": "다섯 시에 퇴근해요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "sumin|그런데 아까 왜 소리를 질렀어요?",
+  "text": "그런데 아까 왜 소리를 질렀어요?",
+  "who": "sumin",
+  "region": "yeouido"
+ },
+ {
+  "key": "저장을 안 해서 파일이 다 날아갈 뻔했어요.",
+  "text": "저장을 안 해서 파일이 다 날아갈 뻔했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "저장을 안 해서 파일이 다 날아갔을 뻔했어요.",
+  "text": "저장을 안 해서 파일이 다 날아갔을 뻔했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "저장을 해서 파일이 다 날아갈 뻔했어요.",
+  "text": "저장을 해서 파일이 다 날아갈 뻔했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "sumin|큰일 날 뻔했네요! 자주 저장하도록 하세요.",
+  "text": "큰일 날 뻔했네요! 자주 저장하도록 하세요.",
+  "who": "sumin",
+  "region": "yeouido"
+ },
+ {
+  "key": "sumin|보고서는 어떻게 제출해요?",
+  "text": "보고서는 어떻게 제출해요?",
+  "who": "sumin",
+  "region": "yeouido"
+ },
+ {
+  "key": "이메일에 파일을 첨부해서 보낼게요.",
+  "text": "이메일에 파일을 첨부해서 보낼게요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "이메일에 파일을 저장해서 보낼게요.",
+  "text": "이메일에 파일을 저장해서 보낼게요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "이메일을 받았어요.",
+  "text": "이메일을 받았어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "sumin|오늘도 야근해요?",
+  "text": "오늘도 야근해요?",
+  "who": "sumin",
+  "region": "yeouido"
+ },
+ {
+  "key": "아니요, 오늘은 정시에 퇴근할 거예요.",
+  "text": "아니요, 오늘은 정시에 퇴근할 거예요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "아니요, 오늘은 정시에 출근할 거예요.",
+  "text": "아니요, 오늘은 정시에 출근할 거예요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "네, 정시에 퇴근했어요.",
+  "text": "네, 정시에 퇴근했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "어제 회의 자료를 만드느라고 늦게 퇴근했어요.",
+  "text": "어제 회의 자료를 만드느라고 늦게 퇴근했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "sumin|다 끝나면 같이 커피 한잔해요.",
+  "text": "다 끝나면 같이 커피 한잔해요.",
+  "who": "sumin",
+  "region": "yeouido"
+ },
+ {
+  "key": "좋아요, 선배님! 빨리 끝낼게요.",
+  "text": "좋아요, 선배님! 빨리 끝낼게요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "네, 커피예요.",
+  "text": "네, 커피예요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "gobujang|오늘은 우리 팀 회식이에요. 새로 온 사람 환영회예요!",
+  "text": "오늘은 우리 팀 회식이에요. 새로 온 사람 환영회예요!",
+  "who": "gobujang",
+  "region": "yeouido"
+ },
+ {
+  "key": "초대해 주셔서 감사합니다, 부장님!",
+  "text": "초대해 주셔서 감사합니다, 부장님!",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "네, 회식했어요.",
+  "text": "네, 회식했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "gobujang|고기는 동료들이 구울 거예요. 뭐 마실래요?",
+  "text": "고기는 동료들이 구울 거예요. 뭐 마실래요?",
+  "who": "gobujang",
+  "region": "yeouido"
+ },
+ {
+  "key": "저는 술을 잘 못 마셔서 음료수로 할게요.",
+  "text": "저는 술을 잘 못 마셔서 음료수로 할게요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "저는 술을 잘 마셔서 음료수로 할게요.",
+  "text": "저는 술을 잘 마셔서 음료수로 할게요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "저는 고기를 구워요.",
+  "text": "저는 고기를 구워요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "gobujang|괜찮아요. 회식에서 술을 꼭 마실 필요는 없어요.",
+  "text": "괜찮아요. 회식에서 술을 꼭 마실 필요는 없어요.",
+  "who": "gobujang",
+  "region": "yeouido"
+ },
+ {
+  "key": "gobujang|한국에서는 윗사람에게 술을 따를 때 두 손으로 따라요.",
+  "text": "한국에서는 윗사람에게 술을 따를 때 두 손으로 따라요.",
+  "who": "gobujang",
+  "region": "yeouido"
+ },
+ {
+  "key": "한국에서는 윗사람에게 술을 따를 때 두 손으로 따라요.",
+  "text": "한국에서는 윗사람에게 술을 따를 때 두 손으로 따라요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "처음이라서 실수할까 봐 걱정했어요.",
+  "text": "처음이라서 실수할까 봐 걱정했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "처음이라서 실수할까 봐 기뻤어요.",
+  "text": "처음이라서 실수할까 봐 기뻤어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "처음이라서 실수하기 위해서 걱정했어요.",
+  "text": "처음이라서 실수하기 위해서 걱정했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "gobujang|하하, 잘하고 있어요. 회사 생활은 어때요?",
+  "text": "하하, 잘하고 있어요. 회사 생활은 어때요?",
+  "who": "gobujang",
+  "region": "yeouido"
+ },
+ {
+  "key": "부장님 덕분에 회사 생활에 빨리 적응했어요.",
+  "text": "부장님 덕분에 회사 생활에 빨리 적응했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "부장님 때문에 회사 생활에 빨리 적응했어요.",
+  "text": "부장님 때문에 회사 생활에 빨리 적응했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "부장님 덕분에 회사 생활이 힘들어요.",
+  "text": "부장님 덕분에 회사 생활이 힘들어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "gobujang|자, 다 같이 건배합시다! 우리 팀을 위하여!",
+  "text": "자, 다 같이 건배합시다! 우리 팀을 위하여!",
+  "who": "gobujang",
+  "region": "yeouido"
+ },
+ {
+  "key": "위하여!",
+  "text": "위하여!",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "잘 먹겠습니다!",
+  "text": "잘 먹겠습니다!",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "고기가 탈까 봐 계속 뒤집었어요.",
+  "text": "고기가 탈까 봐 계속 뒤집었어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "gobujang|벌써 시간이 늦었네요. 내일 출근해야 하죠?",
+  "text": "벌써 시간이 늦었네요. 내일 출근해야 하죠?",
+  "who": "gobujang",
+  "region": "yeouido"
+ },
+ {
+  "key": "내일 출근해야 해서 먼저 들어가 보겠습니다.",
+  "text": "내일 출근해야 해서 먼저 들어가 보겠습니다.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "내일 퇴근해야 해서 먼저 들어가 보겠습니다.",
+  "text": "내일 퇴근해야 해서 먼저 들어가 보겠습니다.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "부장님, 저는 더 마실게요!",
+  "text": "부장님, 저는 더 마실게요!",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "gobujang|그래요. 조심히 들어가요!",
+  "text": "그래요. 조심히 들어가요!",
+  "who": "gobujang",
+  "region": "yeouido"
+ },
+ {
   "key": "네",
   "text": "네",
   "who": "",
@@ -9612,6 +10260,294 @@
   "region": "apt"
  },
  {
+  "key": "면접",
+  "text": "면접",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "이력서",
+  "text": "이력서",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "지원해요",
+  "text": "지원해요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "자기소개",
+  "text": "자기소개",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "경력",
+  "text": "경력",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "장점",
+  "text": "장점",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "단점",
+  "text": "단점",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "성실해요",
+  "text": "성실해요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "합격",
+  "text": "합격",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "회의",
+  "text": "회의",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "회의실",
+  "text": "회의실",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "자료",
+  "text": "자료",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "발표",
+  "text": "발표",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "의견",
+  "text": "의견",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "참석해요",
+  "text": "참석해요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "일정",
+  "text": "일정",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "미뤄요",
+  "text": "미뤄요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "결정해요",
+  "text": "결정해요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "보고서",
+  "text": "보고서",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "마감",
+  "text": "마감",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "제출해요",
+  "text": "제출해요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "저장",
+  "text": "저장",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "이메일",
+  "text": "이메일",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "첨부",
+  "text": "첨부",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "출근",
+  "text": "출근",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "퇴근",
+  "text": "퇴근",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "야근",
+  "text": "야근",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "회식",
+  "text": "회식",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "부장님",
+  "text": "부장님",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "동료",
+  "text": "동료",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "고기를 구워요",
+  "text": "고기를 구워요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "음료수",
+  "text": "음료수",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "따라요",
+  "text": "따라요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "두 손으로",
+  "text": "두 손으로",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "적응해요",
+  "text": "적응해요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "건배",
+  "text": "건배",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "여의도",
+  "text": "여의도",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "빌딩",
+  "text": "빌딩",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "국회의사당",
+  "text": "국회의사당",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "증권 회사",
+  "text": "증권 회사",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "회전문",
+  "text": "회전문",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "푸드트럭",
+  "text": "푸드트럭",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "자전거 대여소",
+  "text": "자전거 대여소",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "택시 승강장",
+  "text": "택시 승강장",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "고깃집",
+  "text": "고깃집",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "윤중로",
+  "text": "윤중로",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "여의도 공원",
+  "text": "여의도 공원",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "진돗개",
+  "text": "진돗개",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
   "key": "학생이에요",
   "text": "학생이에요",
   "who": "",
@@ -12612,6 +13548,336 @@
   "region": "apt"
  },
  {
+  "key": "한국 회사에서 일하기 위해서 공부했어요",
+  "text": "한국 회사에서 일하기 위해서 공부했어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "비행기 표를 사기 위해서 돈을 모아요",
+  "text": "비행기 표를 사기 위해서 돈을 모아요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "면접을 보기 위해서 서울에 왔어요",
+  "text": "면접을 보기 위해서 서울에 왔어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "건강을 위해서 매일 걸어요",
+  "text": "건강을 위해서 매일 걸어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "가족을 위해서 열심히 일해요",
+  "text": "가족을 위해서 열심히 일해요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "빼기",
+  "text": "빼기",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "대학교에서 공부하기 위해서 한국에 왔어요.",
+  "text": "대학교에서 공부하기 위해서 한국에 왔어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "저는 성실한 편이에요",
+  "text": "저는 성실한 편이에요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "성격이 좀 급한 편이에요",
+  "text": "성격이 좀 급한 편이에요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "이 식당은 싼 편이에요",
+  "text": "이 식당은 싼 편이에요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "저는 많이 먹는 편이에요",
+  "text": "저는 많이 먹는 편이에요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "일찍 일어나는 편이에요",
+  "text": "일찍 일어나는 편이에요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "저는 많이 먹는 편이에요.",
+  "text": "저는 많이 먹는 편이에요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "새 제품 광고에 대해서 이야기해요",
+  "text": "새 제품 광고에 대해서 이야기해요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "한국 문화에 대해서 알고 싶어요",
+  "text": "한국 문화에 대해서 알고 싶어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "그 문제에 대해서 어떻게 생각해요?",
+  "text": "그 문제에 대해서 어떻게 생각해요?",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "회사에 대해서 질문이 있어요",
+  "text": "회사에 대해서 질문이 있어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "환경에 대한 책",
+  "text": "환경에 대한 책",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "에 대해서",
+  "text": "에 대해서",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "이 문제에 대한 의견을 말해 주세요.",
+  "text": "이 문제에 대한 의견을 말해 주세요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "일정을 다음 주로 미루는 게 좋겠어요",
+  "text": "일정을 다음 주로 미루는 게 좋겠어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "인터넷으로 광고하는 게 좋겠어요",
+  "text": "인터넷으로 광고하는 게 좋겠어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "오늘은 일찍 쉬는 게 좋겠어요",
+  "text": "오늘은 일찍 쉬는 게 좋겠어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "택시를 타는 게 좋겠어요",
+  "text": "택시를 타는 게 좋겠어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "밤에는 커피를 안 마시는 게 좋겠어요",
+  "text": "밤에는 커피를 안 마시는 게 좋겠어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "가져가는",
+  "text": "가져가는",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "오늘은 집에서 쉬는 게 좋겠어요.",
+  "text": "오늘은 집에서 쉬는 게 좋겠어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "보고서를 쓰느라고 잠을 못 잤어요",
+  "text": "보고서를 쓰느라고 잠을 못 잤어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "일하느라고 점심을 못 먹었어요",
+  "text": "일하느라고 점심을 못 먹었어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "게임을 하느라고 숙제를 안 했어요",
+  "text": "게임을 하느라고 숙제를 안 했어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "전화하느라고 버스를 놓쳤어요",
+  "text": "전화하느라고 버스를 놓쳤어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "이사 준비하느라고 바빠요",
+  "text": "이사 준비하느라고 바빠요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "이야기하느라고",
+  "text": "이야기하느라고",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "시험 공부를 하느라고 바빠요.",
+  "text": "시험 공부를 하느라고 바빠요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "파일이 날아갈 뻔했어요",
+  "text": "파일이 날아갈 뻔했어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "늦잠을 자서 지각할 뻔했어요",
+  "text": "늦잠을 자서 지각할 뻔했어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "길에서 넘어질 뻔했어요",
+  "text": "길에서 넘어질 뻔했어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "마감을 놓칠 뻔했어요",
+  "text": "마감을 놓칠 뻔했어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "너무 웃겨서 죽을 뻔했어요",
+  "text": "너무 웃겨서 죽을 뻔했어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "놓칠",
+  "text": "놓칠",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "비밀번호를 잊어버릴 뻔했어요.",
+  "text": "비밀번호를 잊어버릴 뻔했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "실수할까 봐 걱정했어요",
+  "text": "실수할까 봐 걱정했어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "고기가 탈까 봐 계속 뒤집었어요",
+  "text": "고기가 탈까 봐 계속 뒤집었어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "늦을까 봐 택시를 탔어요",
+  "text": "늦을까 봐 택시를 탔어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "비가 올까 봐 우산을 가져왔어요",
+  "text": "비가 올까 봐 우산을 가져왔어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "잊어버릴까 봐 메모했어요",
+  "text": "잊어버릴까 봐 메모했어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "떨어질까",
+  "text": "떨어질까",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "추울까 봐 코트를 입었어요.",
+  "text": "추울까 봐 코트를 입었어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "부장님 덕분에 빨리 적응했어요",
+  "text": "부장님 덕분에 빨리 적응했어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "친구가 도와준 덕분에 이사를 잘 했어요",
+  "text": "친구가 도와준 덕분에 이사를 잘 했어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "열심히 공부한 덕분에 합격했어요",
+  "text": "열심히 공부한 덕분에 합격했어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "선생님 덕분에 한국어가 늘었어요",
+  "text": "선생님 덕분에 한국어가 늘었어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "덕분에 잘 지내요",
+  "text": "덕분에 잘 지내요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "알려 준",
+  "text": "알려 준",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "선배 덕분에 일을 빨리 끝냈어요.",
+  "text": "선배 덕분에 일을 빨리 끝냈어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
   "key": "학생이에요?",
   "text": "학생이에요?",
   "who": "",
@@ -13134,6 +14400,84 @@
   "region": "apt"
  },
  {
+  "key": "왜 우리 회사에 지원했어요?",
+  "text": "왜 우리 회사에 지원했어요?",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "무역 일을 배우기 위해서 지원했어요.",
+  "text": "무역 일을 배우기 위해서 지원했어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "회의가 몇 시에 있어요?",
+  "text": "회의가 몇 시에 있어요?",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "오후 세 시에 있어요.",
+  "text": "오후 세 시에 있어요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "보고서 마감이 언제예요?",
+  "text": "보고서 마감이 언제예요?",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "이번 주 금요일까지예요.",
+  "text": "이번 주 금요일까지예요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "어제 왜 회식에 안 왔어요?",
+  "text": "어제 왜 회식에 안 왔어요?",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "일을 하느라고 못 갔어요. 죄송해요.",
+  "text": "일을 하느라고 못 갔어요. 죄송해요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "성격이 어때요?",
+  "text": "성격이 어때요?",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "밝고 성실한 편이에요.",
+  "text": "밝고 성실한 편이에요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "내일 회의가 다음 주 월요일로 미뤄졌어요. 그래서 발표 자료는 금요일까지 보내 주면 돼요.",
+  "text": "내일 회의가 다음 주 월요일로 미뤄졌어요. 그래서 발표 자료는 금요일까지 보내 주면 돼요.",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "게 좋겠어요",
+  "text": "게 좋겠어요",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
+  "key": "늦을",
+  "text": "늦을",
+  "who": "",
+  "region": "yeouido"
+ },
+ {
   "key": "ijang|안녕하세요. 저는 이장이에요.",
   "text": "안녕하세요. 저는 이장이에요.",
   "who": "ijang",
@@ -13266,6 +14610,18 @@
   "region": "apt"
  },
  {
+  "key": "yang|어서 오세요. 저는 한빛무역 대표예요.",
+  "text": "어서 오세요. 저는 한빛무역 대표예요.",
+  "who": "yang",
+  "region": "yeouido"
+ },
+ {
+  "key": "yang|토픽 2급 세 번째 시험이에요. 잘 들어 보세요!",
+  "text": "토픽 2급 세 번째 시험이에요. 잘 들어 보세요!",
+  "who": "yang",
+  "region": "yeouido"
+ },
+ {
   "key": "ijang|먼저 네 가지를 배워요!",
   "text": "먼저 네 가지를 배워요!",
   "who": "ijang",
@@ -13372,6 +14728,18 @@
   "text": "일산 아파트 단지",
   "who": "",
   "region": "apt"
+ },
+ {
+  "key": "yang|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "yang",
+  "region": "yeouido"
+ },
+ {
+  "key": "여의도 오피스 거리",
+  "text": "여의도 오피스 거리",
+  "who": "",
+  "region": "yeouido"
  },
  {
   "key": "합격이에요! 축하해요!",

@@ -29,6 +29,7 @@ VOICES = {
     'jang': (H, -6, -10), 'yuri': (F, 6, 14), 'song': (F, -4, -2), 'ryu': (M, 6, 8), 'gyosu': (H, -10, -12),
     'hwang': (F, -10, -16), 'woojin': (M, 4, 6), 'moon': (H, -4, -6), 'eunji': (F, 4, 8), 'baek': (M, -2, -4),
     'seokjin': (M, 2, 2), 'bora': (F, 2, 4), 'chagran': (F, -12, -18), 'taeyang': (H, 6, 8), 'na': (F, -4, -6),
+    'kwon': (F, 0, 2), 'jaewon': (H, 0, -2), 'sumin': (F, 6, 10), 'gobujang': (M, -10, -14), 'yang': (F, -8, -10),
 }
 SLOW = -34  # đọc chậm: giảm thêm
 
