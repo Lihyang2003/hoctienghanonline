@@ -127,7 +127,8 @@
     yeouido: { scale: [294, 330, 370, 440, 494, 587, 659, 740, 880], bass: [147, 123, 110, 165], beat: .3, p: .62, len: .42, vol: .075, hat: true },
     gyeongju: { scale: [262, 294, 349, 392, 440, 523, 587, 698, 784], bass: [131, 98, 117, 87], beat: .44, p: .56, len: .8, vol: .08, hat: false },
     suncheon: { scale: [247, 277, 330, 370, 415, 494, 554, 659, 740], bass: [123, 110, 92, 82], beat: .5, p: .5, len: .9, vol: .075, hat: false },
-    incheon: { scale: [392, 440, 494, 523, 587, 659, 740, 784, 880], bass: [196, 165, 147, 131], beat: .36, p: .6, len: .55, vol: .075, hat: true }
+    incheon: { scale: [392, 440, 494, 523, 587, 659, 740, 784, 880], bass: [196, 165, 147, 131], beat: .36, p: .6, len: .55, vol: .075, hat: true },
+    sangam: { scale: [349, 392, 440, 523, 587, 698, 784, 880], bass: [175, 147, 131, 165], beat: .3, p: .66, len: .42, vol: .072, hat: true }
   };
   let mStep = 0, mNote = 4, mNext = 0, noise = null;
   function hat(at) {
@@ -304,7 +305,7 @@
     state.near = near;
     const act = $('#act');
     act.classList.toggle('show', !!near);
-    if (near) act.textContent = near.type === 'npc' ? 'Nói chuyện' : near.type === 'pet' ? ({ dog: 'Vuốt cún', cat: 'Vuốt mèo', pigeon: 'Cho chim ăn', ducks: 'Cho vịt ăn', gull: 'Cho hải âu ăn', sparrows: 'Cho chim sẻ ăn', kkachi: 'Cho chim ác là ăn', horse: 'Vuốt ngựa', squirrel: 'Cho sóc ăn', rabbit: 'Vuốt thỏ', streetcat: 'Cho mèo ăn', jindo: 'Vuốt chó Jindo', tortoise: 'Ngắm chú rùa', crane: 'Ngắm sếu đen', seal: 'Chơi với hải cẩu' })[near.kind] : near.type === 'gate' ? near.act : 'Đọc';
+    if (near) act.textContent = near.type === 'npc' ? 'Nói chuyện' : near.type === 'pet' ? ({ dog: 'Vuốt cún', cat: 'Vuốt mèo', pigeon: 'Cho chim ăn', ducks: 'Cho vịt ăn', gull: 'Cho hải âu ăn', sparrows: 'Cho chim sẻ ăn', kkachi: 'Cho chim ác là ăn', horse: 'Vuốt ngựa', squirrel: 'Cho sóc ăn', rabbit: 'Vuốt thỏ', streetcat: 'Cho mèo ăn', jindo: 'Vuốt chó Jindo', tortoise: 'Ngắm chú rùa', crane: 'Ngắm sếu đen', seal: 'Chơi với hải cẩu', raccoon: 'Ngắm chú lửng chó' })[near.kind] : near.type === 'gate' ? near.act : 'Đọc';
     follow(dt, P.x, P.y - 30);
     World.updateFx(dt, cam);
     S.pos = { x: Math.round(P.x), y: Math.round(P.y), r: S.region };
@@ -353,7 +354,7 @@
   }
 
   // ───── đi sang vùng khác ─────
-  const ARRIVE = { village: { market: [1850, 1050, 'left'] }, market: { village: [150, 560, 'down'], school: [2070, 560, 'left'] }, school: { market: [125, 820, 'right'], river: [2085, 820, 'left'] }, river: { school: [130, 600, 'right'], beach: [2280, 530, 'left'] }, beach: { river: [130, 560, 'right'], city: [2280, 520, 'left'] }, city: { beach: [130, 640, 'right'], hanok: [2280, 640, 'left'] }, hanok: { city: [130, 640, 'right'], jeju: [2280, 640, 'left'] }, jeju: { hanok: [130, 640, 'right'], campus: [2280, 640, 'left'] }, campus: { jeju: [130, 640, 'right'], ski: [2280, 640, 'left'] }, ski: { campus: [130, 640, 'right'], apt: [2280, 640, 'left'] }, apt: { ski: [130, 640, 'right'], yeouido: [2280, 640, 'left'] }, yeouido: { apt: [130, 640, 'right'], gyeongju: [2280, 640, 'left'] }, gyeongju: { yeouido: [130, 640, 'right'], suncheon: [2280, 640, 'left'] }, suncheon: { gyeongju: [130, 640, 'right'], incheon: [2280, 640, 'left'] }, incheon: { suncheon: [130, 640, 'right'] } };
+  const ARRIVE = { village: { market: [1850, 1050, 'left'] }, market: { village: [150, 560, 'down'], school: [2070, 560, 'left'] }, school: { market: [125, 820, 'right'], river: [2085, 820, 'left'] }, river: { school: [130, 600, 'right'], beach: [2280, 530, 'left'] }, beach: { river: [130, 560, 'right'], city: [2280, 520, 'left'] }, city: { beach: [130, 640, 'right'], hanok: [2280, 640, 'left'] }, hanok: { city: [130, 640, 'right'], jeju: [2280, 640, 'left'] }, jeju: { hanok: [130, 640, 'right'], campus: [2280, 640, 'left'] }, campus: { jeju: [130, 640, 'right'], ski: [2280, 640, 'left'] }, ski: { campus: [130, 640, 'right'], apt: [2280, 640, 'left'] }, apt: { ski: [130, 640, 'right'], yeouido: [2280, 640, 'left'] }, yeouido: { apt: [130, 640, 'right'], gyeongju: [2280, 640, 'left'] }, gyeongju: { yeouido: [130, 640, 'right'], suncheon: [2280, 640, 'left'] }, suncheon: { gyeongju: [130, 640, 'right'], incheon: [2280, 640, 'left'] }, incheon: { suncheon: [130, 640, 'right'], sangam: [2280, 640, 'left'] }, sangam: { incheon: [130, 640, 'right'] } };
   let travelling = false;
   function travel(to) {
     if (travelling) return;

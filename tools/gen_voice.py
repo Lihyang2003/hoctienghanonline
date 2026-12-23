@@ -31,6 +31,7 @@ VOICES = {
     'seokjin': (M, 2, 2), 'bora': (F, 2, 4), 'chagran': (F, -12, -18), 'taeyang': (H, 6, 8), 'na': (F, -4, -6),
     'kwon': (F, 0, 2), 'jaewon': (H, 0, -2), 'sumin': (F, 6, 10), 'gobujang': (M, -10, -14), 'yang': (F, -8, -10),
     'seoguide': (F, 2, 4), 'moongr': (M, -14, -16), 'dohyunv': (H, 4, 4), 'yerin': (F, 4, 6), 'gwanjang': (M, -6, -8), 'nari': (F, 4, 6), 'taehow': (H, 0, 2), 'ryubird': (M, -10, -12), 'ohfarm': (F, -12, -14), 'hanjang': (F, -4, -6), 'jangofc': (H, -2, -2), 'drlim': (M, 0, 0), 'soheevol': (F, 6, 8), 'minjiair': (F, 2, 2), 'kwonjang': (M, -8, -10),
+    'reporterha': (F, 4, 4), 'pdkang': (H, 2, 0), 'minaad': (F, 6, 12), 'junyt': (M, 8, 10), 'baedir': (H, -10, -12),
 }
 SLOW = -34  # đọc chậm: giảm thêm
 
