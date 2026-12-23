@@ -10452,6 +10452,720 @@
   "region": "gamcheon"
  },
  {
+  "key": "festjeon|안녕하세요! 저는 부산 토박이 대학생 전태민이에요. 불꽃 보러 왔어요?",
+  "text": "안녕하세요! 저는 부산 토박이 대학생 전태민이에요. 불꽃 보러 왔어요?",
+  "who": "festjeon",
+  "region": "gwangalli"
+ },
+ {
+  "key": "festjeon|해마다 가을이 되면 광안리에서 불꽃축제가 열려요.",
+  "text": "해마다 가을이 되면 광안리에서 불꽃축제가 열려요.",
+  "who": "festjeon",
+  "region": "gwangalli"
+ },
+ {
+  "key": "해마다 가을이 되면 광안리에서 불꽃축제가 열려요.",
+  "text": "해마다 가을이 되면 광안리에서 불꽃축제가 열려요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "네, 오늘 밤에 불꽃축제가 있다고 들었어요.",
+  "text": "네, 오늘 밤에 불꽃축제가 있다고 들었어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "불꽃을 먹으러 왔어요.",
+  "text": "불꽃을 먹으러 왔어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "festjeon|맞아요, 바로 오늘이에요! 광안대교 위로 불꽃이 터지면 야경이 정말 멋있어요.",
+  "text": "맞아요, 바로 오늘이에요! 광안대교 위로 불꽃이 터지면 야경이 정말 멋있어요.",
+  "who": "festjeon",
+  "region": "gwangalli"
+ },
+ {
+  "key": "festjeon|그런데 저녁이 되면 인파가 몰려서 정말 혼잡해요. 그래서 일찍 와야 돼요.",
+  "text": "그런데 저녁이 되면 인파가 몰려서 정말 혼잡해요. 그래서 일찍 와야 돼요.",
+  "who": "festjeon",
+  "region": "gwangalli"
+ },
+ {
+  "key": "festjeon|작년에도 사람이 정말 많았잖아요.",
+  "text": "작년에도 사람이 정말 많았잖아요.",
+  "who": "festjeon",
+  "region": "gwangalli"
+ },
+ {
+  "key": "작년에도 사람이 정말 많았잖아요.",
+  "text": "작년에도 사람이 정말 많았잖아요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "festjeon|아, 불꽃놀이가 몇 시에 시작하는지 기억나요? 아까 포스터에 있었는데.",
+  "text": "아, 불꽃놀이가 몇 시에 시작하는지 기억나요? 아까 포스터에 있었는데.",
+  "who": "festjeon",
+  "region": "gwangalli"
+ },
+ {
+  "key": "불꽃놀이는 저녁 8시에 시작하잖아요.",
+  "text": "불꽃놀이는 저녁 8시에 시작하잖아요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "불꽃놀이는 저녁 8시에 시작했잖아요.",
+  "text": "불꽃놀이는 저녁 8시에 시작했잖아요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "불꽃놀이는 저녁 8시에 시작하잖아요요.",
+  "text": "불꽃놀이는 저녁 8시에 시작하잖아요요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "festjeon|여기가 명당이에요. 제가 아침부터 자리를 맡았어요. 같이 앉아요!",
+  "text": "여기가 명당이에요. 제가 아침부터 자리를 맡았어요. 같이 앉아요!",
+  "who": "festjeon",
+  "region": "gwangalli"
+ },
+ {
+  "key": "festjeon|목이 마른데, 편의점에 가면 자리를 뺏길까 봐 걱정이에요.",
+  "text": "목이 마른데, 편의점에 가면 자리를 뺏길까 봐 걱정이에요.",
+  "who": "festjeon",
+  "region": "gwangalli"
+ },
+ {
+  "key": "제가 자리를 맡고 있을 테니까 음료수 좀 사 오세요.",
+  "text": "제가 자리를 맡고 있을 테니까 음료수 좀 사 오세요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "제가 자리를 맡고 있을 테니까 음료수 좀 사 왔어요.",
+  "text": "제가 자리를 맡고 있을 테니까 음료수 좀 사 왔어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "제가 자리를 맡고 있는 테니까 음료수 좀 사 오세요.",
+  "text": "제가 자리를 맡고 있는 테니까 음료수 좀 사 오세요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "festjeon|고마워요! 금방 올게요. … 와, 시작했어요! 사람들이 다 감탄하고 있어요.",
+  "text": "고마워요! 금방 올게요. … 와, 시작했어요! 사람들이 다 감탄하고 있어요.",
+  "who": "festjeon",
+  "region": "gwangalli"
+ },
+ {
+  "key": "정말 아름다워요! 이렇게 멋진 야경은 처음 봐요.",
+  "text": "정말 아름다워요! 이렇게 멋진 야경은 처음 봐요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "불꽃이 너무 조용해서 졸려요.",
+  "text": "불꽃이 너무 조용해서 졸려요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "festjeon|축제 날에는 오후부터 해변 도로가 통제돼요.",
+  "text": "축제 날에는 오후부터 해변 도로가 통제돼요.",
+  "who": "festjeon",
+  "region": "gwangalli"
+ },
+ {
+  "key": "축제 날에는 오후부터 해변 도로가 통제돼요.",
+  "text": "축제 날에는 오후부터 해변 도로가 통제돼요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "festjeon|사람이 많을 테니까 다음에도 지하철을 타고 오세요.",
+  "text": "사람이 많을 테니까 다음에도 지하철을 타고 오세요.",
+  "who": "festjeon",
+  "region": "gwangalli"
+ },
+ {
+  "key": "사람이 많을 테니까 다음에도 지하철을 타고 오세요.",
+  "text": "사람이 많을 테니까 다음에도 지하철을 타고 오세요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "불꽃축제가 끝나면 지하철역이 매우 혼잡합니다. 30분 정도 기다렸다가 천천히 이동해 주세요.",
+  "text": "불꽃축제가 끝나면 지하철역이 매우 혼잡합니다. 30분 정도 기다렸다가 천천히 이동해 주세요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "festjeon|오늘 같이 봐서 정말 즐거웠어요. 내년에도 같이 봐요!",
+  "text": "오늘 같이 봐서 정말 즐거웠어요. 내년에도 같이 봐요!",
+  "who": "festjeon",
+  "region": "gwangalli"
+ },
+ {
+  "key": "네, 내년에는 제가 일찍 와서 자리를 맡을게요!",
+  "text": "네, 내년에는 제가 일찍 와서 자리를 맡을게요!",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "네, 돗자리예요.",
+  "text": "네, 돗자리예요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "fansua|안녕하세요! 저는 야구팬 정수아예요. 오늘 경기는 저 큰 화면으로 같이 봐요!",
+  "text": "안녕하세요! 저는 야구팬 정수아예요. 오늘 경기는 저 큰 화면으로 같이 봐요!",
+  "who": "fansua",
+  "region": "gwangalli"
+ },
+ {
+  "key": "fansua|부산 사람들은 야구를 정말 좋아해서 야구장이 늘 시끌벅적해요.",
+  "text": "부산 사람들은 야구를 정말 좋아해서 야구장이 늘 시끌벅적해요.",
+  "who": "fansua",
+  "region": "gwangalli"
+ },
+ {
+  "key": "부산 사람들은 야구를 정말 좋아해서 야구장이 늘 시끌벅적해요.",
+  "text": "부산 사람들은 야구를 정말 좋아해서 야구장이 늘 시끌벅적해요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "저도 야구장에 꼭 한번 가 보고 싶어요.",
+  "text": "저도 야구장에 꼭 한번 가 보고 싶어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "야구장은 도서관처럼 조용해요.",
+  "text": "야구장은 도서관처럼 조용해요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "fansua|지금 공을 던지는 사람이 투수고, 방망이를 든 사람이 타자예요.",
+  "text": "지금 공을 던지는 사람이 투수고, 방망이를 든 사람이 타자예요.",
+  "who": "fansua",
+  "region": "gwangalli"
+ },
+ {
+  "key": "fansua|우리 팀 타자가 홈런을 칠 때마다 다 같이 응원가를 불러요.",
+  "text": "우리 팀 타자가 홈런을 칠 때마다 다 같이 응원가를 불러요.",
+  "who": "fansua",
+  "region": "gwangalli"
+ },
+ {
+  "key": "우리 팀 타자가 홈런을 칠 때마다 다 같이 응원가를 불러요.",
+  "text": "우리 팀 타자가 홈런을 칠 때마다 다 같이 응원가를 불러요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "fansua|야구에 관심 있어요?",
+  "text": "야구에 관심 있어요?",
+  "who": "fansua",
+  "region": "gwangalli"
+ },
+ {
+  "key": "한국 친구를 만날 때마다 야구 이야기를 들어요.",
+  "text": "한국 친구를 만날 때마다 야구 이야기를 들어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "한국 친구를 만나는 때마다 야구 이야기를 들어요.",
+  "text": "한국 친구를 만나는 때마다 야구 이야기를 들어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "한국 친구를 만날 때마다 야구 이야기를 들었을까요?",
+  "text": "한국 친구를 만날 때마다 야구 이야기를 들었을까요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "fansua|부산 관중들은 주황색 비닐봉지를 머리에 쓰고 응원해요. 재미있죠?",
+  "text": "부산 관중들은 주황색 비닐봉지를 머리에 쓰고 응원해요. 재미있죠?",
+  "who": "fansua",
+  "region": "gwangalli"
+ },
+ {
+  "key": "fansua|같이 응원하다 보면 모르는 사람하고도 친구가 돼요.",
+  "text": "같이 응원하다 보면 모르는 사람하고도 친구가 돼요.",
+  "who": "fansua",
+  "region": "gwangalli"
+ },
+ {
+  "key": "같이 응원하다 보면 모르는 사람하고도 친구가 돼요.",
+  "text": "같이 응원하다 보면 모르는 사람하고도 친구가 돼요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "그런데 저는 야구 규칙을 잘 몰라요.",
+  "text": "그런데 저는 야구 규칙을 잘 몰라요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "저는 야구 규칙을 먹어요.",
+  "text": "저는 야구 규칙을 먹어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "fansua|규칙을 잘 몰라도 자꾸 보다 보면 재미있어질 거예요.",
+  "text": "규칙을 잘 몰라도 자꾸 보다 보면 재미있어질 거예요.",
+  "who": "fansua",
+  "region": "gwangalli"
+ },
+ {
+  "key": "규칙을 잘 몰라도 자꾸 보다 보면 재미있어질 거예요.",
+  "text": "규칙을 잘 몰라도 자꾸 보다 보면 재미있어질 거예요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "그럼 저도 자주 보다 보면 팬이 되겠네요!",
+  "text": "그럼 저도 자주 보다 보면 팬이 되겠네요!",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "그럼 저도 자주 봐 보면 팬이 되겠네요!",
+  "text": "그럼 저도 자주 봐 보면 팬이 되겠네요!",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "그럼 저도 자주 보다 보니까 팬이 됐어요!",
+  "text": "그럼 저도 자주 보다 보니까 팬이 됐어요!",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "fansua|와! 홈런이에요! 관중들이 모두 열광하고 있어요!",
+  "text": "와! 홈런이에요! 관중들이 모두 열광하고 있어요!",
+  "who": "fansua",
+  "region": "gwangalli"
+ },
+ {
+  "key": "fansua|9회 말에 역전해서 우리 팀이 이겼어요!",
+  "text": "9회 말에 역전해서 우리 팀이 이겼어요!",
+  "who": "fansua",
+  "region": "gwangalli"
+ },
+ {
+  "key": "9회 말에 역전해서 우리 팀이 이겼어요!",
+  "text": "9회 말에 역전해서 우리 팀이 이겼어요!",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "fansua|너무 소리를 질러서 목이 쉬었어요. 하하.",
+  "text": "너무 소리를 질러서 목이 쉬었어요. 하하.",
+  "who": "fansua",
+  "region": "gwangalli"
+ },
+ {
+  "key": "정말 신나는 경기였어요! 다음에는 야구장에서 직접 봐요.",
+  "text": "정말 신나는 경기였어요! 다음에는 야구장에서 직접 봐요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "목이 맛있어요.",
+  "text": "목이 맛있어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "오늘 경기는 비 때문에 취소되었습니다. 표는 내일까지 환불받을 수 있습니다.",
+  "text": "오늘 경기는 비 때문에 취소되었습니다. 표는 내일까지 환불받을 수 있습니다.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "fansua|다음 주에 사직 야구장에 같이 가요! 제가 표를 예매할게요.",
+  "text": "다음 주에 사직 야구장에 같이 가요! 제가 표를 예매할게요.",
+  "who": "fansua",
+  "region": "gwangalli"
+ },
+ {
+  "key": "좋아요! 저도 응원가를 연습할게요.",
+  "text": "좋아요! 저도 응원가를 연습할게요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "네, 투수예요.",
+  "text": "네, 투수예요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "frontkang|어서 오세요. 광안 비치 호텔 프런트 직원 강민서입니다. 무엇을 도와드릴까요?",
+  "text": "어서 오세요. 광안 비치 호텔 프런트 직원 강민서입니다. 무엇을 도와드릴까요?",
+  "who": "frontkang",
+  "region": "gwangalli"
+ },
+ {
+  "key": "예약한 방은 바다 전망인데 창밖에 건물밖에 안 보여요.",
+  "text": "예약한 방은 바다 전망인데 창밖에 건물밖에 안 보여요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "예약한 방은 바다 전망인데 창밖에 바다가 잘 보여요.",
+  "text": "예약한 방은 바다 전망인데 창밖에 바다가 잘 보여요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "frontkang|정말 죄송합니다. 바로 예약 내역을 확인해 볼게요.",
+  "text": "정말 죄송합니다. 바로 예약 내역을 확인해 볼게요.",
+  "who": "frontkang",
+  "region": "gwangalli"
+ },
+ {
+  "key": "frontkang|아까 다른 손님도 왜 바다가 안 보이냐고 물어보셨어요.",
+  "text": "아까 다른 손님도 왜 바다가 안 보이냐고 물어보셨어요.",
+  "who": "frontkang",
+  "region": "gwangalli"
+ },
+ {
+  "key": "아까 다른 손님도 왜 바다가 안 보이냐고 물어보셨어요.",
+  "text": "아까 다른 손님도 왜 바다가 안 보이냐고 물어보셨어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "frontkang|시스템에 문제가 있었나 봐요. 잠시만요, 책임자에게 전화해 볼게요.",
+  "text": "시스템에 문제가 있었나 봐요. 잠시만요, 책임자에게 전화해 볼게요.",
+  "who": "frontkang",
+  "region": "gwangalli"
+ },
+ {
+  "key": "frontkang|책임자가 손님 방을 바꿔 드리라고 했어요.",
+  "text": "책임자가 손님 방을 바꿔 드리라고 했어요.",
+  "who": "frontkang",
+  "region": "gwangalli"
+ },
+ {
+  "key": "책임자가 손님 방을 바꿔 드리라고 했어요.",
+  "text": "책임자가 손님 방을 바꿔 드리라고 했어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "frontkang|더 높은 층의 바다 전망 객실로 업그레이드해 드릴게요.",
+  "text": "더 높은 층의 바다 전망 객실로 업그레이드해 드릴게요.",
+  "who": "frontkang",
+  "region": "gwangalli"
+ },
+ {
+  "key": "frontkang|불편을 드려서 죄송합니다. 보상으로 조식을 무료로 드릴게요.",
+  "text": "불편을 드려서 죄송합니다. 보상으로 조식을 무료로 드릴게요.",
+  "who": "frontkang",
+  "region": "gwangalli"
+ },
+ {
+  "key": "불편을 드려서 죄송합니다. 보상으로 조식을 무료로 드릴게요.",
+  "text": "불편을 드려서 죄송합니다. 보상으로 조식을 무료로 드릴게요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "감사합니다. 빨리 해결해 주셔서 기분이 풀렸어요.",
+  "text": "감사합니다. 빨리 해결해 주셔서 기분이 풀렸어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "보상을 마시고 싶어요.",
+  "text": "보상을 마시고 싶어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "frontkang|화를 내지 않고 정중하게 요구해 주셔서 저희도 감사해요. 그런데 일행분은 어디 계세요?",
+  "text": "화를 내지 않고 정중하게 요구해 주셔서 저희도 감사해요. 그런데 일행분은 어디 계세요?",
+  "who": "frontkang",
+  "region": "gwangalli"
+ },
+ {
+  "key": "직원이 로비에서 잠깐 기다리라고 했어요.",
+  "text": "직원이 로비에서 잠깐 기다리라고 했어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "직원이 로비에서 잠깐 기다리자고 했어요.",
+  "text": "직원이 로비에서 잠깐 기다리자고 했어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "직원이 로비에서 잠깐 기다리으라고 했어요.",
+  "text": "직원이 로비에서 잠깐 기다리으라고 했어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "frontkang|친구분이 조식은 몇 시부터냐고 물어보셨어요. 아침 7시부터예요.",
+  "text": "친구분이 조식은 몇 시부터냐고 물어보셨어요. 아침 7시부터예요.",
+  "who": "frontkang",
+  "region": "gwangalli"
+ },
+ {
+  "key": "친구분이 조식은 몇 시부터냐고 물어보셨어요. 아침 7시부터예요.",
+  "text": "친구분이 조식은 몇 시부터냐고 물어보셨어요. 아침 7시부터예요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "frontkang|또 궁금하신 점 있으세요?",
+  "text": "또 궁금하신 점 있으세요?",
+  "who": "frontkang",
+  "region": "gwangalli"
+ },
+ {
+  "key": "친구가 수영장이 몇 층에 있냐고 물어봤어요.",
+  "text": "친구가 수영장이 몇 층에 있냐고 물어봤어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "친구가 수영장이 몇 층에 있다고 물어봤어요.",
+  "text": "친구가 수영장이 몇 층에 있다고 물어봤어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "친구가 수영장이 몇 층에 있냐고 대답했어요.",
+  "text": "친구가 수영장이 몇 층에 있냐고 대답했어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "frontkang|수영장은 옥상에 있어요. 거기서 보는 광안대교가 아주 예뻐요.",
+  "text": "수영장은 옥상에 있어요. 거기서 보는 광안대교가 아주 예뻐요.",
+  "who": "frontkang",
+  "region": "gwangalli"
+ },
+ {
+  "key": "손님, 정말 죄송합니다. 지금 에어컨을 고치고 있으니까 30분만 기다려 주시겠어요?",
+  "text": "손님, 정말 죄송합니다. 지금 에어컨을 고치고 있으니까 30분만 기다려 주시겠어요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "frontkang|편안한 시간 보내세요. 문제가 있으면 언제든지 말씀해 주세요.",
+  "text": "편안한 시간 보내세요. 문제가 있으면 언제든지 말씀해 주세요.",
+  "who": "frontkang",
+  "region": "gwangalli"
+ },
+ {
+  "key": "네, 친절하게 도와주셔서 감사합니다.",
+  "text": "네, 친절하게 도와주셔서 감사합니다.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "네, 항의할게요.",
+  "text": "네, 항의할게요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "rescuejo|안녕하세요! 저는 광안리 해수욕장 인명 구조 요원 조현우예요.",
+  "text": "안녕하세요! 저는 광안리 해수욕장 인명 구조 요원 조현우예요.",
+  "who": "rescuejo",
+  "region": "gwangalli"
+ },
+ {
+  "key": "rescuejo|물놀이하러 왔어요? 그럼 들어가기 전에 몇 가지만 알려 드릴게요.",
+  "text": "물놀이하러 왔어요? 그럼 들어가기 전에 몇 가지만 알려 드릴게요.",
+  "who": "rescuejo",
+  "region": "gwangalli"
+ },
+ {
+  "key": "rescuejo|물놀이를 하기 전에는 꼭 준비 운동을 하세요.",
+  "text": "물놀이를 하기 전에는 꼭 준비 운동을 하세요.",
+  "who": "rescuejo",
+  "region": "gwangalli"
+ },
+ {
+  "key": "물놀이를 하기 전에는 꼭 준비 운동을 하세요.",
+  "text": "물놀이를 하기 전에는 꼭 준비 운동을 하세요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "네, 지금 바로 스트레칭할게요.",
+  "text": "네, 지금 바로 스트레칭할게요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "준비 운동은 바다예요.",
+  "text": "준비 운동은 바다예요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "rescuejo|오늘은 바람이 세서 그런지 파도가 높아요.",
+  "text": "오늘은 바람이 세서 그런지 파도가 높아요.",
+  "who": "rescuejo",
+  "region": "gwangalli"
+ },
+ {
+  "key": "오늘은 바람이 세서 그런지 파도가 높아요.",
+  "text": "오늘은 바람이 세서 그런지 파도가 높아요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "rescuejo|그래서 저 빨간 깃발 너머는 오늘 입수 금지예요. 거기는 수심도 갑자기 깊어져요.",
+  "text": "그래서 저 빨간 깃발 너머는 오늘 입수 금지예요. 거기는 수심도 갑자기 깊어져요.",
+  "who": "rescuejo",
+  "region": "gwangalli"
+ },
+ {
+  "key": "물이 차가워서 그런지 수영하는 사람이 별로 없네요.",
+  "text": "물이 차가워서 그런지 수영하는 사람이 별로 없네요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "물이 차가워서 그런지 수영하는 사람이 정말 많네요.",
+  "text": "물이 차가워서 그런지 수영하는 사람이 정말 많네요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "물이 차가워서 그런지가 수영하는 사람이 별로 없네요.",
+  "text": "물이 차가워서 그런지가 수영하는 사람이 별로 없네요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "rescuejo|깊은 곳에 들어가려면 구명조끼를 입지 그래요?",
+  "text": "깊은 곳에 들어가려면 구명조끼를 입지 그래요?",
+  "who": "rescuejo",
+  "region": "gwangalli"
+ },
+ {
+  "key": "깊은 곳에 들어가려면 구명조끼를 입지 그래요?",
+  "text": "깊은 곳에 들어가려면 구명조끼를 입지 그래요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "rescuejo|구명조끼는 저기 구조대 망루 옆에서 무료로 빌릴 수 있어요. 사실 저는 아침 6시부터 일해서 좀 피곤해요.",
+  "text": "구명조끼는 저기 구조대 망루 옆에서 무료로 빌릴 수 있어요. 사실 저는 아침 6시부터 일해서 좀 피곤해요.",
+  "who": "rescuejo",
+  "region": "gwangalli"
+ },
+ {
+  "key": "그렇게 피곤하면 그늘에서 좀 쉬지 그래요?",
+  "text": "그렇게 피곤하면 그늘에서 좀 쉬지 그래요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "그렇게 피곤하면 그늘에서 좀 쉬지 그랬어요?",
+  "text": "그렇게 피곤하면 그늘에서 좀 쉬지 그랬어요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "그렇게 피곤하면 그늘에서 좀 쉬는지 그래요?",
+  "text": "그렇게 피곤하면 그늘에서 좀 쉬는지 그래요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "rescuejo|고마워요. 그런데 근무 중에는 쉴 수 없어요. 하하.",
+  "text": "고마워요. 그런데 근무 중에는 쉴 수 없어요. 하하.",
+  "who": "rescuejo",
+  "region": "gwangalli"
+ },
+ {
+  "key": "rescuejo|해파리에 쏘이면 바로 구조 요원에게 알리세요.",
+  "text": "해파리에 쏘이면 바로 구조 요원에게 알리세요.",
+  "who": "rescuejo",
+  "region": "gwangalli"
+ },
+ {
+  "key": "해파리에 쏘이면 바로 구조 요원에게 알리세요.",
+  "text": "해파리에 쏘이면 바로 구조 요원에게 알리세요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "rescuejo|쏘인 곳은 바닷물로 씻으면 돼요. 그다음에 제가 응급처치를 해 드릴게요.",
+  "text": "쏘인 곳은 바닷물로 씻으면 돼요. 그다음에 제가 응급처치를 해 드릴게요.",
+  "who": "rescuejo",
+  "region": "gwangalli"
+ },
+ {
+  "key": "rescuejo|수영하다가 다리에 쥐가 나면 당황하지 말고 손을 흔드세요.",
+  "text": "수영하다가 다리에 쥐가 나면 당황하지 말고 손을 흔드세요.",
+  "who": "rescuejo",
+  "region": "gwangalli"
+ },
+ {
+  "key": "알겠어요. 위험하면 손을 크게 흔들게요.",
+  "text": "알겠어요. 위험하면 손을 크게 흔들게요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "네, 쥐를 키울게요.",
+  "text": "네, 쥐를 키울게요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "안내 말씀 드립니다. 지금 해파리가 많이 나타나서 한 시간 동안 입수를 금지합니다.",
+  "text": "안내 말씀 드립니다. 지금 해파리가 많이 나타나서 한 시간 동안 입수를 금지합니다.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "rescuejo|안전하게, 즐겁게 물놀이하세요!",
+  "text": "안전하게, 즐겁게 물놀이하세요!",
+  "who": "rescuejo",
+  "region": "gwangalli"
+ },
+ {
+  "key": "네, 안전 수칙을 꼭 지킬게요!",
+  "text": "네, 안전 수칙을 꼭 지킬게요!",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "네, 해파리예요.",
+  "text": "네, 해파리예요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
   "key": "네",
   "text": "네",
   "who": "",
@@ -16494,6 +17208,306 @@
   "region": "gamcheon"
  },
  {
+  "key": "불꽃",
+  "text": "불꽃",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "야경",
+  "text": "야경",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "인파",
+  "text": "인파",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "혼잡하다",
+  "text": "혼잡하다",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "명당",
+  "text": "명당",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "자리를 맡다",
+  "text": "자리를 맡다",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "돗자리",
+  "text": "돗자리",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "감탄",
+  "text": "감탄",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "통제",
+  "text": "통제",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "야구장",
+  "text": "야구장",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "열광하다",
+  "text": "열광하다",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "투수",
+  "text": "투수",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "타자",
+  "text": "타자",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "홈런",
+  "text": "홈런",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "응원가",
+  "text": "응원가",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "관중",
+  "text": "관중",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "역전",
+  "text": "역전",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "목이 쉬다",
+  "text": "목이 쉬다",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "객실",
+  "text": "객실",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "바다 전망",
+  "text": "바다 전망",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "불만",
+  "text": "불만",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "항의",
+  "text": "항의",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "예약 내역",
+  "text": "예약 내역",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "책임자",
+  "text": "책임자",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "업그레이드",
+  "text": "업그레이드",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "보상",
+  "text": "보상",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "요구하다",
+  "text": "요구하다",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "구조 요원",
+  "text": "구조 요원",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "물놀이",
+  "text": "물놀이",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "준비 운동",
+  "text": "준비 운동",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "입수 금지",
+  "text": "입수 금지",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "수심",
+  "text": "수심",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "구명조끼",
+  "text": "구명조끼",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "해파리",
+  "text": "해파리",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "응급처치",
+  "text": "응급처치",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "쥐가 나다",
+  "text": "쥐가 나다",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "광안리 해수욕장",
+  "text": "광안리 해수욕장",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "광안대교",
+  "text": "광안대교",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "드론 쇼",
+  "text": "드론 쇼",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "요트 선착장",
+  "text": "요트 선착장",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "민락 회센터",
+  "text": "민락 회센터",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "버스킹 무대",
+  "text": "버스킹 무대",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "오션뷰 카페",
+  "text": "오션뷰 카페",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "치맥",
+  "text": "치맥",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "모래 조각",
+  "text": "모래 조각",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "구조대 망루",
+  "text": "구조대 망루",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "불꽃축제 관람석",
+  "text": "불꽃축제 관람석",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "민락 수변공원",
+  "text": "민락 수변공원",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "쓰레기는 가져가세요",
+  "text": "쓰레기는 가져가세요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "소라게",
+  "text": "소라게",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
   "key": "학생이에요",
   "text": "학생이에요",
   "who": "",
@@ -21834,6 +22848,324 @@
   "region": "gamcheon"
  },
  {
+  "key": "작년에도 사람이 정말 많았잖아요",
+  "text": "작년에도 사람이 정말 많았잖아요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "불꽃놀이는 저녁 8시에 시작하잖아요",
+  "text": "불꽃놀이는 저녁 8시에 시작하잖아요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "제가 어제 말했잖아요",
+  "text": "제가 어제 말했잖아요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "오늘 토요일이잖아요",
+  "text": "오늘 토요일이잖아요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "밖에 비가 오잖아요. 우산 가져가세요",
+  "text": "밖에 비가 오잖아요. 우산 가져가세요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "오잖아요",
+  "text": "오잖아요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "그 사람은 제 친한 친구잖아요.",
+  "text": "그 사람은 제 친한 친구잖아요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "제가 자리를 맡고 있을 테니까 음료수 좀 사 오세요",
+  "text": "제가 자리를 맡고 있을 테니까 음료수 좀 사 오세요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "사람이 많을 테니까 지하철을 타고 오세요",
+  "text": "사람이 많을 테니까 지하철을 타고 오세요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "제가 설거지할 테니까 좀 쉬세요",
+  "text": "제가 설거지할 테니까 좀 쉬세요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "밤에는 추울 테니까 겉옷을 챙기세요",
+  "text": "밤에는 추울 테니까 겉옷을 챙기세요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "많이 피곤했을 테니까 일찍 자요",
+  "text": "많이 피곤했을 테니까 일찍 자요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "안내할",
+  "text": "안내할",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "햇빛이 강할 테니까 모자를 쓰세요.",
+  "text": "햇빛이 강할 테니까 모자를 쓰세요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "우리 팀 타자가 홈런을 칠 때마다 다 같이 응원가를 불러요",
+  "text": "우리 팀 타자가 홈런을 칠 때마다 다 같이 응원가를 불러요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "한국 친구를 만날 때마다 야구 이야기를 들어요",
+  "text": "한국 친구를 만날 때마다 야구 이야기를 들어요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "이 노래를 들을 때마다 고향 생각이 나요",
+  "text": "이 노래를 들을 때마다 고향 생각이 나요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "부산에 올 때마다 바다를 보러 가요",
+  "text": "부산에 올 때마다 바다를 보러 가요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "시험 때마다 너무 긴장돼요",
+  "text": "시험 때마다 너무 긴장돼요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "여행 갈 때마다 냉장고 자석을 사요.",
+  "text": "여행 갈 때마다 냉장고 자석을 사요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "같이 응원하다 보면 모르는 사람하고도 친구가 돼요",
+  "text": "같이 응원하다 보면 모르는 사람하고도 친구가 돼요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "규칙을 잘 몰라도 자꾸 보다 보면 재미있어질 거예요",
+  "text": "규칙을 잘 몰라도 자꾸 보다 보면 재미있어질 거예요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "한국 드라마를 계속 보다 보면 듣기 실력이 늘어요",
+  "text": "한국 드라마를 계속 보다 보면 듣기 실력이 늘어요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "이 길로 쭉 가다 보면 바다가 나와요",
+  "text": "이 길로 쭉 가다 보면 바다가 나와요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "살다 보면 힘든 일도 있어요",
+  "text": "살다 보면 힘든 일도 있어요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "연습하다 보면",
+  "text": "연습하다 보면",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "쭉 가다 보면 지하철역이 나와요.",
+  "text": "쭉 가다 보면 지하철역이 나와요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "아까 다른 손님도 왜 바다가 안 보이냐고 물어보셨어요",
+  "text": "아까 다른 손님도 왜 바다가 안 보이냐고 물어보셨어요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "친구분이 조식은 몇 시부터냐고 물어보셨어요",
+  "text": "친구분이 조식은 몇 시부터냐고 물어보셨어요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "친구가 수영장이 몇 층에 있냐고 물어봤어요",
+  "text": "친구가 수영장이 몇 층에 있냐고 물어봤어요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "엄마가 밥을 먹었냐고 했어요",
+  "text": "엄마가 밥을 먹었냐고 했어요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "동생이 방이 마음에 드냐고 물어봤어요",
+  "text": "동생이 방이 마음에 드냐고 물어봤어요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "왔냐고",
+  "text": "왔냐고",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "직원이 저한테 학생이냐고 물어봤어요.",
+  "text": "직원이 저한테 학생이냐고 물어봤어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "책임자가 손님 방을 바꿔 드리라고 했어요",
+  "text": "책임자가 손님 방을 바꿔 드리라고 했어요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "직원이 로비에서 잠깐 기다리라고 했어요",
+  "text": "직원이 로비에서 잠깐 기다리라고 했어요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "의사 선생님이 매일 약을 먹으라고 했어요",
+  "text": "의사 선생님이 매일 약을 먹으라고 했어요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "엄마가 일찍 들어오라고 했어요",
+  "text": "엄마가 일찍 들어오라고 했어요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "선생님이 떠들지 말라고 했어요",
+  "text": "선생님이 떠들지 말라고 했어요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "내라고",
+  "text": "내라고",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "의사가 술을 마시지 말라고 했어요.",
+  "text": "의사가 술을 마시지 말라고 했어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "오늘은 바람이 세서 그런지 파도가 높아요",
+  "text": "오늘은 바람이 세서 그런지 파도가 높아요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "물이 차가워서 그런지 수영하는 사람이 별로 없네요",
+  "text": "물이 차가워서 그런지 수영하는 사람이 별로 없네요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "어제 늦게 자서 그런지 머리가 아파요",
+  "text": "어제 늦게 자서 그런지 머리가 아파요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "주말이라서 그런지 사람이 많아요",
+  "text": "주말이라서 그런지 사람이 많아요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "비가 와서 그런지 좀 쌀쌀하네요",
+  "text": "비가 와서 그런지 좀 쌀쌀하네요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "마셔서",
+  "text": "마셔서",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "공휴일이라서 그런지 길이 한산해요.",
+  "text": "공휴일이라서 그런지 길이 한산해요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "추우면 창문을 닫지 그래요?",
+  "text": "추우면 창문을 닫지 그래요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "모르면 선생님께 물어보지 그래요?",
+  "text": "모르면 선생님께 물어보지 그래요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "미리 예약하지 그랬어요?",
+  "text": "미리 예약하지 그랬어요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "바꾸지 그래요",
+  "text": "바꾸지 그래요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "어제 저한테 전화하지 그랬어요?",
+  "text": "어제 저한테 전화하지 그랬어요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
   "key": "학생이에요?",
   "text": "학생이에요?",
   "who": "",
@@ -22860,6 +24192,78 @@
   "region": "gamcheon"
  },
  {
+  "key": "불꽃축제에 어떻게 가요?",
+  "text": "불꽃축제에 어떻게 가요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "사람이 많을 테니까 지하철을 타고 가세요.",
+  "text": "사람이 많을 테니까 지하철을 타고 가세요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "왜 그렇게 일찍 왔어요?",
+  "text": "왜 그렇게 일찍 왔어요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "명당자리는 금방 없어지잖아요.",
+  "text": "명당자리는 금방 없어지잖아요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "야구장에 자주 가요?",
+  "text": "야구장에 자주 가요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "네, 우리 팀 경기가 있을 때마다 가요.",
+  "text": "네, 우리 팀 경기가 있을 때마다 가요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "아까 직원이 뭐라고 했어요?",
+  "text": "아까 직원이 뭐라고 했어요?",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "로비에서 기다리라고 했어요.",
+  "text": "로비에서 기다리라고 했어요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "광안리 해수욕장을 찾아 주신 여러분께 안내 말씀 드립니다. 오늘은 파도가 높아서 오후 3시부터 수영을 금지합니다. 안전을 위해 물에 들어가지 마세요.",
+  "text": "광안리 해수욕장을 찾아 주신 여러분께 안내 말씀 드립니다. 오늘은 파도가 높아서 오후 3시부터 수영을 금지합니다. 안전을 위해 물에 들어가지 마세요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "친구가 계속 기침을 해요. 어제 바닷바람을 많이 맞아서 그런지 감기에 걸린 것 같아요.",
+  "text": "친구가 계속 기침을 해요. 어제 바닷바람을 많이 맞아서 그런지 감기에 걸린 것 같아요.",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "자지 그래요",
+  "text": "자지 그래요",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
+  "key": "먹었냐고",
+  "text": "먹었냐고",
+  "who": "",
+  "region": "gwangalli"
+ },
+ {
   "key": "ijang|안녕하세요. 저는 이장이에요.",
   "text": "안녕하세요. 저는 이장이에요.",
   "who": "ijang",
@@ -23076,6 +24480,18 @@
   "region": "gamcheon"
  },
  {
+  "key": "yachtchoi|어서 와요. 나는 요트 선장 최만식이에요. 이 바다에서 30년 동안 배를 몰았어요.",
+  "text": "어서 와요. 나는 요트 선장 최만식이에요. 이 바다에서 30년 동안 배를 몰았어요.",
+  "who": "yachtchoi",
+  "region": "gwangalli"
+ },
+ {
+  "key": "yachtchoi|파도가 높아도 키를 꽉 잡듯이, 하나씩 차분하게 풀어 봐요!",
+  "text": "파도가 높아도 키를 꽉 잡듯이, 하나씩 차분하게 풀어 봐요!",
+  "who": "yachtchoi",
+  "region": "gwangalli"
+ },
+ {
   "key": "ijang|먼저 네 가지를 배워요!",
   "text": "먼저 네 가지를 배워요!",
   "who": "ijang",
@@ -23248,6 +24664,12 @@
   "text": "먼저 네 가지를 배워요!",
   "who": "elderpark",
   "region": "gamcheon"
+ },
+ {
+  "key": "yachtchoi|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "yachtchoi",
+  "region": "gwangalli"
  },
  {
   "key": "합격이에요! 축하해요!",

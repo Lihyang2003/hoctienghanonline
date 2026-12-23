@@ -364,7 +364,7 @@ Object.assign(QUEST, {
   reconcile: { text: 'Nghe chị Yerin kể chuyện cãi nhau bên hòm thư chậm', npc: 'yerinfr' },
   wedding: { text: 'Gặp cô dâu Hana ở vườn cưới của làng', npc: 'bridehana' },
   test_gamcheon: { text: 'Thi thử với bà Park ở đài ngắm cảnh Haneulmaru', npc: 'elderpark' },
-  done_gamcheon: { text: 'Bạn đã học xong Vùng 18. Các vùng tiếp theo của TOPIK 3 sẽ sớm mở', npc: null }
+  done_gamcheon: { text: 'Bạn đã học xong Vùng 18. Đi tàu điện ngầm ở cổng phía đông tới Vùng 19 (bãi biển Gwangalli)', npc: null }
 });
 
 TEST_INTRO.gamcheon = [

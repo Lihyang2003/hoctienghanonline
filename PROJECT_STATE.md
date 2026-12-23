@@ -5,7 +5,7 @@
 - **Dự án:** game học tiếng Hàn cho người Việt. Người chơi đi lại trong một thế giới chia vùng, mỗi vùng là một nhóm chủ đề của một cấp TOPIK. Luyện nghe, đọc và viết. Điện thoại, màn hình ngang, miễn phí.
 - **Ngày khởi tạo:** 2026-12-22.
 - **Loại dự án:** Mới (Track A).
-- **Giai đoạn hiện tại:** bản 0.18 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3) + Vùng 13 Cố đô Gyeongju (TOPIK 2 vùng 4) + Vùng 14 Vịnh sinh thái Suncheon (TOPIK 2 vùng 5) + Vùng 15 Thành phố sân bay Incheon (TOPIK 2 vùng 6, đủ TOPIK 2) + Vùng 16 Phố truyền thông Sangam (TOPIK 3 vùng 1) + Vùng 17 Thành phố khoa học Daejeon (TOPIK 3 vùng 2) + Vùng 18 Làng văn hoá Gamcheon ở Busan (TOPIK 3 vùng 3), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
+- **Giai đoạn hiện tại:** bản 0.19 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3) + Vùng 13 Cố đô Gyeongju (TOPIK 2 vùng 4) + Vùng 14 Vịnh sinh thái Suncheon (TOPIK 2 vùng 5) + Vùng 15 Thành phố sân bay Incheon (TOPIK 2 vùng 6, đủ TOPIK 2) + Vùng 16 Phố truyền thông Sangam (TOPIK 3 vùng 1) + Vùng 17 Thành phố khoa học Daejeon (TOPIK 3 vùng 2) + Vùng 18 Làng văn hoá Gamcheon ở Busan (TOPIK 3 vùng 3) + Vùng 19 Bãi biển Gwangalli ở Busan (TOPIK 3 vùng 4), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
 - **Link chơi:** artifact https://claude.ai/artifact/3GTcLC26ePzKwD6Gq4woZG và GitHub Pages https://lihyang2003.github.io/hoctienghanonline/game/ (tự cập nhật vài phút sau mỗi lần đẩy lên nhánh main).
 - **Cổng:** Duyệt 1 = bản 0.1 Vùng 1, đã ĐỒNG Ý ngày 2026-12-22. Không tự duyệt.
 - **Phạm vi dùng:** chỉ dùng nội bộ, không phát hành (chủ dự án, 2026-12-22), nên giọng edge-tts dùng được.
@@ -32,7 +32,8 @@
 - Chủ đề Vùng 15 (thành phố sân bay Incheon: gia hạn visa, khám ở bệnh viện lớn, làm tình nguyện, ra sân bay về nước) do Claude chọn, vì đây là việc thật người Việt ở Hàn hay gặp và hợp làm vùng kết thúc TOPIK 2. Mã vùng là incheon; mã nhân vật jangofc, drlim, soheevol, minjiair, kwonjang; chữ đầu biển hiệu là n_. Cổng phía đông (tàu sân bay) đi tới Vùng 16.
 - Chủ đề Vùng 16 (phố truyền thông Sangam DMC: tin tức, lên sóng truyền hình, quảng cáo, mạng xã hội và YouTube) do Claude chọn, vì TOPIK II cấp 3 hay hỏi về tin tức, quảng cáo và đời sống mạng. Mã vùng là sangam; mã nhân vật reporterha, pdkang, minaad, junyt, baedir; chữ đầu biển hiệu là o_. Cổng phía đông (tàu KTX) đi tới Vùng 17 Daejeon.
 - Chủ đề Vùng 17 (thành phố khoa học Daejeon: phát minh, robot và trí tuệ nhân tạo, vũ trụ và ngắm sao, làm thí nghiệm) do Claude chọn, vì TOPIK II cấp 3 hay có bài đọc về khoa học, công nghệ và AI. Mã vùng là daejeon; mã nhân vật drnoh, engyoon, astrosong, labmin, profseok; chữ đầu biển hiệu là e_. Cổng phía đông (tàu KTX) đi tới Vùng 18 Gamcheon (Busan).
-- Chủ đề Vùng 18 (làng văn hoá Gamcheon ở Busan: tranh tường và triển lãm, tính cách, hiểu lầm và làm lành, đám cưới) do Claude chọn, vì TOPIK II cấp 3 hay hỏi về nghệ thuật, tính cách và quan hệ giữa người với người. Mã vùng là gamcheon; mã nhân vật painterkim, cafehan, yerinfr, bridehana, elderpark; chữ đầu biển hiệu là v_. Chưa có cổng phía đông (vùng cuối hiện có).
+- Chủ đề Vùng 18 (làng văn hoá Gamcheon ở Busan: tranh tường và triển lãm, tính cách, hiểu lầm và làm lành, đám cưới) do Claude chọn, vì TOPIK II cấp 3 hay hỏi về nghệ thuật, tính cách và quan hệ giữa người với người. Mã vùng là gamcheon; mã nhân vật painterkim, cafehan, yerinfr, bridehana, elderpark; chữ đầu biển hiệu là v_. Cổng phía đông (tàu điện ngầm) đi tới Vùng 19 Gwangalli.
+- Chủ đề Vùng 19 (bãi biển Gwangalli ở Busan lúc chạng vạng: lễ hội pháo hoa, cổ vũ bóng chày, khiếu nại ở khách sạn, an toàn khi tắm biển) do Claude chọn, vì TOPIK II cấp 3 hay hỏi về lễ hội, thể thao, cách phàn nàn lịch sự và quy định an toàn. Mã vùng là gwangalli; mã nhân vật festjeon, fansua, frontkang, rescuejo, yachtchoi; chữ đầu biển hiệu là l_. Chưa có cổng phía đông (vùng cuối hiện có).
 
 ## Nội dung Vùng 1
 | Chủ đề | Nhân vật | Từ và câu |
@@ -246,6 +247,18 @@ Bản đồ 2400×1200 ban ngày: nền trời có đồi xanh, nhà cao tầng 
 
 Bản đồ 2400×1200 ban ngày: nền trời là sườn đồi phủ kín nhà nhỏ nhiều màu; hàng phía bắc là bảo tàng mỹ thuật nhỏ vẽ cá, quán cà phê bậc thang có sân thượng, dãy nhà nhiều màu xếp tầng có bồn nước xanh, đài ngắm cảnh Haneulmaru, quầy chả cá Busan; đường làng có vạch vàng và cá vẽ chỉ đường; quảng trường có bức tường đôi cánh để chụp ảnh, tượng Hoàng tử bé và cáo (khăn bay trong gió), xưởng thủ công, cổng hoa cưới có cánh hoa rơi, hòm thư chậm có ốc sên, xe bánh hotteok, biển cá chỉ đường; bậc thang sơn cầu vồng xuống hẻm dưới; lan can xanh nhìn xuống mái nhà và cảng Gamcheon có tàu chở hàng chạy qua. Cổng phía tây về Daejeon. Nhạc riêng nhịp chậm.
 
+## Nội dung Vùng 19 · Bãi biển Gwangalli 광안리 해수욕장 (Busan) (TOPIK 3 · vùng 4)
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Lễ hội pháo hoa 불꽃축제 | Anh Taemin, sinh viên người Busan (trên tấm chiếu ở bãi cát) | 15 |
+| Cổ vũ bóng chày 야구 응원 | Chị Sua, fan bóng chày (trước quán gà rán có màn hình lớn) | 15 |
+| Khiếu nại ở khách sạn 불만과 항의 | Chị Minseo, lễ tân (trước khách sạn ven biển) | 15 |
+| An toàn khi tắm biển 물놀이 안전 | Anh Hyeonu, nhân viên cứu hộ (bên chòi cứu hộ) | 15 |
+| Khám phá 광안리 | biển hiệu và đồ vật, ốc mượn hồn 소라게 | 14 |
+| Thi thử | Ông Mansik, thuyền trưởng du thuyền (ở bến du thuyền) | 10 câu |
+
+Bản đồ 2400×1300 lúc chạng vạng: trời tím hồng có sao và trăng khuyết, bóng núi Hwangnyeongsan, nhà cao tầng sáng đèn; hàng phía bắc là chợ cá sống Millak có bể cá, quán cà phê view biển, quán gà rán có màn hình lớn chiếu trận bóng chày (có lúc hiện HOME RUN!), khách sạn ven biển, quầy vé du thuyền hình cánh buồm; đường ven biển; đường dạo lát đá có quầng đèn ấm, sân khấu hát rong (người hát ôm đàn, nốt nhạc bay), khán đài pháo hoa, biển chỉ màn drone, biển nhắc mang rác về; bậc đá xuống bãi cát có chòi cứu hộ, cờ đỏ bay, ô che nắng, chiếu giữ chỗ, tượng cát hình cá voi, bến du thuyền; ngoài biển có sóng vỗ bờ, cầu Gwangan hai tầng đèn đổi màu, pháo hoa nổ và đàn drone xếp hình tròn, trái tim, ngôi sao. Ba người đi dạo, một em bé đeo phao bơi đi dọc bãi cát.
+
 ## Ngữ pháp (grammar.js)
 - Vùng 1: 이에요/예요, 은/는, đếm người 명, 이/가 있어요/없어요, 에 있어요.
 - Vùng 2: số Hán-Hàn, tiền 백/천/만 원, 을/를 좋아해요, 도, 이거/그거/저거, tính từ -아요/어요, 주세요, món + số đếm + 주세요, 하고.
@@ -265,6 +278,7 @@ Bản đồ 2400×1200 ban ngày: nền trời là sườn đồi phủ kín nh�
 - Vùng 16 (trong sangam.js, TOPIK 3): -에 따르면, -(으)ㄴ/는 탓에, -(ㄴ/는)다면, -더니, -(으)ㄴ/는 데다가, -기만 하면, -다(가) 보니(까), -(으)ㄹ 걸 그랬어요.
 - Vùng 17 (trong daejeon.js, TOPIK 3): -게 하다, -는 데 (쓰여요 · 좋아요 · 걸려요), -(으)ㄹ 리가 없어요, -나 봐요 · -(으)ㄴ가 봐요, -(으)ㄹ 텐데, -곤 했어요, -아/어 가지고, -(으)ㄴ 채로.
 - Vùng 18 (trong gamcheon.js, TOPIK 3): -(으)ㄹ 만큼, -기는 하지만, -던데요, -(으)ㄴ/는 척하다, -(으)ㄴ/는데도, -고 말았어요, -(으)ㄹ 겸, -아/어야지요.
+- Vùng 19 (trong gwangalli.js, TOPIK 3): -잖아요, -(으)ㄹ 테니까, -(으)ㄹ 때마다, -다(가) 보면, -냐고 했어요 / 물어봤어요, -(으)라고 했어요, -아/어서 그런지, -지 그래요?.
 - Mỗi điểm: thẻ ngữ pháp trong bài (bảng ví dụ chạm để nghe + giải thích tiếng Việt) rồi 1–2 câu luyện; Ôn nhanh xen 2 câu ngữ pháp; Sổ từ có tab Ngữ pháp theo vùng.
 
 ## Trạng thái artifact
@@ -327,6 +341,9 @@ Bản đồ 2400×1200 ban ngày: nền trời là sườn đồi phủ kín nh�
 | Bản 0.18 | Frontend | Vùng 18 Làng văn hoá Gamcheon (Busan), vùng 3 của TOPIK 3 (gamcheon.js, art_gamcheon.js, bố cục trong world.js), cổng Daejeon ↔ Gamcheon (tàu KTX), nhạc riêng, 36 biểu tượng mới, khăn tượng bay, cánh hoa rơi, tàu chạy ngoài cảng, mèo con đi lang thang; voan và bó hoa cho cô dâu; giọng 5 nhân vật mới | 2026-12-23 |
 | Kiểm tra 0.18 | Tester | Kiểm tra dữ liệu 0 lỗi (1418 từ, 144 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ); bot học hết 4 chủ đề Vùng 18 đều 3 sao; thi thử 10/10; giấy chứng nhận ghi TOPIK 3, vùng 18; đi cổng Daejeon → Gamcheon tới đúng chỗ; trang chủ ghi TOPIK 3 · 3/6 vùng; không có lỗi trong console; ảnh chụp các toà nhà, quảng trường, hẻm dưới và cảng đều ổn | 2026-12-23 |
 | Artifact bản 0.18 | DevOps | Version 1798013657-c06a, 79 file | 2026-12-23 |
+| Bản 0.19 | Frontend | Vùng 19 Bãi biển Gwangalli (Busan), vùng 4 của TOPIK 3 (gwangalli.js, art_gwangalli.js, bố cục trong world.js), cổng Gamcheon ↔ Gwangalli (tàu điện ngầm), nhạc riêng, 36 biểu tượng mới, cầu Gwangan đèn đổi màu, pháo hoa, drone, sóng vỗ bờ, màn hình bóng chày, cờ đỏ bay, ốc mượn hồn; túi ni lông cam cổ vũ, que phát sáng, phao cứu hộ, phao bơi; giọng 5 nhân vật mới | 2026-12-23 |
+| Kiểm tra 0.19 | Tester | Kiểm tra dữ liệu 0 lỗi (1492 từ, 152 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ); bot học hết 4 chủ đề Vùng 19 đều 3 sao, không sai câu nào; thi thử 10/10 (nghe 6/6, đọc 4/4); giấy chứng nhận ghi vùng 19; đi cổng Gamcheon ↔ Gwangalli tới đúng chỗ cả hai chiều; không đi xuống biển được; không có lỗi trong console; ảnh chụp dãy nhà, đường dạo, bãi cát, pháo hoa và cầu đều ổn | 2026-12-23 |
+| Artifact bản 0.19 | DevOps | Version 1798019512-0de5, 83 file | 2026-12-23 |
 
 ## Log phê duyệt (chỉ con người)
 | Cổng | Kết quả | Người duyệt | Ngày | Ghi chú |
@@ -348,5 +365,5 @@ Bản đồ 2400×1200 ban ngày: nền trời là sườn đồi phủ kín nh�
 ## Việc tiếp theo (sau Duyệt 1)
 - Thử trên điện thoại thật: giọng đọc tiếng Hàn trên iOS và Android, cỡ chữ, nút bấm.
 - Nhờ người giỏi tiếng Hàn soát lại toàn bộ câu chữ.
-- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11), vùng 3 (Vùng 12), vùng 4 (Vùng 13), vùng 5 (Vùng 14) và vùng 6 (Vùng 15): đủ 6 vùng TOPIK 2. TOPIK 3: 6 vùng (chủ dự án chốt 2026-12-23); đã xong vùng 1 (Vùng 16), vùng 2 (Vùng 17) và vùng 3 (Vùng 18). Số vùng của TOPIK 4–6 chưa chốt.
+- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11), vùng 3 (Vùng 12), vùng 4 (Vùng 13), vùng 5 (Vùng 14) và vùng 6 (Vùng 15): đủ 6 vùng TOPIK 2. TOPIK 3: 6 vùng (chủ dự án chốt 2026-12-23); đã xong vùng 1 (Vùng 16), vùng 2 (Vùng 17), vùng 3 (Vùng 18) và vùng 4 (Vùng 19). Số vùng của TOPIK 4–6 chưa chốt.
 - Trước khi phát hành thật: đổi nguồn giọng đọc sang dịch vụ có giấy phép rõ ràng.
