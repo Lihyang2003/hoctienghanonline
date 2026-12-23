@@ -16,6 +16,7 @@
 - 2026-12-22: chữ Hàn nào cũng phải xem được nghĩa tiếng Việt, có hướng dẫn tiếng Việt.
 - 2026-12-22: làm tiếp Vùng 2 Khu chợ; thêm âm thanh (nhạc nền, tiếng bấm, giọng đọc để nghe); thêm học ngữ pháp.
 - 2026-12-22: TOPIK 2 có 6 vùng; làm vùng 1 của TOPIK 2 trước (Claude chọn chủ đề khu trượt tuyết Pyeongchang).
+- 2026-12-23: TOPIK 3 có 6 vùng; làm vùng 1, 2, 3 của TOPIK 3 (Vùng 16, 17, 18). Làm lại trang chủ cho đẹp, không bị tràn.
 
 ## Lựa chọn Claude tự đặt (chủ dự án chưa chốt)
 - Tên game "Hàn Du Ký", làng "Làng Hoa Anh Đào (벚꽃 마을)", 2 nhân vật Mai (마이) và Hoàng (호앙; đổi từ Nam theo Duyệt 1).
@@ -274,6 +275,7 @@ Bản đồ 2400×1200 ban ngày: nền trời có nhà kính cao tầng Songdo 
 | Bản 0.15 | Frontend | Vùng 15 Thành phố sân bay Incheon, vùng 6 và vùng cuối của TOPIK 2 (incheon.js, art_incheon.js, bố cục trong world.js), cổng Suncheon ↔ Incheon (xe buýt), nhạc riêng, 36 biểu tượng mới, Cục xuất nhập cảnh, bệnh viện có phòng cấp cứu, trung tâm đa văn hoá, nhà ga sân bay, tháp điều khiển, máy bay đỗ và cất cánh, kênh nước có cầu và taxi nước, hải cẩu đốm đi theo; đồ cầm tay mới (vali kéo); 5 giọng mới | 2026-12-23 |
 | Kiểm tra 0.15 | Tester | Kiểm tra dữ liệu 0 lỗi (1196 từ, 120 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ); bot học hết 4 chủ đề Vùng 15 đều 3 sao; thi thử 10/10; giấy chứng nhận đúng vùng; đi cổng Suncheon → Incheon tới đúng chỗ; kênh và rào sân bay chặn, cầu đi qua được; ảnh chụp đại lộ, công viên và kênh, sân bay, lưới 36 biểu tượng. Chưa thử điện thoại thật | 2026-12-23 |
 | Artifact bản 0.15 | DevOps | Version 1798002148-ae35, 67 file | 2026-12-23 |
+| Trang chủ mới 0.15.1 | Designer + Frontend | Con dấu 韓遊記, nhãn Nghe/Đọc/Viết/Ngữ pháp, đường đi các vùng theo cấp TOPIK (tự cập nhật, thay dải chữ dài bị tràn), Mai và Hoàng đứng bên phải; đã xem ở 1864×884, 844×390, 780×360. Artifact version 1798008109-7097 | 2026-12-23 |
 
 ## Log phê duyệt (chỉ con người)
 | Cổng | Kết quả | Người duyệt | Ngày | Ghi chú |

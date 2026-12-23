@@ -38,14 +38,41 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 
 /* màn hình mở đầu */
 .scr{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;justify-content:center;padding:max(24px,var(--st)) 24px max(24px,var(--sb)) max(7vw,calc(var(--sl) + 24px))}
-#title{background:linear-gradient(90deg,rgba(255,246,249,.97) 0%,rgba(255,246,249,.9) 36%,rgba(255,246,249,0) 64%)}
-#title h1{margin:0;font-weight:800;font-size:clamp(42px,8.4vw,72px);line-height:1.02;letter-spacing:-1px}
-#title .han{font:22px "Jua",sans-serif;color:var(--pink);margin:6px 0 0}
-#title .sub{font-size:17px;color:#5a4a55;margin:10px 0 14px;max-width:24em}
-.region{display:inline-flex;align-self:flex-start;gap:8px;align-items:center;background:var(--ink);color:#fff;border-radius:12px;padding:6px 14px;font-weight:700;font-size:14px}
-.region b{color:var(--gold)}
-#title .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;align-items:center}
-#b-full{position:absolute;right:max(16px,var(--sr));top:max(14px,var(--st))}
+#title{background:linear-gradient(90deg,rgba(255,246,249,.95) 0%,rgba(255,246,249,.9) 34%,rgba(255,246,249,.45) 56%,rgba(255,246,249,0) 74%),linear-gradient(0deg,rgba(43,34,48,.18),rgba(43,34,48,0) 30%)}
+#title::before{content:"";position:absolute;inset:0;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);-webkit-mask-image:linear-gradient(90deg,#000 40%,transparent 66%);mask-image:linear-gradient(90deg,#000 40%,transparent 66%);pointer-events:none}
+#title .tt{position:relative;z-index:1;display:flex;flex-direction:column;gap:clamp(8px,2.4vh,16px);max-width:min(560px,58vw)}
+#title .brand{display:flex;align-items:center;gap:clamp(12px,1.6vw,18px)}
+#title .seal{flex:none;display:flex;flex-direction:column;align-items:center;gap:1px;background:#d8343d;color:#fff4ec;border-radius:9px;padding:7px 6px;font:700 clamp(14px,3.6vh,19px)/1.05 "Noto Sans KR",serif;transform:rotate(-5deg);box-shadow:inset 0 0 0 2px rgba(255,244,236,.55),0 4px 0 #a5232b;letter-spacing:0}
+#title h1{margin:0;font-weight:800;font-size:clamp(38px,12vh,74px);line-height:.98;letter-spacing:-1.5px;color:var(--ink)}
+#title h1 em{font-style:normal;background:linear-gradient(transparent 72%,rgba(255,93,143,.28) 72%,rgba(255,93,143,.28) 90%,transparent 90%)}
+#title .han{font:clamp(16px,4vh,21px) "Jua",sans-serif;color:var(--pinkd);margin:4px 0 0}
+#title .han i{font:600 clamp(13px,3.4vh,16px) "Be Vietnam Pro",sans-serif;font-style:normal;color:#5a4a55}
+#title .feat{display:flex;gap:8px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+#title .feat li{display:inline-flex;align-items:center;gap:6px;background:#fff;border-radius:999px;padding:5px 12px 5px 7px;font-weight:700;font-size:14px;color:#4a3a45;box-shadow:0 2px 0 #f0d6e1}
+#title .feat svg{width:22px;height:22px;flex:none;border-radius:50%;padding:3px;background:var(--blush);color:var(--pinkd)}
+.route{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap}
+.route .lvg{display:flex;flex-direction:column;gap:5px}
+.route .lvn{font-size:12px;font-weight:800;letter-spacing:.4px;color:var(--mute);text-transform:uppercase}
+.route .lvn b{color:var(--ink)}
+.route .dots{position:relative;display:flex;gap:5px;align-items:center}
+.route .dots::before{content:"";position:absolute;left:6px;right:6px;top:50%;height:3px;margin-top:-1.5px;background:#ecd9e2;border-radius:2px}
+.route i{position:relative;width:clamp(13px,3.8vh,17px);height:clamp(13px,3.8vh,17px);border-radius:50%;background:#fff;box-shadow:inset 0 0 0 2.5px #e0c6d2}
+.route i.ok{background:var(--gold);box-shadow:inset 0 0 0 2.5px #e5a91a}
+.route i.cur{background:var(--pink);box-shadow:inset 0 0 0 2.5px var(--pinkd),0 0 0 4px rgba(255,93,143,.25);animation:rpulse 1.8s ease-in-out infinite}
+.route i.soon{background:transparent;box-shadow:inset 0 0 0 2px #e6d6dd;transform:scale(.7)}
+@keyframes rpulse{50%{box-shadow:inset 0 0 0 2.5px var(--pinkd),0 0 0 7px rgba(255,93,143,0)}}
+#title .where{margin:-2px 0 0;font-size:clamp(13px,3.8vh,15px);color:#5a4a55}
+#title .where b{color:var(--ink)}
+#title .btns{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:2px}
+#title .duo{position:absolute;right:max(3vw,var(--sr));bottom:0;display:flex;align-items:flex-end;pointer-events:none}
+#title .duo::before{content:"";position:absolute;left:-8%;right:-8%;bottom:-24%;height:70%;background:radial-gradient(closest-side,rgba(255,246,249,.9),rgba(255,246,249,0));z-index:-1}
+#title .duo canvas{height:min(62vh,340px,24vw);width:auto;filter:drop-shadow(0 8px 10px rgba(43,34,48,.18));animation:bob 3.2s ease-in-out infinite}
+#title .duo canvas+canvas{margin-left:-6%;animation-delay:-1.6s}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@media (max-width:640px){#title .duo canvas+canvas{display:none}#title .duo canvas{height:min(56vh,30vw)}}
+@media (max-height:330px){#title .feat{display:none}}
+@media (prefers-reduced-motion:reduce){#title .duo canvas,.route i.cur{animation:none}}
+#b-full{position:absolute;z-index:2;right:max(16px,var(--sr));top:max(14px,var(--st));display:inline-flex;gap:6px;align-items:center}
 #pick,#intro{background:radial-gradient(circle at 70% 40%,rgba(255,240,245,.82),rgba(255,236,243,.97));align-items:center;text-align:center;padding-left:24px}
 #pick h2,#intro h2{margin:0 0 14px;font-size:clamp(24px,4vw,34px);font-weight:800}
 .pk{display:flex;gap:22px}
@@ -297,12 +324,23 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 <div id="loading">벚꽃 마을…</div>
 
 <section id="title" class="scr" hidden>
-  <h1>Hàn Du Ký</h1>
-  <p class="han">한유기 · 韓遊記</p>
-  <p class="sub">Học tiếng Hàn bằng một chuyến đi. Nghe, đọc và viết cùng dân làng.</p>
-  <span class="region">Làng · Chợ · Trường · Sông Hàn · Biển · Myeongdong · Jeonju · Jeju · Sinchon · <b>TOPIK 1</b> · Pyeongchang · Ilsan · Yeouido · Gyeongju · Suncheon · Incheon · <b>TOPIK 2</b></span>
-  <div class="btns"></div>
-  <button class="btn ghost" id="b-full">Toàn màn hình</button>
+  <div class="tt">
+    <div class="brand">
+      <div class="seal" aria-hidden="true"><span>韓</span><span>遊</span><span>記</span></div>
+      <div><h1>Hàn <em>Du Ký</em></h1><p class="han">한유기 · <i>Học tiếng Hàn bằng một chuyến đi</i></p></div>
+    </div>
+    <ul class="feat">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>Nghe</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13c-3-.5-6 0-8 1.5z"/><path d="M12 6v13"/></svg>Đọc</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4l5 5L9 20H4v-5z"/><path d="M13 6l5 5"/></svg>Viết Hangul</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/><path d="M13 7.5h7M4 16.5h7"/></svg>Ngữ pháp</li>
+    </ul>
+    <div class="route" id="t-route"></div>
+    <p class="where" id="t-where"></p>
+    <div class="btns"></div>
+  </div>
+  <div class="duo" aria-hidden="true"></div>
+  <button class="btn ghost" id="b-full"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>Toàn màn hình</button>
 </section>
 
 <section id="pick" class="scr" hidden>

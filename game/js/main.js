@@ -479,14 +479,32 @@
     $('#hud').hidden = true;
     const has = !!S.char;
     $('#title .btns').innerHTML = has
-      ? `<button class="btn pri big" id="b-cont">Chơi tiếp</button><button class="btn ghost" id="b-new">Chơi lại từ đầu</button>`
-      : `<button class="btn pri big" id="b-start">Bắt đầu</button>`;
+      ? `<button class="btn pri big" id="b-cont">Chơi tiếp ▶</button><button class="btn ghost" id="b-new">Chơi lại từ đầu</button>`
+      : `<button class="btn pri big" id="b-start">Bắt đầu ▶</button>`;
+    titleRoute(has);
     $('#title').hidden = false;
+  }
+  // đường đi các vùng theo cấp TOPIK; PLAN = số vùng dự kiến mỗi cấp (chủ dự án chốt)
+  const PLAN = { 1: 9, 2: 6, 3: 6 };
+  function titleRoute(has) {
+    const lvs = Object.keys(PLAN).map(Number);
+    $('#t-route').innerHTML = lvs.map(lv => {
+      const rs = REGION_ORDER.filter(k => (REGIONS[k].lv || 1) === lv);
+      const dots = rs.map(k => `<i class="${has && k === S.region ? 'cur' : passed(k) ? 'ok' : ''}" title="Vùng ${REGIONS[k].n} · ${REGIONS[k].name}"></i>`).join('') + '<i class="soon"></i>'.repeat(Math.max(0, PLAN[lv] - rs.length));
+      return `<div class="lvg"><span class="lvn"><b>TOPIK ${lv}</b> · ${rs.length < PLAN[lv] ? (rs.length ? `${rs.length}/${PLAN[lv]} vùng` : 'sắp mở') : `${PLAN[lv]} vùng`}</span><span class="dots">${dots}</span></div>`;
+    }).join('');
+    const done = REGION_ORDER.filter(passed).length, Rg = REGIONS[S.region] || REGIONS.village;
+    $('#t-where').innerHTML = has
+      ? `Đang ở <b>Vùng ${Rg.n} · ${Rg.name}</b><br>Đã qua ${done}/${REGION_ORDER.length} vùng`
+      : `<b>${REGION_ORDER.length} vùng</b> để khám phá · miễn phí · chơi màn hình ngang`;
+    const duo = $('#title .duo'); duo.innerHTML = '';
+    const order = S.char === 'nam' ? ['nam', 'mai'] : ['mai', 'nam'];
+    for (const c of order) duo.appendChild(portraitCanvas(LOOK[c], 200, 300, 4.3));
   }
   function unlockSpeech() { try { if (window.speechSynthesis) { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; speechSynthesis.speak(u); } } catch (e) { } }
   function tryFull() { try { const el = document.documentElement; (el.requestFullscreen || el.webkitRequestFullscreen)?.call(el)?.then?.(() => screen.orientation?.lock?.('landscape').catch(() => { })).catch(() => { }); } catch (e) { } }
   $('#title').addEventListener('click', e => {
-    const id = e.target.id;
+    const id = e.target.closest('button')?.id || '';
     if (!id.startsWith('b-')) return;
     initAudio(); unlockSpeech();
     if (id === 'b-full') return tryFull();
