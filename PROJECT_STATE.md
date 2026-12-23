@@ -5,7 +5,7 @@
 - **Dự án:** game học tiếng Hàn cho người Việt. Người chơi đi lại trong một thế giới chia vùng, mỗi vùng là một nhóm chủ đề của một cấp TOPIK. Luyện nghe, đọc và viết. Điện thoại, màn hình ngang, miễn phí.
 - **Ngày khởi tạo:** 2026-12-22.
 - **Loại dự án:** Mới (Track A).
-- **Giai đoạn hiện tại:** bản 0.12 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
+- **Giai đoạn hiện tại:** bản 0.13 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3) + Vùng 13 Cố đô Gyeongju (TOPIK 2 vùng 4), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
 - **Cổng:** Duyệt 1 = bản 0.1 Vùng 1, đã ĐỒNG Ý ngày 2026-12-22. Không tự duyệt.
 - **Phạm vi dùng:** chỉ dùng nội bộ, không phát hành (chủ dự án, 2026-12-22), nên giọng edge-tts dùng được.
 
@@ -25,6 +25,7 @@
 - Lưu tiến trình trong trình duyệt (localStorage).
 - Chủ đề Vùng 11 (khu chung cư Ilsan: chuyển nhà, báo hỏng, tiếng ồn hàng xóm, nhận hàng giao) do Claude chọn; bỏ chủ đề phân loại rác vì các từ 분리수거, 쓰레기, 버려요 đã có ở vùng trước.
 - Chủ đề Vùng 12 (phố văn phòng Yeouido: phỏng vấn xin việc, cuộc họp đầu tiên, báo cáo và hạn chót, liên hoan công ty) do Claude chọn, vì TOPIK II hỏi nhiều về công việc. Mã vùng là yeouido (không dùng office vì đã là tên một kiểu nhân vật).
+- Chủ đề Vùng 13 (cố đô Gyeongju: tham quan di tích, chuyện xưa Silla, lễ hội đèn lồng, đổi trả đồ lưu niệm) do Claude chọn, vì TOPIK II hay hỏi về văn hoá, lịch sử và khiếu nại. Mã vùng là gyeongju; mã nhân vật seoguide và dohyunv vì seo và dohyun đã có.
 
 ## Nội dung Vùng 1
 | Chủ đề | Nhân vật | Từ và câu |
@@ -166,6 +167,18 @@ Bản đồ 2400×1200: hàng phía bắc là 4 tòa chung cư 101동–104동 (
 
 Bản đồ 2400×1200: hàng phía bắc là toà nhà kính công ty Hanbit (có cửa xoay), công ty chứng khoán, quán cà phê thấp có bàn ô ngoài trời và toà Quốc hội mái vòm xanh ở phía sau, ngân hàng, Yeouido Tower, điểm đón taxi; đại lộ 4 làn có xe con, taxi, xe buýt chạy hai chiều, vạch qua đường; quảng trường phía tây nam có hai xe bán đồ ăn (떡볶이, cà phê) và người xếp hàng; giữa là quán thịt nướng 고깃집 화로 có bàn nướng ngoài trời, đồng nghiệp đứng quanh, khói bay; phía đông nam là công viên Yeouido với trạm xe đạp và đường hoa anh đào 윤중로. Đi từ cổng phía đông Ilsan (“Tàu điện đến Yeouido”).
 
+## Nội dung Vùng 13 · Cố đô Gyeongju 경주 역사 도시 (TOPIK 2 · vùng 4)
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Tham quan di tích 문화재 관람 | Cô Seo, hướng dẫn viên, trước chùa Bulguksa | 15 |
+| Chuyện xưa Silla 신라 이야기 | Ông Moon, người kể chuyện ở khu lăng mộ | 15 |
+| Lễ hội đèn lồng 연등 축제 | Anh Dohyun, tình nguyện viên lễ hội | 15 |
+| Đổi trả đồ lưu niệm 기념품 교환 | Chị Yerin, chủ quầy đồ lưu niệm | 15 |
+| Khám phá 경주 | biển hiệu và đồ vật, chú rùa 거북이 | 14 |
+| Thi thử | Ông Jung, giám đốc Bảo tàng quốc gia Gyeongju | 10 câu |
+
+Bản đồ 2400×1200 buổi chiều: hàng phía bắc là chùa Bulguksa trên nền đá có bậc thang, tháp đá Seokga, dãy nhà hanok (한복 대여, 경주빵, 기념품, bảo tàng), quầy đồ lưu niệm, lầu chuông có chuông đồng; đường đá giữa có cột đèn lồng; phía tây nam là các lăng mộ cỏ Daereungwon và đài thiên văn Cheomseongdae giữa ruộng hoa cải vàng; giữa là quảng trường lễ hội với sân khấu, dây đèn lồng đung đưa, quầy thông tin và người xem; phía đông nam là hồ Wolji có hoa sen, đình soi bóng nước, cây liễu và chú rùa bò chậm. Đi từ cổng phía đông Yeouido (“Tàu KTX đi Gyeongju”).
+
 ## Ngữ pháp (grammar.js)
 - Vùng 1: 이에요/예요, 은/는, đếm người 명, 이/가 있어요/없어요, 에 있어요.
 - Vùng 2: số Hán-Hàn, tiền 백/천/만 원, 을/를 좋아해요, 도, 이거/그거/저거, tính từ -아요/어요, 주세요, món + số đếm + 주세요, 하고.
@@ -179,6 +192,7 @@ Bản đồ 2400×1200: hàng phía bắc là toà nhà kính công ty Hanbit (c
 - Vùng 10 (trong ski.js, TOPIK 2): -기로 했어요, -아/어 주시겠어요?, -(으)ㄴ데요/-는데요, -(으)ㄹ 줄 알아요/몰라요, -(으)ㄴ 지 ~ 됐어요, -(으)면 안 돼요, -(으)ㄴ/는 것 같아요, -아/어 있어요.
 - Vùng 11 (trong apt.js, TOPIK 2): -게 됐어요, -아/어 놓았어요, -아/어 버렸어요, -도록 하세요/할게요, -는 바람에, -거든요, -다고 했어요, -자마자.
 - Vùng 12 (trong yeouido.js, TOPIK 2): -기 위해서, -(으)ㄴ/는 편이에요, N에 대해서, -는 게 좋겠어요, -느라고, -(으)ㄹ 뻔했어요, -(으)ㄹ까 봐, 덕분에.
+- Vùng 13 (trong gyeongju.js, TOPIK 2): -(으)ㄹ 만해요, -아/어 보니까, -던, -대요/-(이)래요, bị động 이/히/리/기, -(으)ㄹ수록, 대신에, -(으)ㄴ/는 김에.
 - Mỗi điểm: thẻ ngữ pháp trong bài (bảng ví dụ chạm để nghe + giải thích tiếng Việt) rồi 1–2 câu luyện; Ôn nhanh xen 2 câu ngữ pháp; Sổ từ có tab Ngữ pháp theo vùng.
 
 ## Trạng thái artifact
@@ -222,6 +236,9 @@ Bản đồ 2400×1200: hàng phía bắc là toà nhà kính công ty Hanbit (c
 | Bản 0.12 | Frontend | Vùng 12 Phố văn phòng Yeouido, vùng 3 của TOPIK 2 (yeouido.js, art_yeouido.js, bố cục trong world.js), cổng Ilsan ↔ Yeouido (tàu điện ngầm), nhạc riêng, 36 biểu tượng mới, toà nhà kính, cửa xoay, quán cà phê, toà Quốc hội ở xa, xe chạy trên đại lộ, xe bán đồ ăn, quán thịt nướng có khói, trạm xe đạp, đường hoa anh đào, chó Jindo; đồ cầm tay mới (cốc cà phê, kẹp tài liệu); 5 giọng mới | 2026-12-23 |
 | Kiểm tra 0.12 | Tester | Kiểm tra dữ liệu 0 lỗi (974 từ, 96 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ); bot học hết 4 chủ đề Vùng 12 đều 3 sao, 0 lỗi; thi thử 10/10; giấy chứng nhận ghi Vùng 12, TOPIK 2; đi cổng Ilsan → Yeouido tới đúng chỗ; ảnh chụp dãy toà nhà, quán cà phê, quán thịt nướng, xe đồ ăn, công viên, lưới 36 biểu tượng. Chưa thử điện thoại thật | 2026-12-23 |
 | Artifact bản 0.12 | DevOps | Version 1797995872-f0d3, 55 file | 2026-12-23 |
+| Bản 0.13 | Frontend | Vùng 13 Cố đô Gyeongju, vùng 4 của TOPIK 2 (gyeongju.js, art_gyeongju.js, bố cục trong world.js), cổng Yeouido ↔ Gyeongju (tàu KTX), nhạc riêng, 36 biểu tượng mới, chùa Bulguksa, tháp Seokga, Cheomseongdae, lăng mộ cỏ, lầu chuông, sân khấu lễ hội, dây đèn lồng đung đưa, hồ Wolji có đình và hoa sen, chú rùa; đồ cầm tay mới (đèn lồng); 5 giọng mới | 2026-12-23 |
+| Kiểm tra 0.13 | Tester | Kiểm tra dữ liệu 0 lỗi (1048 từ, 104 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ); bot học hết 4 chủ đề Vùng 13 đều 3 sao; thi thử 10/10; giấy chứng nhận đúng vùng; đi cổng Yeouido → Gyeongju tới đúng chỗ; ảnh chụp chùa, tháp, lăng mộ, sân khấu lễ hội, hồ Wolji, lưới 36 biểu tượng. Chưa thử điện thoại thật | 2026-12-23 |
+| Artifact bản 0.13 | DevOps | Version 1797997837-12a0, 59 file | 2026-12-23 |
 
 ## Log phê duyệt (chỉ con người)
 | Cổng | Kết quả | Người duyệt | Ngày | Ghi chú |
@@ -243,5 +260,5 @@ Bản đồ 2400×1200: hàng phía bắc là toà nhà kính công ty Hanbit (c
 ## Việc tiếp theo (sau Duyệt 1)
 - Thử trên điện thoại thật: giọng đọc tiếng Hàn trên iOS và Android, cỡ chữ, nút bấm.
 - Nhờ người giỏi tiếng Hàn soát lại toàn bộ câu chữ.
-- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11) và vùng 3 (Vùng 12); còn vùng 4–6 (Vùng 13–15), chủ đề chưa chốt.
+- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11), vùng 3 (Vùng 12) và vùng 4 (Vùng 13); còn vùng 5–6 (Vùng 14–15), chủ đề chưa chốt.
 - Trước khi phát hành thật: đổi nguồn giọng đọc sang dịch vụ có giấy phép rõ ràng.

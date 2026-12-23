@@ -6306,6 +6306,750 @@
   "region": "yeouido"
  },
  {
+  "key": "seoguide|불국사에 오신 것을 환영해요. 저는 문화 해설사 서지민이에요.",
+  "text": "불국사에 오신 것을 환영해요. 저는 문화 해설사 서지민이에요.",
+  "who": "seoguide",
+  "region": "gyeongju"
+ },
+ {
+  "key": "seoguide|불국사는 천삼백 년 전에 지은 절이에요. 유네스코 세계 문화유산이에요.",
+  "text": "불국사는 천삼백 년 전에 지은 절이에요. 유네스코 세계 문화유산이에요.",
+  "who": "seoguide",
+  "region": "gyeongju"
+ },
+ {
+  "key": "입장료가 얼마예요?",
+  "text": "입장료가 얼마예요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "입장료가 어디예요?",
+  "text": "입장료가 어디예요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "seoguide|어른 입장료는 육천 원이에요.",
+  "text": "어른 입장료는 육천 원이에요.",
+  "who": "seoguide",
+  "region": "gyeongju"
+ },
+ {
+  "key": "어른 입장료는 육천 원이에요.",
+  "text": "어른 입장료는 육천 원이에요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "어른 한 명 주세요.",
+  "text": "어른 한 명 주세요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "어른 육천 명 주세요.",
+  "text": "어른 육천 명 주세요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "해설은 몇 시에 있어요?",
+  "text": "해설은 몇 시에 있어요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "해설이 있어요.",
+  "text": "해설이 있어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "seoguide|해설은 매일 열 시하고 두 시에 있어요.",
+  "text": "해설은 매일 열 시하고 두 시에 있어요.",
+  "who": "seoguide",
+  "region": "gyeongju"
+ },
+ {
+  "key": "해설은 매일 열 시하고 두 시에 있어요.",
+  "text": "해설은 매일 열 시하고 두 시에 있어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "seoguide|불국사는 경주에서 꼭 볼 만한 곳이에요.",
+  "text": "불국사는 경주에서 꼭 볼 만한 곳이에요.",
+  "who": "seoguide",
+  "region": "gyeongju"
+ },
+ {
+  "key": "불국사는 경주에서 꼭 볼 만한 곳이에요.",
+  "text": "불국사는 경주에서 꼭 볼 만한 곳이에요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 정말 와 볼 만한 곳이네요.",
+  "text": "네, 정말 와 볼 만한 곳이네요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 정말 와 볼 만해 곳이네요.",
+  "text": "네, 정말 와 볼 만해 곳이네요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 정말 볼 만하지 않아요.",
+  "text": "네, 정말 볼 만하지 않아요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "seoguide|이게 석가탑이에요. 천삼백 년 동안 이 자리에 서 있었어요.",
+  "text": "이게 석가탑이에요. 천삼백 년 동안 이 자리에 서 있었어요.",
+  "who": "seoguide",
+  "region": "gyeongju"
+ },
+ {
+  "key": "seoguide|탑을 손으로 만지면 안 돼요.",
+  "text": "탑을 손으로 만지면 안 돼요.",
+  "who": "seoguide",
+  "region": "gyeongju"
+ },
+ {
+  "key": "탑을 손으로 만지면 안 돼요.",
+  "text": "탑을 손으로 만지면 안 돼요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "아, 죄송해요. 안 만질게요.",
+  "text": "아, 죄송해요. 안 만질게요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 만져 보세요.",
+  "text": "네, 만져 보세요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "seoguide|법당 안에서는 사진 촬영이 금지예요.",
+  "text": "법당 안에서는 사진 촬영이 금지예요.",
+  "who": "seoguide",
+  "region": "gyeongju"
+ },
+ {
+  "key": "법당 안에서는 사진 촬영이 금지예요.",
+  "text": "법당 안에서는 사진 촬영이 금지예요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "그럼 밖에서는 사진을 찍어도 돼요?",
+  "text": "그럼 밖에서는 사진을 찍어도 돼요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "그럼 안에서 촬영할게요.",
+  "text": "그럼 안에서 촬영할게요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "seoguide|네, 밖에서는 괜찮아요.",
+  "text": "네, 밖에서는 괜찮아요.",
+  "who": "seoguide",
+  "region": "gyeongju"
+ },
+ {
+  "key": "seoguide|불국사 어때요?",
+  "text": "불국사 어때요?",
+  "who": "seoguide",
+  "region": "gyeongju"
+ },
+ {
+  "key": "직접 와 보니까 사진보다 훨씬 아름다워요.",
+  "text": "직접 와 보니까 사진보다 훨씬 아름다워요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "직접 와 봤으니까 사진보다 훨씬 아름다워요.",
+  "text": "직접 와 봤으니까 사진보다 훨씬 아름다워요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "직접 와 보니까 사진보다 안 예뻐요.",
+  "text": "직접 와 보니까 사진보다 안 예뻐요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "여기에서는 음식을 먹으면 안 돼요. 물은 마셔도 돼요.",
+  "text": "여기에서는 음식을 먹으면 안 돼요. 물은 마셔도 돼요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "seoguide|오늘 관람 즐거우셨어요?",
+  "text": "오늘 관람 즐거우셨어요?",
+  "who": "seoguide",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 설명해 주셔서 감사합니다!",
+  "text": "네, 설명해 주셔서 감사합니다!",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 입장료예요.",
+  "text": "네, 입장료예요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "moongr|허허, 외국에서 왔어요? 나는 평생 경주에서 산 문 할아버지예요.",
+  "text": "허허, 외국에서 왔어요? 나는 평생 경주에서 산 문 할아버지예요.",
+  "who": "moongr",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 베트남에서 왔어요. 경주 역사가 궁금해요.",
+  "text": "네, 베트남에서 왔어요. 경주 역사가 궁금해요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 할아버지예요.",
+  "text": "네, 할아버지예요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "moongr|경주는 천 년 동안 신라의 수도였어요.",
+  "text": "경주는 천 년 동안 신라의 수도였어요.",
+  "who": "moongr",
+  "region": "gyeongju"
+ },
+ {
+  "key": "경주는 천 년 동안 신라의 수도였어요.",
+  "text": "경주는 천 년 동안 신라의 수도였어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "와, 천 년이나요? 정말 오래됐네요.",
+  "text": "와, 천 년이나요? 정말 오래됐네요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "와, 천 원이에요?",
+  "text": "와, 천 원이에요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "moongr|이 언덕들은 모두 신라 왕의 왕릉이에요.",
+  "text": "이 언덕들은 모두 신라 왕의 왕릉이에요.",
+  "who": "moongr",
+  "region": "gyeongju"
+ },
+ {
+  "key": "이 언덕들은 모두 신라 왕의 왕릉이에요.",
+  "text": "이 언덕들은 모두 신라 왕의 왕릉이에요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "저렇게 큰 언덕이 무덤이에요? 신기해요!",
+  "text": "저렇게 큰 언덕이 무덤이에요? 신기해요!",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 왕이에요.",
+  "text": "네, 왕이에요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "moongr|첨성대는 옛날 사람들이 별을 보던 천문대예요.",
+  "text": "첨성대는 옛날 사람들이 별을 보던 천문대예요.",
+  "who": "moongr",
+  "region": "gyeongju"
+ },
+ {
+  "key": "첨성대는 옛날 사람들이 별을 보던 천문대예요.",
+  "text": "첨성대는 옛날 사람들이 별을 보던 천문대예요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "moongr|어릴 때 누가 옛날이야기를 해 줬어요?",
+  "text": "어릴 때 누가 옛날이야기를 해 줬어요?",
+  "who": "moongr",
+  "region": "gyeongju"
+ },
+ {
+  "key": "어릴 때 할머니가 해 주시던 이야기가 생각나요.",
+  "text": "어릴 때 할머니가 해 주시던 이야기가 생각나요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "어릴 때 할머니가 해 주신던 이야기가 생각나요.",
+  "text": "어릴 때 할머니가 해 주신던 이야기가 생각나요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "어릴 때 할머니가 해 주실 이야기가 생각나요.",
+  "text": "어릴 때 할머니가 해 주실 이야기가 생각나요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "moongr|전설에 따르면 첫 번째 왕은 알에서 태어났대요.",
+  "text": "전설에 따르면 첫 번째 왕은 알에서 태어났대요.",
+  "who": "moongr",
+  "region": "gyeongju"
+ },
+ {
+  "key": "전설에 따르면 첫 번째 왕은 알에서 태어났대요.",
+  "text": "전설에 따르면 첫 번째 왕은 알에서 태어났대요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "정말요? 알에서 태어났대요? 재미있네요!",
+  "text": "정말요? 알에서 태어났대요? 재미있네요!",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "정말요? 알을 먹었대요?",
+  "text": "정말요? 알을 먹었대요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "moongr|아까 불국사에서 석가탑 봤어요? 해설사가 뭐라고 했어요?",
+  "text": "아까 불국사에서 석가탑 봤어요? 해설사가 뭐라고 했어요?",
+  "who": "moongr",
+  "region": "gyeongju"
+ },
+ {
+  "key": "석가탑은 천삼백 년 전에 세웠대요.",
+  "text": "석가탑은 천삼백 년 전에 세웠대요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "석가탑은 천삼백 년 전에 세운대요.",
+  "text": "석가탑은 천삼백 년 전에 세운대요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "석가탑은 천삼백 년 후에 세웠대요.",
+  "text": "석가탑은 천삼백 년 후에 세웠대요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "이 길은 제가 어릴 때 매일 걷던 길이에요.",
+  "text": "이 길은 제가 어릴 때 매일 걷던 길이에요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "moongr|역사 이야기, 재미있었어요?",
+  "text": "역사 이야기, 재미있었어요?",
+  "who": "moongr",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 할아버지 덕분에 신라 역사를 많이 알게 됐어요.",
+  "text": "네, 할아버지 덕분에 신라 역사를 많이 알게 됐어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 할아버지 때문에 재미없었어요.",
+  "text": "네, 할아버지 때문에 재미없었어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "dohyunv|안녕하세요! 축제 안내 부스예요. 무엇을 도와드릴까요?",
+  "text": "안녕하세요! 축제 안내 부스예요. 무엇을 도와드릴까요?",
+  "who": "dohyunv",
+  "region": "gyeongju"
+ },
+ {
+  "key": "dohyunv|저는 축제에서 자원봉사를 하고 있어요.",
+  "text": "저는 축제에서 자원봉사를 하고 있어요.",
+  "who": "dohyunv",
+  "region": "gyeongju"
+ },
+ {
+  "key": "저는 축제에서 자원봉사를 하고 있어요.",
+  "text": "저는 축제에서 자원봉사를 하고 있어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "축제가 언제 열려요?",
+  "text": "축제가 언제 열려요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "축제를 언제 열려요?",
+  "text": "축제를 언제 열려요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "dohyunv|이번 주말에 경주에서 신라 문화 축제가 열려요.",
+  "text": "이번 주말에 경주에서 신라 문화 축제가 열려요.",
+  "who": "dohyunv",
+  "region": "gyeongju"
+ },
+ {
+  "key": "이번 주말에 경주에서 신라 문화 축제가 열려요.",
+  "text": "이번 주말에 경주에서 신라 문화 축제가 열려요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "저녁 공연 표를 사고 싶어요.",
+  "text": "저녁 공연 표를 사고 싶어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "저녁 공연을 했어요.",
+  "text": "저녁 공연을 했어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "dohyunv|저녁 공연 표는 벌써 다 팔렸어요.",
+  "text": "저녁 공연 표는 벌써 다 팔렸어요.",
+  "who": "dohyunv",
+  "region": "gyeongju"
+ },
+ {
+  "key": "저녁 공연 표는 벌써 다 팔렸어요.",
+  "text": "저녁 공연 표는 벌써 다 팔렸어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "아, 매진됐어요? 아쉽네요.",
+  "text": "아, 매진됐어요? 아쉽네요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "아, 표를 팔았어요?",
+  "text": "아, 표를 팔았어요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "dohyunv|그래도 불꽃놀이는 무료예요. 밤 아홉 시에 시작해요.",
+  "text": "그래도 불꽃놀이는 무료예요. 밤 아홉 시에 시작해요.",
+  "who": "dohyunv",
+  "region": "gyeongju"
+ },
+ {
+  "key": "어디에서 잘 보여요?",
+  "text": "어디에서 잘 보여요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "어디에서 잘 봐요?",
+  "text": "어디에서 잘 봐요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "dohyunv|저기 다리 위에서 불꽃놀이가 잘 보여요.",
+  "text": "저기 다리 위에서 불꽃놀이가 잘 보여요.",
+  "who": "dohyunv",
+  "region": "gyeongju"
+ },
+ {
+  "key": "저기 다리 위에서 불꽃놀이가 잘 보여요.",
+  "text": "저기 다리 위에서 불꽃놀이가 잘 보여요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "dohyunv|연등은 해가 지면 켜요. 이따가 꼭 보세요.",
+  "text": "연등은 해가 지면 켜요. 이따가 꼭 보세요.",
+  "who": "dohyunv",
+  "region": "gyeongju"
+ },
+ {
+  "key": "밤이 깊을수록 연등이 더 예뻐 보여요.",
+  "text": "밤이 깊을수록 연등이 더 예뻐 보여요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "밤이 깊을수록 연등이 덜 예뻐 보여요.",
+  "text": "밤이 깊을수록 연등이 덜 예뻐 보여요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "밤이 깊으수록 연등이 더 예뻐 보여요.",
+  "text": "밤이 깊으수록 연등이 더 예뻐 보여요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "dohyunv|저녁에는 행사장이 정말 붐벼요.",
+  "text": "저녁에는 행사장이 정말 붐벼요.",
+  "who": "dohyunv",
+  "region": "gyeongju"
+ },
+ {
+  "key": "dohyunv|사람이 많을수록 손을 꼭 잡고 다니세요.",
+  "text": "사람이 많을수록 손을 꼭 잡고 다니세요.",
+  "who": "dohyunv",
+  "region": "gyeongju"
+ },
+ {
+  "key": "사람이 많을수록 손을 꼭 잡고 다니세요.",
+  "text": "사람이 많을수록 손을 꼭 잡고 다니세요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 조심할게요. 고마워요!",
+  "text": "네, 조심할게요. 고마워요!",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 사람이 없어요.",
+  "text": "네, 사람이 없어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "공연장 문이 닫혔어요. 공연이 벌써 시작됐어요.",
+  "text": "공연장 문이 닫혔어요. 공연이 벌써 시작됐어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "dohyunv|즐거운 축제 되세요!",
+  "text": "즐거운 축제 되세요!",
+  "who": "dohyunv",
+  "region": "gyeongju"
+ },
+ {
+  "key": "감사합니다. 자원봉사 힘내세요!",
+  "text": "감사합니다. 자원봉사 힘내세요!",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 축제예요.",
+  "text": "네, 축제예요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "yerin|어서 오세요! 황리단길 기념품 가게예요.",
+  "text": "어서 오세요! 황리단길 기념품 가게예요.",
+  "who": "yerin",
+  "region": "gyeongju"
+ },
+ {
+  "key": "yerin|무슨 일로 오셨어요?",
+  "text": "무슨 일로 오셨어요?",
+  "who": "yerin",
+  "region": "gyeongju"
+ },
+ {
+  "key": "어제 여기에서 산 찻잔에 흠집이 있어요.",
+  "text": "어제 여기에서 산 찻잔에 흠집이 있어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "어제 여기에서 살 찻잔에 흠집이 있어요.",
+  "text": "어제 여기에서 살 찻잔에 흠집이 있어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "어제 여기에서 산 찻잔이 예뻐요.",
+  "text": "어제 여기에서 산 찻잔이 예뻐요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "yerin|어머, 죄송해요. 불량품이네요. 깨진 데는 없어요?",
+  "text": "어머, 죄송해요. 불량품이네요. 깨진 데는 없어요?",
+  "who": "yerin",
+  "region": "gyeongju"
+ },
+ {
+  "key": "깨지지는 않았어요. 흠집만 있어요.",
+  "text": "깨지지는 않았어요. 흠집만 있어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 깨졌어요. 흠집이 없어요.",
+  "text": "네, 깨졌어요. 흠집이 없어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "이거 다른 걸로 교환할 수 있어요?",
+  "text": "이거 다른 걸로 교환할 수 있어요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "이거 다른 걸로 교환해 수 있어요?",
+  "text": "이거 다른 걸로 교환해 수 있어요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "이거 다른 걸로 교환했어요.",
+  "text": "이거 다른 걸로 교환했어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "yerin|영수증 가지고 오셨어요?",
+  "text": "영수증 가지고 오셨어요?",
+  "who": "yerin",
+  "region": "gyeongju"
+ },
+ {
+  "key": "영수증 가지고 오셨어요?",
+  "text": "영수증 가지고 오셨어요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 여기 영수증이요.",
+  "text": "네, 여기 영수증이요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "아니요, 영수증을 줬어요.",
+  "text": "아니요, 영수증을 줬어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "yerin|환불은 일주일 안에만 할 수 있어요.",
+  "text": "환불은 일주일 안에만 할 수 있어요.",
+  "who": "yerin",
+  "region": "gyeongju"
+ },
+ {
+  "key": "환불은 일주일 안에만 할 수 있어요.",
+  "text": "환불은 일주일 안에만 할 수 있어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "yerin|환불해 드릴까요, 교환해 드릴까요?",
+  "text": "환불해 드릴까요, 교환해 드릴까요?",
+  "who": "yerin",
+  "region": "gyeongju"
+ },
+ {
+  "key": "환불 대신에 새 찻잔으로 바꿔 주세요.",
+  "text": "환불 대신에 새 찻잔으로 바꿔 주세요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "환불 대신에 새 찻잔이 바꿔 주세요.",
+  "text": "환불 대신에 새 찻잔이 바꿔 주세요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "교환 대신에 환불해 주세요.",
+  "text": "교환 대신에 환불해 주세요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "yerin|여기 새 찻잔이에요. 예쁘게 포장해 드릴게요.",
+  "text": "여기 새 찻잔이에요. 예쁘게 포장해 드릴게요.",
+  "who": "yerin",
+  "region": "gyeongju"
+ },
+ {
+  "key": "온 김에 친구 선물도 하나 살게요.",
+  "text": "온 김에 친구 선물도 하나 살게요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "온 김에 친구 선물도 하나 샀어요.",
+  "text": "온 김에 친구 선물도 하나 샀어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "올 김에 친구 선물도 하나 살게요.",
+  "text": "올 김에 친구 선물도 하나 살게요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "이 티셔츠가 좀 작아요. 큰 사이즈로 바꿔 주세요.",
+  "text": "이 티셔츠가 좀 작아요. 큰 사이즈로 바꿔 주세요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "yerin|불편을 드려서 죄송해요. 또 오세요!",
+  "text": "불편을 드려서 죄송해요. 또 오세요!",
+  "who": "yerin",
+  "region": "gyeongju"
+ },
+ {
+  "key": "괜찮아요. 친절하게 해 주셔서 감사해요!",
+  "text": "괜찮아요. 친절하게 해 주셔서 감사해요!",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 죄송해요.",
+  "text": "네, 죄송해요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
   "key": "네",
   "text": "네",
   "who": "",
@@ -10548,6 +11292,306 @@
   "region": "yeouido"
  },
  {
+  "key": "문화재",
+  "text": "문화재",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "입장료",
+  "text": "입장료",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "관람",
+  "text": "관람",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "해설",
+  "text": "해설",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "촬영",
+  "text": "촬영",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "금지",
+  "text": "금지",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "만져요",
+  "text": "만져요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "탑",
+  "text": "탑",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "절",
+  "text": "절",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "신라",
+  "text": "신라",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "역사",
+  "text": "역사",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "왕",
+  "text": "왕",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "왕릉",
+  "text": "왕릉",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "옛날",
+  "text": "옛날",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "전설",
+  "text": "전설",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "수도",
+  "text": "수도",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "세워요",
+  "text": "세워요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "천문대",
+  "text": "천문대",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "축제",
+  "text": "축제",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "공연",
+  "text": "공연",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "열려요",
+  "text": "열려요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "연등",
+  "text": "연등",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "매진",
+  "text": "매진",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "불꽃놀이",
+  "text": "불꽃놀이",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "행사장",
+  "text": "행사장",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "자원봉사",
+  "text": "자원봉사",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "붐벼요",
+  "text": "붐벼요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "기념품",
+  "text": "기념품",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "찻잔",
+  "text": "찻잔",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "흠집",
+  "text": "흠집",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "불량",
+  "text": "불량",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "깨졌어요",
+  "text": "깨졌어요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "교환",
+  "text": "교환",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "영수증",
+  "text": "영수증",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "환불",
+  "text": "환불",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "포장",
+  "text": "포장",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "경주",
+  "text": "경주",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "불국사",
+  "text": "불국사",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "석가탑",
+  "text": "석가탑",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "첨성대",
+  "text": "첨성대",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "대릉원",
+  "text": "대릉원",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "유채꽃밭",
+  "text": "유채꽃밭",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "황리단길",
+  "text": "황리단길",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "한복 대여점",
+  "text": "한복 대여점",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "경주빵",
+  "text": "경주빵",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "국립경주박물관",
+  "text": "국립경주박물관",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "성덕대왕신종",
+  "text": "성덕대왕신종",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "동궁과 월지",
+  "text": "동궁과 월지",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "공연 무대",
+  "text": "공연 무대",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "거북이",
+  "text": "거북이",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
   "key": "학생이에요",
   "text": "학생이에요",
   "who": "",
@@ -13878,6 +14922,342 @@
   "region": "yeouido"
  },
  {
+  "key": "불국사는 볼 만해요",
+  "text": "불국사는 볼 만해요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "꼭 가 볼 만한 곳이에요",
+  "text": "꼭 가 볼 만한 곳이에요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "이 책은 읽을 만해요",
+  "text": "이 책은 읽을 만해요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "경주빵은 먹을 만해요",
+  "text": "경주빵은 먹을 만해요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "추천할 만한 식당 있어요?",
+  "text": "추천할 만한 식당 있어요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "볼",
+  "text": "볼",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "먹을 만한 음식 있어요?",
+  "text": "먹을 만한 음식 있어요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "직접 와 보니까 정말 아름다워요",
+  "text": "직접 와 보니까 정말 아름다워요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "먹어 보니까 맛있었어요",
+  "text": "먹어 보니까 맛있었어요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "살아 보니까 경주가 좋아요",
+  "text": "살아 보니까 경주가 좋아요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "입어 보니까 좀 작아요",
+  "text": "입어 보니까 좀 작아요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "한국어를 배워 보니까 재미있어요",
+  "text": "한국어를 배워 보니까 재미있어요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "입어",
+  "text": "입어",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "김치를 먹어 보니까 별로 안 매워요.",
+  "text": "김치를 먹어 보니까 별로 안 매워요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "옛날 사람들이 별을 보던 곳",
+  "text": "옛날 사람들이 별을 보던 곳",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "할머니가 해 주시던 이야기",
+  "text": "할머니가 해 주시던 이야기",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "어릴 때 살던 집",
+  "text": "어릴 때 살던 집",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "제가 자주 가던 식당",
+  "text": "제가 자주 가던 식당",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "먹던 빵 어디 있어요?",
+  "text": "먹던 빵 어디 있어요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "오던",
+  "text": "오던",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "여기는 어릴 때 살던 집이에요.",
+  "text": "여기는 어릴 때 살던 집이에요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "첫 번째 왕은 알에서 태어났대요",
+  "text": "첫 번째 왕은 알에서 태어났대요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "석가탑은 천삼백 년 전에 세웠대요",
+  "text": "석가탑은 천삼백 년 전에 세웠대요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "내일 비가 온대요",
+  "text": "내일 비가 온대요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "그 식당이 맛있대요",
+  "text": "그 식당이 맛있대요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "저 사람이 가이드래요",
+  "text": "저 사람이 가이드래요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "없대요",
+  "text": "없대요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "경주빵이 유명하대요.",
+  "text": "경주빵이 유명하대요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "축제가 열려요",
+  "text": "축제가 열려요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "표가 다 팔렸어요",
+  "text": "표가 다 팔렸어요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "불꽃놀이가 잘 보여요",
+  "text": "불꽃놀이가 잘 보여요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "문이 닫혔어요",
+  "text": "문이 닫혔어요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "음악 소리가 들려요",
+  "text": "음악 소리가 들려요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "열렸어요",
+  "text": "열렸어요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "여기에서 바다가 보여요.",
+  "text": "여기에서 바다가 보여요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "밤이 깊을수록 연등이 예뻐요",
+  "text": "밤이 깊을수록 연등이 예뻐요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "사람이 많을수록 조심하세요",
+  "text": "사람이 많을수록 조심하세요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "한국어는 배울수록 재미있어요",
+  "text": "한국어는 배울수록 재미있어요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "볼수록 귀여워요",
+  "text": "볼수록 귀여워요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "빠를수록 좋아요",
+  "text": "빠를수록 좋아요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "들을수록",
+  "text": "들을수록",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "빠를수록 좋아요.",
+  "text": "빠를수록 좋아요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "환불 대신에 새 찻잔으로 바꿔 주세요",
+  "text": "환불 대신에 새 찻잔으로 바꿔 주세요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "커피 대신에 차를 마셔요",
+  "text": "커피 대신에 차를 마셔요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "택시를 타는 대신에 걸어갔어요",
+  "text": "택시를 타는 대신에 걸어갔어요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "제가 요리하는 대신에 설거지는 오빠가 해요",
+  "text": "제가 요리하는 대신에 설거지는 오빠가 해요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "이 가게는 좁은 대신에 싸요",
+  "text": "이 가게는 좁은 대신에 싸요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "대신에",
+  "text": "대신에",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "버스를 타는 대신에 자전거를 탔어요.",
+  "text": "버스를 타는 대신에 자전거를 탔어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "온 김에 선물도 살게요",
+  "text": "온 김에 선물도 살게요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "시장에 가는 김에 우유도 사 올게요",
+  "text": "시장에 가는 김에 우유도 사 올게요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "경주에 간 김에 친구를 만났어요",
+  "text": "경주에 간 김에 친구를 만났어요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "청소하는 김에 빨래도 했어요",
+  "text": "청소하는 김에 빨래도 했어요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "말이 나온 김에 하나 물어볼게요",
+  "text": "말이 나온 김에 하나 물어볼게요",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "간",
+  "text": "간",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "마트에 가는 김에 동생 과자도 살게요.",
+  "text": "마트에 가는 김에 동생 과자도 살게요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
   "key": "학생이에요?",
   "text": "학생이에요?",
   "who": "",
@@ -14478,6 +15858,72 @@
   "region": "yeouido"
  },
  {
+  "key": "어른은 육천 원이에요.",
+  "text": "어른은 육천 원이에요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "여기서 사진 찍어도 돼요?",
+  "text": "여기서 사진 찍어도 돼요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "아니요, 여기는 촬영 금지예요.",
+  "text": "아니요, 여기는 촬영 금지예요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "다음 주 토요일에 열려요.",
+  "text": "다음 주 토요일에 열려요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "이거 교환할 수 있어요?",
+  "text": "이거 교환할 수 있어요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 영수증 있으면 돼요.",
+  "text": "네, 영수증 있으면 돼요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "경주에 가 봤어요? 어땠어요?",
+  "text": "경주에 가 봤어요? 어땠어요?",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "네, 가 보니까 정말 볼 만했어요.",
+  "text": "네, 가 보니까 정말 볼 만했어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "오늘 밤 공연 표는 다 팔렸어요. 하지만 불꽃놀이는 무료라서 표가 필요 없어요.",
+  "text": "오늘 밤 공연 표는 다 팔렸어요. 하지만 불꽃놀이는 무료라서 표가 필요 없어요.",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "보던",
+  "text": "보던",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
+  "key": "수록",
+  "text": "수록",
+  "who": "",
+  "region": "gyeongju"
+ },
+ {
   "key": "ijang|안녕하세요. 저는 이장이에요.",
   "text": "안녕하세요. 저는 이장이에요.",
   "who": "ijang",
@@ -14622,6 +16068,18 @@
   "region": "yeouido"
  },
  {
+  "key": "gwanjang|어서 오세요. 저는 국립경주박물관 관장이에요.",
+  "text": "어서 오세요. 저는 국립경주박물관 관장이에요.",
+  "who": "gwanjang",
+  "region": "gyeongju"
+ },
+ {
+  "key": "gwanjang|토픽 2급 네 번째 시험이에요. 잘 들어 보세요!",
+  "text": "토픽 2급 네 번째 시험이에요. 잘 들어 보세요!",
+  "who": "gwanjang",
+  "region": "gyeongju"
+ },
+ {
   "key": "ijang|먼저 네 가지를 배워요!",
   "text": "먼저 네 가지를 배워요!",
   "who": "ijang",
@@ -14740,6 +16198,18 @@
   "text": "여의도 오피스 거리",
   "who": "",
   "region": "yeouido"
+ },
+ {
+  "key": "gwanjang|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "gwanjang",
+  "region": "gyeongju"
+ },
+ {
+  "key": "경주 역사 도시",
+  "text": "경주 역사 도시",
+  "who": "",
+  "region": "gyeongju"
  },
  {
   "key": "합격이에요! 축하해요!",
