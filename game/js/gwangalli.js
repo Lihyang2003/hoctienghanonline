@@ -374,7 +374,7 @@ Object.assign(QUEST, {
   complaint: { text: 'Khiếu nại về phòng với chị Minseo trước khách sạn', npc: 'frontkang' },
   safety: { text: 'Học cách tắm biển an toàn với anh Hyeonu bên chòi cứu hộ', npc: 'rescuejo' },
   test_gwangalli: { text: 'Thi thử với ông Mansik ở bến du thuyền', npc: 'yachtchoi' },
-  done_gwangalli: { text: 'Bạn đã học xong Vùng 19. Các vùng tiếp theo của TOPIK 3 sẽ sớm mở', npc: null }
+  done_gwangalli: { text: 'Bạn đã học xong Vùng 19. Đi xe buýt ở cổng phía đông tới Vùng 20 (làng Hahoe)', npc: null }
 });
 
 TEST_INTRO.gwangalli = [
