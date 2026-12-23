@@ -7050,6 +7050,756 @@
   "region": "gyeongju"
  },
  {
+  "key": "nari|안녕하세요! 저는 순천만 환경 지킴이 나리예요.",
+  "text": "안녕하세요! 저는 순천만 환경 지킴이 나리예요.",
+  "who": "nari",
+  "region": "suncheon"
+ },
+ {
+  "key": "nari|순천만에는 많은 생물이 살아요. 그래서 우리가 환경을 지켜야 해요.",
+  "text": "순천만에는 많은 생물이 살아요. 그래서 우리가 환경을 지켜야 해요.",
+  "who": "nari",
+  "region": "suncheon"
+ },
+ {
+  "key": "제가 뭘 도와드릴까요?",
+  "text": "제가 뭘 도와드릴까요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "환경이 없어요.",
+  "text": "환경이 없어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "nari|바다가 왜 오염될까요?",
+  "text": "바다가 왜 오염될까요?",
+  "who": "nari",
+  "region": "suncheon"
+ },
+ {
+  "key": "플라스틱 쓰레기 때문에 바다가 오염돼요.",
+  "text": "플라스틱 쓰레기 때문에 바다가 오염돼요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "플라스틱 쓰레기 때문이에 바다가 오염돼요.",
+  "text": "플라스틱 쓰레기 때문이에 바다가 오염돼요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "바다 때문에 플라스틱이 오염돼요.",
+  "text": "바다 때문에 플라스틱이 오염돼요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "nari|맞아요. 그래서 물고기와 새들이 아파요.",
+  "text": "맞아요. 그래서 물고기와 새들이 아파요.",
+  "who": "nari",
+  "region": "suncheon"
+ },
+ {
+  "key": "nari|일회용 컵을 많이 쓰기 때문에 쓰레기가 늘어요.",
+  "text": "일회용 컵을 많이 쓰기 때문에 쓰레기가 늘어요.",
+  "who": "nari",
+  "region": "suncheon"
+ },
+ {
+  "key": "일회용 컵을 많이 쓰기 때문에 쓰레기가 늘어요.",
+  "text": "일회용 컵을 많이 쓰기 때문에 쓰레기가 늘어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "nari|일회용품을 줄이려면 어떻게 해야 할까요?",
+  "text": "일회용품을 줄이려면 어떻게 해야 할까요?",
+  "who": "nari",
+  "region": "suncheon"
+ },
+ {
+  "key": "저는 일회용 컵 대신에 텀블러를 가지고 다녀요.",
+  "text": "저는 일회용 컵 대신에 텀블러를 가지고 다녀요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "저는 텀블러 대신에 일회용 컵을 가지고 다녀요.",
+  "text": "저는 텀블러 대신에 일회용 컵을 가지고 다녀요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "저는 일회용 컵 덕분에 텀블러를 가지고 다녀요.",
+  "text": "저는 일회용 컵 덕분에 텀블러를 가지고 다녀요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "nari|와, 정말 잘하고 있네요!",
+  "text": "와, 정말 잘하고 있네요!",
+  "who": "nari",
+  "region": "suncheon"
+ },
+ {
+  "key": "nari|쓰레기는 종류별로 나눠서 버려야 해요.",
+  "text": "쓰레기는 종류별로 나눠서 버려야 해요.",
+  "who": "nari",
+  "region": "suncheon"
+ },
+ {
+  "key": "쓰레기는 종류별로 나눠서 버려야 해요.",
+  "text": "쓰레기는 종류별로 나눠서 버려야 해요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "nari|안내문에 쓰여 있는 대로 버리세요.",
+  "text": "안내문에 쓰여 있는 대로 버리세요.",
+  "who": "nari",
+  "region": "suncheon"
+ },
+ {
+  "key": "안내문에 쓰여 있는 대로 버리세요.",
+  "text": "안내문에 쓰여 있는 대로 버리세요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "이 비닐은 어디에 버려요?",
+  "text": "이 비닐은 어디에 버려요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "비닐을 먹어요?",
+  "text": "비닐을 먹어요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "nari|비닐은 깨끗하게 씻어서 비닐 통에 넣으세요. 플라스틱 병은 라벨을 떼고 버리세요.",
+  "text": "비닐은 깨끗하게 씻어서 비닐 통에 넣으세요. 플라스틱 병은 라벨을 떼고 버리세요.",
+  "who": "nari",
+  "region": "suncheon"
+ },
+ {
+  "key": "배운 대로 해 보니까 어렵지 않아요.",
+  "text": "배운 대로 해 보니까 어렵지 않아요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "배울 대로 해 보니까 어렵지 않아요.",
+  "text": "배울 대로 해 보니까 어렵지 않아요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "배운 대로 해 보니까 너무 어려워요.",
+  "text": "배운 대로 해 보니까 너무 어려워요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "요즘 일회용 컵을 쓰지 않기 때문에 쓰레기가 많이 줄었어요.",
+  "text": "요즘 일회용 컵을 쓰지 않기 때문에 쓰레기가 많이 줄었어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "nari|도와줘서 고마워요. 순천만이 더 깨끗해졌어요!",
+  "text": "도와줘서 고마워요. 순천만이 더 깨끗해졌어요!",
+  "who": "nari",
+  "region": "suncheon"
+ },
+ {
+  "key": "저도 앞으로 일회용품을 줄일게요!",
+  "text": "저도 앞으로 일회용품을 줄일게요!",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "네, 플라스틱을 많이 쓸게요.",
+  "text": "네, 플라스틱을 많이 쓸게요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "taehow|어서 오세요. 여기는 순천 기상 관측소예요. 저는 연구원 강태호예요.",
+  "text": "어서 오세요. 여기는 순천 기상 관측소예요. 저는 연구원 강태호예요.",
+  "who": "taehow",
+  "region": "suncheon"
+ },
+ {
+  "key": "taehow|요즘 지구 온난화 때문에 기후가 많이 바뀌고 있어요.",
+  "text": "요즘 지구 온난화 때문에 기후가 많이 바뀌고 있어요.",
+  "who": "taehow",
+  "region": "suncheon"
+ },
+ {
+  "key": "taehow|여름이 해마다 점점 더워지고 있어요.",
+  "text": "여름이 해마다 점점 더워지고 있어요.",
+  "who": "taehow",
+  "region": "suncheon"
+ },
+ {
+  "key": "여름이 해마다 점점 더워지고 있어요.",
+  "text": "여름이 해마다 점점 더워지고 있어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "맞아요. 베트남도 점점 더워지고 있어요.",
+  "text": "맞아요. 베트남도 점점 더워지고 있어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "맞아요. 베트남도 점점 덥어지고 있어요.",
+  "text": "맞아요. 베트남도 점점 덥어지고 있어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "taehow|비가 안 와서 가뭄이 심해졌어요.",
+  "text": "비가 안 와서 가뭄이 심해졌어요.",
+  "who": "taehow",
+  "region": "suncheon"
+ },
+ {
+  "key": "비가 안 와서 가뭄이 심해졌어요.",
+  "text": "비가 안 와서 가뭄이 심해졌어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "taehow|반대로 여름에는 비가 너무 많이 와서 홍수 피해도 생겨요.",
+  "text": "반대로 여름에는 비가 너무 많이 와서 홍수 피해도 생겨요.",
+  "who": "taehow",
+  "region": "suncheon"
+ },
+ {
+  "key": "베트남 중부에도 홍수가 자주 나요.",
+  "text": "베트남 중부에도 홍수가 자주 나요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "베트남에는 홍수가 맛있어요.",
+  "text": "베트남에는 홍수가 맛있어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "taehow|그런데 지금 남쪽 바다에서 태풍이 올라오고 있어요.",
+  "text": "그런데 지금 남쪽 바다에서 태풍이 올라오고 있어요.",
+  "who": "taehow",
+  "region": "suncheon"
+ },
+ {
+  "key": "taehow|내일 태풍이 올지도 몰라요.",
+  "text": "내일 태풍이 올지도 몰라요.",
+  "who": "taehow",
+  "region": "suncheon"
+ },
+ {
+  "key": "내일 태풍이 올지도 몰라요.",
+  "text": "내일 태풍이 올지도 몰라요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "taehow|내일 무슨 계획 있어요?",
+  "text": "내일 무슨 계획 있어요?",
+  "who": "taehow",
+  "region": "suncheon"
+ },
+ {
+  "key": "내일 갯벌 체험은 취소될지도 몰라요.",
+  "text": "내일 갯벌 체험은 취소될지도 몰라요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "내일 갯벌 체험은 취소될지도 알아요.",
+  "text": "내일 갯벌 체험은 취소될지도 알아요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "내일 갯벌 체험은 취소됐어요.",
+  "text": "내일 갯벌 체험은 취소됐어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "taehow|태풍 경보가 내리면 바로 대피하세요.",
+  "text": "태풍 경보가 내리면 바로 대피하세요.",
+  "who": "taehow",
+  "region": "suncheon"
+ },
+ {
+  "key": "태풍 경보가 내리면 바로 대피하세요.",
+  "text": "태풍 경보가 내리면 바로 대피하세요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "어디로 대피해야 해요?",
+  "text": "어디로 대피해야 해요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "언제 태풍을 만들어요?",
+  "text": "언제 태풍을 만들어요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "taehow|마을 회관으로 가면 돼요.",
+  "text": "마을 회관으로 가면 돼요.",
+  "who": "taehow",
+  "region": "suncheon"
+ },
+ {
+  "key": "taehow|비상 가방을 미리 싸 놓으세요.",
+  "text": "비상 가방을 미리 싸 놓으세요.",
+  "who": "taehow",
+  "region": "suncheon"
+ },
+ {
+  "key": "비상 가방을 미리 싸 놓으세요.",
+  "text": "비상 가방을 미리 싸 놓으세요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "네, 오늘 밤에 미리 싸 놓을게요.",
+  "text": "네, 오늘 밤에 미리 싸 놓을게요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "네, 태풍이 와서 좋아요.",
+  "text": "네, 태풍이 와서 좋아요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "하늘이 어두워졌어요. 곧 비가 올지도 몰라요. 우산을 가지고 가세요.",
+  "text": "하늘이 어두워졌어요. 곧 비가 올지도 몰라요. 우산을 가지고 가세요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "taehow|조심하세요! 날씨 소식은 매일 확인하세요.",
+  "text": "조심하세요! 날씨 소식은 매일 확인하세요.",
+  "who": "taehow",
+  "region": "suncheon"
+ },
+ {
+  "key": "네, 알려 주셔서 감사합니다!",
+  "text": "네, 알려 주셔서 감사합니다!",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "네, 태풍 경보예요.",
+  "text": "네, 태풍 경보예요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ryubird|쉿, 조용히요. 저기 새들이 보여요?",
+  "text": "쉿, 조용히요. 저기 새들이 보여요?",
+  "who": "ryubird",
+  "region": "suncheon"
+ },
+ {
+  "key": "ryubird|나는 새를 연구하는 류 박사예요.",
+  "text": "나는 새를 연구하는 류 박사예요.",
+  "who": "ryubird",
+  "region": "suncheon"
+ },
+ {
+  "key": "ryubird|겨울이 되면 흑두루미가 시베리아에서 날아와요.",
+  "text": "겨울이 되면 흑두루미가 시베리아에서 날아와요.",
+  "who": "ryubird",
+  "region": "suncheon"
+ },
+ {
+  "key": "겨울이 되면 흑두루미가 시베리아에서 날아와요.",
+  "text": "겨울이 되면 흑두루미가 시베리아에서 날아와요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "와, 그렇게 먼 곳에서 날아와요?",
+  "text": "와, 그렇게 먼 곳에서 날아와요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "와, 비행기를 타고 와요?",
+  "text": "와, 비행기를 타고 와요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ryubird|흑두루미는 멸종 위기에 있는 새예요.",
+  "text": "흑두루미는 멸종 위기에 있는 새예요.",
+  "who": "ryubird",
+  "region": "suncheon"
+ },
+ {
+  "key": "흑두루미는 멸종 위기에 있는 새예요.",
+  "text": "흑두루미는 멸종 위기에 있는 새예요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "그럼 우리가 잘 보호해야겠네요.",
+  "text": "그럼 우리가 잘 보호해야겠네요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "그럼 많이 잡아야겠네요.",
+  "text": "그럼 많이 잡아야겠네요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ryubird|이 망원경으로 한번 관찰해 보세요.",
+  "text": "이 망원경으로 한번 관찰해 보세요.",
+  "who": "ryubird",
+  "region": "suncheon"
+ },
+ {
+  "key": "날개가 정말 커요! 머리는 하얗고 몸은 검은색이에요.",
+  "text": "날개가 정말 커요! 머리는 하얗고 몸은 검은색이에요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "날개가 없어요.",
+  "text": "날개가 없어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ryubird|데크길을 걸으면서 철새를 관찰할 수 있어요.",
+  "text": "데크길을 걸으면서 철새를 관찰할 수 있어요.",
+  "who": "ryubird",
+  "region": "suncheon"
+ },
+ {
+  "key": "데크길을 걸으면서 철새를 관찰할 수 있어요.",
+  "text": "데크길을 걸으면서 철새를 관찰할 수 있어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ryubird|갈대밭에서는 어떻게 다녀야 할까요?",
+  "text": "갈대밭에서는 어떻게 다녀야 할까요?",
+  "who": "ryubird",
+  "region": "suncheon"
+ },
+ {
+  "key": "조용히 걸으면서 새를 봐야 해요.",
+  "text": "조용히 걸으면서 새를 봐야 해요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "조용히 걸면서 새를 봐야 해요.",
+  "text": "조용히 걸면서 새를 봐야 해요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "크게 노래하면서 새를 봐야 해요.",
+  "text": "크게 노래하면서 새를 봐야 해요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ryubird|큰 소리를 내면 새들이 놀라요.",
+  "text": "큰 소리를 내면 새들이 놀라요.",
+  "who": "ryubird",
+  "region": "suncheon"
+ },
+ {
+  "key": "큰 소리를 내면 새들이 놀라요.",
+  "text": "큰 소리를 내면 새들이 놀라요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ryubird|아까 데크길에서 뭘 봤어요?",
+  "text": "아까 데크길에서 뭘 봤어요?",
+  "who": "ryubird",
+  "region": "suncheon"
+ },
+ {
+  "key": "데크길을 걷다가 게를 봤어요.",
+  "text": "데크길을 걷다가 게를 봤어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "데크길을 걸다가 게를 봤어요.",
+  "text": "데크길을 걸다가 게를 봤어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "게를 보다가 데크길을 걸었어요.",
+  "text": "게를 보다가 데크길을 걸었어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ryubird|나는 아까 흑두루미를 봤는데…",
+  "text": "나는 아까 흑두루미를 봤는데…",
+  "who": "ryubird",
+  "region": "suncheon"
+ },
+ {
+  "key": "ryubird|사진을 찍다가 새가 날아갔어요.",
+  "text": "사진을 찍다가 새가 날아갔어요.",
+  "who": "ryubird",
+  "region": "suncheon"
+ },
+ {
+  "key": "사진을 찍다가 새가 날아갔어요.",
+  "text": "사진을 찍다가 새가 날아갔어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "아쉽네요. 다음에는 꼭 찍으세요!",
+  "text": "아쉽네요. 다음에는 꼭 찍으세요!",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "좋네요. 새가 없어요.",
+  "text": "좋네요. 새가 없어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "저는 음악을 들으면서 산책하는 걸 좋아해요.",
+  "text": "저는 음악을 들으면서 산책하는 걸 좋아해요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ryubird|오늘 같이 관찰해 줘서 고마워요.",
+  "text": "오늘 같이 관찰해 줘서 고마워요.",
+  "who": "ryubird",
+  "region": "suncheon"
+ },
+ {
+  "key": "저도 감사합니다. 흑두루미를 직접 보니까 정말 신기했어요!",
+  "text": "저도 감사합니다. 흑두루미를 직접 보니까 정말 신기했어요!",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "네, 망원경이에요.",
+  "text": "네, 망원경이에요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ohfarm|아이고, 젊은이 왔어요? 나는 여기서 평생 농사를 지은 오 할머니예요.",
+  "text": "아이고, 젊은이 왔어요? 나는 여기서 평생 농사를 지은 오 할머니예요.",
+  "who": "ohfarm",
+  "region": "suncheon"
+ },
+ {
+  "key": "안녕하세요, 할머니! 오늘 농촌 체험을 하러 왔어요.",
+  "text": "안녕하세요, 할머니! 오늘 농촌 체험을 하러 왔어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "안녕하세요, 할머니! 농부예요?",
+  "text": "안녕하세요, 할머니! 농부예요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ohfarm|이 논이 다 우리 논이에요. 벼가 노랗게 익었지요?",
+  "text": "이 논이 다 우리 논이에요. 벼가 노랗게 익었지요?",
+  "who": "ohfarm",
+  "region": "suncheon"
+ },
+ {
+  "key": "ohfarm|봄에 모를 심고 가을에 벼를 수확해요.",
+  "text": "봄에 모를 심고 가을에 벼를 수확해요.",
+  "who": "ohfarm",
+  "region": "suncheon"
+ },
+ {
+  "key": "봄에 모를 심고 가을에 벼를 수확해요.",
+  "text": "봄에 모를 심고 가을에 벼를 수확해요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "그럼 지금이 수확할 때네요!",
+  "text": "그럼 지금이 수확할 때네요!",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "그럼 지금 모를 심어요?",
+  "text": "그럼 지금 모를 심어요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ohfarm|자, 낫으로 벼를 같이 베어 봐요. 흙이 묻어도 괜찮아요.",
+  "text": "자, 낫으로 벼를 같이 베어 봐요. 흙이 묻어도 괜찮아요.",
+  "who": "ohfarm",
+  "region": "suncheon"
+ },
+ {
+  "key": "ohfarm|흙을 만지면 마음이 편해져요.",
+  "text": "흙을 만지면 마음이 편해져요.",
+  "who": "ohfarm",
+  "region": "suncheon"
+ },
+ {
+  "key": "흙을 만지면 마음이 편해져요.",
+  "text": "흙을 만지면 마음이 편해져요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ohfarm|힘들면 쉬어도 돼요.",
+  "text": "힘들면 쉬어도 돼요.",
+  "who": "ohfarm",
+  "region": "suncheon"
+ },
+ {
+  "key": "아무리 힘들어도 끝까지 할게요.",
+  "text": "아무리 힘들어도 끝까지 할게요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "아무리 힘들면 끝까지 할게요.",
+  "text": "아무리 힘들면 끝까지 할게요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "아무리 힘들어도 지금 그만할게요.",
+  "text": "아무리 힘들어도 지금 그만할게요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ohfarm|허허, 땀을 많이 흘렸네요. 이제 좀 쉬고 밥 먹어요.",
+  "text": "허허, 땀을 많이 흘렸네요. 이제 좀 쉬고 밥 먹어요.",
+  "who": "ohfarm",
+  "region": "suncheon"
+ },
+ {
+  "key": "ohfarm|아무리 바빠도 밥은 꼭 먹어야 해요.",
+  "text": "아무리 바빠도 밥은 꼭 먹어야 해요.",
+  "who": "ohfarm",
+  "region": "suncheon"
+ },
+ {
+  "key": "아무리 바빠도 밥은 꼭 먹어야 해요.",
+  "text": "아무리 바빠도 밥은 꼭 먹어야 해요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ohfarm|오늘 일해 보니까 어땠어요?",
+  "text": "오늘 일해 보니까 어땠어요?",
+  "who": "ohfarm",
+  "region": "suncheon"
+ },
+ {
+  "key": "직접 해 보니까 농사가 정말 힘들더라고요.",
+  "text": "직접 해 보니까 농사가 정말 힘들더라고요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "직접 해 보니까 농사가 정말 쉽더라고요.",
+  "text": "직접 해 보니까 농사가 정말 쉽더라고요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "직접 해 보니까 농사가 정말 힘드더라고요.",
+  "text": "직접 해 보니까 농사가 정말 힘드더라고요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ohfarm|시골 생활은 어때요?",
+  "text": "시골 생활은 어때요?",
+  "who": "ohfarm",
+  "region": "suncheon"
+ },
+ {
+  "key": "시골 공기가 정말 맑더라고요.",
+  "text": "시골 공기가 정말 맑더라고요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "시골 공기가 정말 나쁘더라고요.",
+  "text": "시골 공기가 정말 나쁘더라고요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ohfarm|허허, 언제든지 또 놀러 와요.",
+  "text": "허허, 언제든지 또 놀러 와요.",
+  "who": "ohfarm",
+  "region": "suncheon"
+ },
+ {
+  "key": "어제 시골 할머니 댁에 갔는데 밤하늘에 별이 정말 많더라고요.",
+  "text": "어제 시골 할머니 댁에 갔는데 밤하늘에 별이 정말 많더라고요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "ohfarm|오늘 도와줘서 정말 고마워요. 이 쌀 가지고 가요.",
+  "text": "오늘 도와줘서 정말 고마워요. 이 쌀 가지고 가요.",
+  "who": "ohfarm",
+  "region": "suncheon"
+ },
+ {
+  "key": "감사합니다, 할머니! 맛있게 먹을게요.",
+  "text": "감사합니다, 할머니! 맛있게 먹을게요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "아니요, 쌀이 싫어요.",
+  "text": "아니요, 쌀이 싫어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
   "key": "네",
   "text": "네",
   "who": "",
@@ -11592,6 +12342,306 @@
   "region": "gyeongju"
  },
  {
+  "key": "환경",
+  "text": "환경",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "오염",
+  "text": "오염",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "재활용",
+  "text": "재활용",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "일회용품",
+  "text": "일회용품",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "플라스틱",
+  "text": "플라스틱",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "비닐",
+  "text": "비닐",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "줄여요",
+  "text": "줄여요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "지켜요",
+  "text": "지켜요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "텀블러",
+  "text": "텀블러",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "기후",
+  "text": "기후",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "지구 온난화",
+  "text": "지구 온난화",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "가뭄",
+  "text": "가뭄",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "심해져요",
+  "text": "심해져요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "홍수",
+  "text": "홍수",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "피해",
+  "text": "피해",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "태풍",
+  "text": "태풍",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "경보",
+  "text": "경보",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "대피해요",
+  "text": "대피해요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "철새",
+  "text": "철새",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "두루미",
+  "text": "두루미",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "날아와요",
+  "text": "날아와요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "멸종",
+  "text": "멸종",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "망원경",
+  "text": "망원경",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "관찰",
+  "text": "관찰",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "날개",
+  "text": "날개",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "갈대",
+  "text": "갈대",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "갯벌",
+  "text": "갯벌",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "농사",
+  "text": "농사",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "농부",
+  "text": "농부",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "논",
+  "text": "논",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "벼",
+  "text": "벼",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "심어요",
+  "text": "심어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "수확",
+  "text": "수확",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "흙",
+  "text": "흙",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "땀",
+  "text": "땀",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "시골",
+  "text": "시골",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "순천",
+  "text": "순천",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "순천만 습지",
+  "text": "순천만 습지",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "갈대밭",
+  "text": "갈대밭",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "데크길",
+  "text": "데크길",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "용산 전망대",
+  "text": "용산 전망대",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "자연생태관",
+  "text": "자연생태관",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "분리배출장",
+  "text": "분리배출장",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "기상 관측소",
+  "text": "기상 관측소",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "생태 탐사선",
+  "text": "생태 탐사선",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "순천만 국가정원",
+  "text": "순천만 국가정원",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "원두막",
+  "text": "원두막",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "짱뚱어",
+  "text": "짱뚱어",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "농게",
+  "text": "농게",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "흑두루미",
+  "text": "흑두루미",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
   "key": "학생이에요",
   "text": "학생이에요",
   "who": "",
@@ -15258,6 +16308,342 @@
   "region": "gyeongju"
  },
  {
+  "key": "플라스틱 쓰레기 때문에 바다가 오염돼요",
+  "text": "플라스틱 쓰레기 때문에 바다가 오염돼요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "일회용 컵을 많이 쓰기 때문에 쓰레기가 늘어요",
+  "text": "일회용 컵을 많이 쓰기 때문에 쓰레기가 늘어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "비가 많이 왔기 때문에 길이 막혀요",
+  "text": "비가 많이 왔기 때문에 길이 막혀요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "감기 때문에 학교에 못 갔어요",
+  "text": "감기 때문에 학교에 못 갔어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "내일 시험이기 때문에 공부해야 해요",
+  "text": "내일 시험이기 때문에 공부해야 해요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "때문에",
+  "text": "때문에",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "바쁘기 때문에 전화를 못 했어요.",
+  "text": "바쁘기 때문에 전화를 못 했어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "안내문에 쓰여 있는 대로 버리세요",
+  "text": "안내문에 쓰여 있는 대로 버리세요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "배운 대로 해 보세요",
+  "text": "배운 대로 해 보세요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "선생님이 말한 대로 했어요",
+  "text": "선생님이 말한 대로 했어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "계획대로 잘 됐어요",
+  "text": "계획대로 잘 됐어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "마음대로 고르세요",
+  "text": "마음대로 고르세요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "나온",
+  "text": "나온",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "순서대로 하세요.",
+  "text": "순서대로 하세요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "여름이 점점 더워지고 있어요",
+  "text": "여름이 점점 더워지고 있어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "가뭄이 심해졌어요",
+  "text": "가뭄이 심해졌어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "하늘이 어두워졌어요",
+  "text": "하늘이 어두워졌어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "한국어가 쉬워졌어요",
+  "text": "한국어가 쉬워졌어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "날씨가 따뜻해질 거예요",
+  "text": "날씨가 따뜻해질 거예요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "건강해졌어요",
+  "text": "건강해졌어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "날씨가 점점 추워져요.",
+  "text": "날씨가 점점 추워져요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "내일 태풍이 올지도 몰라요",
+  "text": "내일 태풍이 올지도 몰라요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "갯벌 체험이 취소될지도 몰라요",
+  "text": "갯벌 체험이 취소될지도 몰라요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "길이 막힐지도 몰라요",
+  "text": "길이 막힐지도 몰라요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "그 식당은 문을 닫았을지도 몰라요",
+  "text": "그 식당은 문을 닫았을지도 몰라요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "우산을 가져가세요. 비가 올지도 몰라요",
+  "text": "우산을 가져가세요. 비가 올지도 몰라요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "올지도",
+  "text": "올지도",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "벌써 다 팔렸을지도 몰라요.",
+  "text": "벌써 다 팔렸을지도 몰라요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "데크길을 걸으면서 철새를 관찰해요",
+  "text": "데크길을 걸으면서 철새를 관찰해요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "음악을 들으면서 공부해요",
+  "text": "음악을 들으면서 공부해요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "커피를 마시면서 이야기해요",
+  "text": "커피를 마시면서 이야기해요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "운전하면서 전화하면 안 돼요",
+  "text": "운전하면서 전화하면 안 돼요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "일하면서 대학교에 다녀요",
+  "text": "일하면서 대학교에 다녀요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "먹으면서",
+  "text": "먹으면서",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "걸으면서 음악을 들어요.",
+  "text": "걸으면서 음악을 들어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "데크길을 걷다가 게를 봤어요",
+  "text": "데크길을 걷다가 게를 봤어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "사진을 찍다가 새가 날아갔어요",
+  "text": "사진을 찍다가 새가 날아갔어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "공부하다가 잠이 들었어요",
+  "text": "공부하다가 잠이 들었어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "집에 가다가 친구를 만났어요",
+  "text": "집에 가다가 친구를 만났어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "똑바로 가다가 왼쪽으로 가세요",
+  "text": "똑바로 가다가 왼쪽으로 가세요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "보다가",
+  "text": "보다가",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "밥을 먹다가 전화를 받았어요.",
+  "text": "밥을 먹다가 전화를 받았어요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "농사가 정말 힘들더라고요",
+  "text": "농사가 정말 힘들더라고요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "시골 공기가 정말 맑더라고요",
+  "text": "시골 공기가 정말 맑더라고요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "밤하늘에 별이 많더라고요",
+  "text": "밤하늘에 별이 많더라고요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "그 식당 음식이 맛있더라고요",
+  "text": "그 식당 음식이 맛있더라고요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "가 보니까 친구가 벌써 와 있더라고요",
+  "text": "가 보니까 친구가 벌써 와 있더라고요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "예쁘더라고요",
+  "text": "예쁘더라고요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "어제 시장에 갔는데 사람이 많더라고요.",
+  "text": "어제 시장에 갔는데 사람이 많더라고요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "아무리 힘들어도 끝까지 할게요",
+  "text": "아무리 힘들어도 끝까지 할게요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "아무리 바빠도 밥은 꼭 먹어야 해요",
+  "text": "아무리 바빠도 밥은 꼭 먹어야 해요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "아무리 찾아도 없어요",
+  "text": "아무리 찾아도 없어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "아무리 추워도 운동해요",
+  "text": "아무리 추워도 운동해요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "아무리 생각해도 모르겠어요",
+  "text": "아무리 생각해도 모르겠어요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "배고파도",
+  "text": "배고파도",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "아무리 비싸도 살 거예요.",
+  "text": "아무리 비싸도 살 거예요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
   "key": "학생이에요?",
   "text": "학생이에요?",
   "who": "",
@@ -15924,6 +17310,84 @@
   "region": "gyeongju"
  },
  {
+  "key": "왜 바다가 오염됐어요?",
+  "text": "왜 바다가 오염됐어요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "플라스틱 쓰레기 때문이에요.",
+  "text": "플라스틱 쓰레기 때문이에요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "내일 날씨가 어때요?",
+  "text": "내일 날씨가 어때요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "태풍이 올지도 몰라요.",
+  "text": "태풍이 올지도 몰라요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "철새는 언제 와요?",
+  "text": "철새는 언제 와요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "겨울이 되면 날아와요.",
+  "text": "겨울이 되면 날아와요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "농촌 체험 어땠어요?",
+  "text": "농촌 체험 어땠어요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "힘들었지만 정말 재미있더라고요.",
+  "text": "힘들었지만 정말 재미있더라고요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "이 병은 어디에 버려요?",
+  "text": "이 병은 어디에 버려요?",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "깨끗하게 씻어서 플라스틱 통에 버리세요.",
+  "text": "깨끗하게 씻어서 플라스틱 통에 버리세요.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "태풍 때문에 오늘 생태 탐사선은 운행하지 않습니다. 내일은 다시 운행할지도 모릅니다.",
+  "text": "태풍 때문에 오늘 생태 탐사선은 운행하지 않습니다. 내일은 다시 운행할지도 모릅니다.",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "따뜻해져요",
+  "text": "따뜻해져요",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
+  "key": "다가",
+  "text": "다가",
+  "who": "",
+  "region": "suncheon"
+ },
+ {
   "key": "ijang|안녕하세요. 저는 이장이에요.",
   "text": "안녕하세요. 저는 이장이에요.",
   "who": "ijang",
@@ -16080,6 +17544,18 @@
   "region": "gyeongju"
  },
  {
+  "key": "hanjang|어서 오세요. 저는 순천만 자연생태관 관장이에요.",
+  "text": "어서 오세요. 저는 순천만 자연생태관 관장이에요.",
+  "who": "hanjang",
+  "region": "suncheon"
+ },
+ {
+  "key": "hanjang|토픽 2급 다섯 번째 시험이에요. 잘 들어 보세요!",
+  "text": "토픽 2급 다섯 번째 시험이에요. 잘 들어 보세요!",
+  "who": "hanjang",
+  "region": "suncheon"
+ },
+ {
   "key": "ijang|먼저 네 가지를 배워요!",
   "text": "먼저 네 가지를 배워요!",
   "who": "ijang",
@@ -16210,6 +17686,12 @@
   "text": "경주 역사 도시",
   "who": "",
   "region": "gyeongju"
+ },
+ {
+  "key": "hanjang|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "hanjang",
+  "region": "suncheon"
  },
  {
   "key": "합격이에요! 축하해요!",

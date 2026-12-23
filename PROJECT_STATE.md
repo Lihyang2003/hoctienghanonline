@@ -5,7 +5,7 @@
 - **Dự án:** game học tiếng Hàn cho người Việt. Người chơi đi lại trong một thế giới chia vùng, mỗi vùng là một nhóm chủ đề của một cấp TOPIK. Luyện nghe, đọc và viết. Điện thoại, màn hình ngang, miễn phí.
 - **Ngày khởi tạo:** 2026-12-22.
 - **Loại dự án:** Mới (Track A).
-- **Giai đoạn hiện tại:** bản 0.13 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3) + Vùng 13 Cố đô Gyeongju (TOPIK 2 vùng 4), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
+- **Giai đoạn hiện tại:** bản 0.14 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3) + Vùng 13 Cố đô Gyeongju (TOPIK 2 vùng 4) + Vùng 14 Vịnh sinh thái Suncheon (TOPIK 2 vùng 5), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
 - **Cổng:** Duyệt 1 = bản 0.1 Vùng 1, đã ĐỒNG Ý ngày 2026-12-22. Không tự duyệt.
 - **Phạm vi dùng:** chỉ dùng nội bộ, không phát hành (chủ dự án, 2026-12-22), nên giọng edge-tts dùng được.
 
@@ -26,6 +26,7 @@
 - Chủ đề Vùng 11 (khu chung cư Ilsan: chuyển nhà, báo hỏng, tiếng ồn hàng xóm, nhận hàng giao) do Claude chọn; bỏ chủ đề phân loại rác vì các từ 분리수거, 쓰레기, 버려요 đã có ở vùng trước.
 - Chủ đề Vùng 12 (phố văn phòng Yeouido: phỏng vấn xin việc, cuộc họp đầu tiên, báo cáo và hạn chót, liên hoan công ty) do Claude chọn, vì TOPIK II hỏi nhiều về công việc. Mã vùng là yeouido (không dùng office vì đã là tên một kiểu nhân vật).
 - Chủ đề Vùng 13 (cố đô Gyeongju: tham quan di tích, chuyện xưa Silla, lễ hội đèn lồng, đổi trả đồ lưu niệm) do Claude chọn, vì TOPIK II hay hỏi về văn hoá, lịch sử và khiếu nại. Mã vùng là gyeongju; mã nhân vật seoguide và dohyunv vì seo và dohyun đã có.
+- Chủ đề Vùng 14 (vịnh sinh thái Suncheon: bảo vệ môi trường, thời tiết và thiên tai, ngắm chim di cư, một ngày làm nông) do Claude chọn, vì TOPIK II hay hỏi về môi trường, khí hậu và đời sống nông thôn. Mã vùng là suncheon; mã nhân vật taehow, ryubird, ohfarm, hanjang để không trùng mã cũ; chữ đầu biển hiệu là w_.
 
 ## Nội dung Vùng 1
 | Chủ đề | Nhân vật | Từ và câu |
@@ -179,6 +180,18 @@ Bản đồ 2400×1200: hàng phía bắc là toà nhà kính công ty Hanbit (c
 
 Bản đồ 2400×1200 buổi chiều: hàng phía bắc là chùa Bulguksa trên nền đá có bậc thang, tháp đá Seokga, dãy nhà hanok (한복 대여, 경주빵, 기념품, bảo tàng), quầy đồ lưu niệm, lầu chuông có chuông đồng; đường đá giữa có cột đèn lồng; phía tây nam là các lăng mộ cỏ Daereungwon và đài thiên văn Cheomseongdae giữa ruộng hoa cải vàng; giữa là quảng trường lễ hội với sân khấu, dây đèn lồng đung đưa, quầy thông tin và người xem; phía đông nam là hồ Wolji có hoa sen, đình soi bóng nước, cây liễu và chú rùa bò chậm. Đi từ cổng phía đông Yeouido (“Tàu KTX đi Gyeongju”).
 
+## Nội dung Vùng 14 · Vịnh sinh thái Suncheon 순천만 습지 (TOPIK 2 · vùng 5)
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Bảo vệ môi trường 환경 보호 | Chị Nari, tình nguyện viên ở khu phân loại rác cạnh bảo tàng sinh thái | 15 |
+| Thời tiết và thiên tai 기후와 재난 | Anh Taeho, nhân viên trạm khí tượng | 15 |
+| Ngắm chim di cư 철새 관찰 | Ông Ryu, người ngắm chim trên chòi quan sát giữa bãi sậy | 15 |
+| Một ngày làm nông 농사 체험 | Bà Oh, nông dân ở ruộng lúa phía tây nam | 15 |
+| Khám phá 순천만 | biển hiệu và đồ vật, sếu đen 흑두루미 | 14 |
+| Thi thử | Bà Han, trưởng bảo tàng sinh thái | 10 câu |
+
+Bản đồ 2400×1200 lúc hoàng hôn: phía bắc là vịnh có đảo sậy và thuyền, bảo tàng sinh thái, khu phân loại rác, trạm khí tượng có máy đo gió quay, vườn quốc gia có bồn hoa và tháp ngắm cảnh; giữa là đường đất; phía tây nam là ruộng lúa (một thửa đã gặt), bù nhìn, đống rơm và chòi canh ruộng; giữa phía nam là bãi bùn có cua và cá thòi lòi; phía đông nam là bãi sậy lớn có lối gỗ uốn lượn dẫn tới chòi quan sát chim với ống nhòm; đàn sếu bay ngang trời. Bãi sậy chỉ đi được trên lối gỗ, bãi bùn không đi vào được. Đi từ cổng phía đông Gyeongju (“Xe buýt đi Suncheon”).
+
 ## Ngữ pháp (grammar.js)
 - Vùng 1: 이에요/예요, 은/는, đếm người 명, 이/가 있어요/없어요, 에 있어요.
 - Vùng 2: số Hán-Hàn, tiền 백/천/만 원, 을/를 좋아해요, 도, 이거/그거/저거, tính từ -아요/어요, 주세요, món + số đếm + 주세요, 하고.
@@ -193,6 +206,7 @@ Bản đồ 2400×1200 buổi chiều: hàng phía bắc là chùa Bulguksa trê
 - Vùng 11 (trong apt.js, TOPIK 2): -게 됐어요, -아/어 놓았어요, -아/어 버렸어요, -도록 하세요/할게요, -는 바람에, -거든요, -다고 했어요, -자마자.
 - Vùng 12 (trong yeouido.js, TOPIK 2): -기 위해서, -(으)ㄴ/는 편이에요, N에 대해서, -는 게 좋겠어요, -느라고, -(으)ㄹ 뻔했어요, -(으)ㄹ까 봐, 덕분에.
 - Vùng 13 (trong gyeongju.js, TOPIK 2): -(으)ㄹ 만해요, -아/어 보니까, -던, -대요/-(이)래요, bị động 이/히/리/기, -(으)ㄹ수록, 대신에, -(으)ㄴ/는 김에.
+- Vùng 14 (trong suncheon.js, TOPIK 2): -기 때문에, -(으)ㄴ/는 대로, -아/어지다, -(으)ㄹ지도 몰라요, -(으)면서, -다가, -더라고요, 아무리 -아/어도.
 - Mỗi điểm: thẻ ngữ pháp trong bài (bảng ví dụ chạm để nghe + giải thích tiếng Việt) rồi 1–2 câu luyện; Ôn nhanh xen 2 câu ngữ pháp; Sổ từ có tab Ngữ pháp theo vùng.
 
 ## Trạng thái artifact
@@ -239,6 +253,9 @@ Bản đồ 2400×1200 buổi chiều: hàng phía bắc là chùa Bulguksa trê
 | Bản 0.13 | Frontend | Vùng 13 Cố đô Gyeongju, vùng 4 của TOPIK 2 (gyeongju.js, art_gyeongju.js, bố cục trong world.js), cổng Yeouido ↔ Gyeongju (tàu KTX), nhạc riêng, 36 biểu tượng mới, chùa Bulguksa, tháp Seokga, Cheomseongdae, lăng mộ cỏ, lầu chuông, sân khấu lễ hội, dây đèn lồng đung đưa, hồ Wolji có đình và hoa sen, chú rùa; đồ cầm tay mới (đèn lồng); 5 giọng mới | 2026-12-23 |
 | Kiểm tra 0.13 | Tester | Kiểm tra dữ liệu 0 lỗi (1048 từ, 104 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ); bot học hết 4 chủ đề Vùng 13 đều 3 sao; thi thử 10/10; giấy chứng nhận đúng vùng; đi cổng Yeouido → Gyeongju tới đúng chỗ; ảnh chụp chùa, tháp, lăng mộ, sân khấu lễ hội, hồ Wolji, lưới 36 biểu tượng. Chưa thử điện thoại thật | 2026-12-23 |
 | Artifact bản 0.13 | DevOps | Version 1797997837-12a0, 59 file | 2026-12-23 |
+| Bản 0.14 | Frontend | Vùng 14 Vịnh sinh thái Suncheon, vùng 5 của TOPIK 2 (suncheon.js, art_suncheon.js, bố cục trong world.js), cổng Gyeongju ↔ Suncheon (xe buýt), nhạc riêng, 36 biểu tượng mới, bảo tàng sinh thái, khu phân loại rác, trạm khí tượng, tháp ngắm cảnh, ruộng lúa, bãi bùn có cua, bãi sậy đung đưa với lối gỗ và chòi ngắm chim, đàn sếu bay, sếu đen đi theo; đồ cầm tay mới (kẹp rác, ống nhòm, liềm); 5 giọng mới | 2026-12-23 |
+| Kiểm tra 0.14 | Tester | Kiểm tra dữ liệu 0 lỗi (1122 từ, 112 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ); bot học hết 4 chủ đề Vùng 14 đều 3 sao; thi thử 10/10; đi cổng Gyeongju → Suncheon tới đúng chỗ; bãi sậy chặn, lối gỗ và chòi đi được, tới nói chuyện được với ông Ryu; ảnh chụp bảo tàng, trạm khí tượng, ruộng lúa, bãi bùn, bãi sậy, chòi ngắm chim, tháp. Chưa thử điện thoại thật | 2026-12-23 |
+| Artifact bản 0.14 | DevOps | Version 1797999971-c6ca, 63 file | 2026-12-23 |
 
 ## Log phê duyệt (chỉ con người)
 | Cổng | Kết quả | Người duyệt | Ngày | Ghi chú |
@@ -260,5 +277,5 @@ Bản đồ 2400×1200 buổi chiều: hàng phía bắc là chùa Bulguksa trê
 ## Việc tiếp theo (sau Duyệt 1)
 - Thử trên điện thoại thật: giọng đọc tiếng Hàn trên iOS và Android, cỡ chữ, nút bấm.
 - Nhờ người giỏi tiếng Hàn soát lại toàn bộ câu chữ.
-- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11), vùng 3 (Vùng 12) và vùng 4 (Vùng 13); còn vùng 5–6 (Vùng 14–15), chủ đề chưa chốt.
+- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11), vùng 3 (Vùng 12), vùng 4 (Vùng 13) và vùng 5 (Vùng 14); còn vùng 6 (Vùng 15), chủ đề chưa chốt.
 - Trước khi phát hành thật: đổi nguồn giọng đọc sang dịch vụ có giấy phép rõ ràng.
