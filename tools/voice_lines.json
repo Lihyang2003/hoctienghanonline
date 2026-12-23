@@ -7800,6 +7800,726 @@
   "region": "suncheon"
  },
  {
+  "key": "jangofc|어서 오세요. 인천 출입국·외국인청입니다. 무엇을 도와드릴까요?",
+  "text": "어서 오세요. 인천 출입국·외국인청입니다. 무엇을 도와드릴까요?",
+  "who": "jangofc",
+  "region": "incheon"
+ },
+ {
+  "key": "비자를 연장하려면 무슨 서류가 필요해요?",
+  "text": "비자를 연장하려면 무슨 서류가 필요해요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "비자를 연장하면서 무슨 서류가 필요해요?",
+  "text": "비자를 연장하면서 무슨 서류가 필요해요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "비자를 연장하려고 무슨 서류가 필요해요?",
+  "text": "비자를 연장하려고 무슨 서류가 필요해요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "jangofc|여권하고 외국인 등록증, 그리고 재학 증명서가 필요해요.",
+  "text": "여권하고 외국인 등록증, 그리고 재학 증명서가 필요해요.",
+  "who": "jangofc",
+  "region": "incheon"
+ },
+ {
+  "key": "재학 증명서는 학교에서 받으면 돼요?",
+  "text": "재학 증명서는 학교에서 받으면 돼요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "여권이 맛있어요?",
+  "text": "여권이 맛있어요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "jangofc|네, 학교 행정실에서 받을 수 있어요.",
+  "text": "네, 학교 행정실에서 받을 수 있어요.",
+  "who": "jangofc",
+  "region": "incheon"
+ },
+ {
+  "key": "jangofc|비자가 언제 만료되는지 확인해 보세요.",
+  "text": "비자가 언제 만료되는지 확인해 보세요.",
+  "who": "jangofc",
+  "region": "incheon"
+ },
+ {
+  "key": "비자가 언제 만료되는지 확인해 보세요.",
+  "text": "비자가 언제 만료되는지 확인해 보세요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "다음 달 10일에 만료돼요. 그래서 왔어요.",
+  "text": "다음 달 10일에 만료돼요. 그래서 왔어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "어제 비자를 먹었어요.",
+  "text": "어제 비자를 먹었어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "jangofc|아직 기간이 남았네요. 만료되기 전에 꼭 신청하세요.",
+  "text": "아직 기간이 남았네요. 만료되기 전에 꼭 신청하세요.",
+  "who": "jangofc",
+  "region": "incheon"
+ },
+ {
+  "key": "jangofc|번호표를 뽑고 잠깐 기다려 주세요.",
+  "text": "번호표를 뽑고 잠깐 기다려 주세요.",
+  "who": "jangofc",
+  "region": "incheon"
+ },
+ {
+  "key": "번호표를 뽑고 잠깐 기다려 주세요.",
+  "text": "번호표를 뽑고 잠깐 기다려 주세요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "jangofc|신청서를 작성해서 여권과 같이 내세요.",
+  "text": "신청서를 작성해서 여권과 같이 내세요.",
+  "who": "jangofc",
+  "region": "incheon"
+ },
+ {
+  "key": "신청서를 작성해서 여권과 같이 내세요.",
+  "text": "신청서를 작성해서 여권과 같이 내세요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "jangofc|처리하는 데 보통 2주쯤 걸려요.",
+  "text": "처리하는 데 보통 2주쯤 걸려요.",
+  "who": "jangofc",
+  "region": "incheon"
+ },
+ {
+  "key": "얼마나 걸리는지 알고 싶어요.",
+  "text": "얼마나 걸리는지 알고 싶어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "얼마나 걸리는지 알아요.",
+  "text": "얼마나 걸리는지 알아요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "얼마나 걸려는지 알고 싶어요.",
+  "text": "얼마나 걸려는지 알고 싶어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "jangofc|결과는 문자로 알려 드려요. 다음에는 꼭 예약하고 오세요.",
+  "text": "결과는 문자로 알려 드려요. 다음에는 꼭 예약하고 오세요.",
+  "who": "jangofc",
+  "region": "incheon"
+ },
+ {
+  "key": "jangofc|방문하려면 먼저 인터넷으로 예약해야 해요.",
+  "text": "방문하려면 먼저 인터넷으로 예약해야 해요.",
+  "who": "jangofc",
+  "region": "incheon"
+ },
+ {
+  "key": "방문하려면 먼저 인터넷으로 예약해야 해요.",
+  "text": "방문하려면 먼저 인터넷으로 예약해야 해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "외국인 등록증을 잃어버렸어요. 다시 받으려면 어떻게 해야 돼요?",
+  "text": "외국인 등록증을 잃어버렸어요. 다시 받으려면 어떻게 해야 돼요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "jangofc|서류가 다 있네요. 접수됐습니다.",
+  "text": "서류가 다 있네요. 접수됐습니다.",
+  "who": "jangofc",
+  "region": "incheon"
+ },
+ {
+  "key": "감사합니다. 문자 기다릴게요!",
+  "text": "감사합니다. 문자 기다릴게요!",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "네, 번호표예요.",
+  "text": "네, 번호표예요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "drlim|안녕하세요. 저는 인천 종합병원 내과 의사 임지훈이에요.",
+  "text": "안녕하세요. 저는 인천 종합병원 내과 의사 임지훈이에요.",
+  "who": "drlim",
+  "region": "incheon"
+ },
+ {
+  "key": "drlim|접수는 하셨어요?",
+  "text": "접수는 하셨어요?",
+  "who": "drlim",
+  "region": "incheon"
+ },
+ {
+  "key": "처음 왔는데 어디에서 접수해요?",
+  "text": "처음 왔는데 어디에서 접수해요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "처음 왔는데 어디에서 수술해요?",
+  "text": "처음 왔는데 어디에서 수술해요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "drlim|1층 원무과에서 접수하고 오세요. 외국인 등록증을 꼭 가져가세요.",
+  "text": "1층 원무과에서 접수하고 오세요. 외국인 등록증을 꼭 가져가세요.",
+  "who": "drlim",
+  "region": "incheon"
+ },
+ {
+  "key": "drlim|외국인 등록증이 있으면 건강 보험을 받을 수 있어요.",
+  "text": "외국인 등록증이 있으면 건강 보험을 받을 수 있어요.",
+  "who": "drlim",
+  "region": "incheon"
+ },
+ {
+  "key": "외국인 등록증이 있으면 건강 보험을 받을 수 있어요.",
+  "text": "외국인 등록증이 있으면 건강 보험을 받을 수 있어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "drlim|자, 진료를 시작할게요. 어떤 증상이 있어요?",
+  "text": "자, 진료를 시작할게요. 어떤 증상이 있어요?",
+  "who": "drlim",
+  "region": "incheon"
+ },
+ {
+  "key": "배가 너무 아파서 잠을 못 잘 정도예요.",
+  "text": "배가 너무 아파서 잠을 못 잘 정도예요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "배가 너무 아파서 잠을 못 잘 정도이에요.",
+  "text": "배가 너무 아파서 잠을 못 잘 정도이에요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "배가 조금 아파서 잠을 잘 잘 정도예요.",
+  "text": "배가 조금 아파서 잠을 잘 잘 정도예요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "drlim|언제부터 아팠어요?",
+  "text": "언제부터 아팠어요?",
+  "who": "drlim",
+  "region": "incheon"
+ },
+ {
+  "key": "그저께 밤부터 아팠어요. 열도 조금 있어요.",
+  "text": "그저께 밤부터 아팠어요. 열도 조금 있어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "종합병원이에요.",
+  "text": "종합병원이에요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "drlim|검사를 하고 나서 결과를 알려 드릴게요.",
+  "text": "검사를 하고 나서 결과를 알려 드릴게요.",
+  "who": "drlim",
+  "region": "incheon"
+ },
+ {
+  "key": "검사를 하고 나서 결과를 알려 드릴게요.",
+  "text": "검사를 하고 나서 결과를 알려 드릴게요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "drlim|검사 결과가 나왔어요. 장염이에요.",
+  "text": "검사 결과가 나왔어요. 장염이에요.",
+  "who": "drlim",
+  "region": "incheon"
+ },
+ {
+  "key": "입원해야 돼요? 수술도 해야 돼요?",
+  "text": "입원해야 돼요? 수술도 해야 돼요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "장염이 좋아요.",
+  "text": "장염이 좋아요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "drlim|수술은 필요 없지만 며칠 동안 푹 쉬어야 해요.",
+  "text": "수술은 필요 없지만 며칠 동안 푹 쉬어야 해요.",
+  "who": "drlim",
+  "region": "incheon"
+ },
+ {
+  "key": "수술은 필요 없지만 며칠 동안 푹 쉬어야 해요.",
+  "text": "수술은 필요 없지만 며칠 동안 푹 쉬어야 해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "drlim|처방전을 드릴게요. 약은 하루에 세 번 드세요.",
+  "text": "처방전을 드릴게요. 약은 하루에 세 번 드세요.",
+  "who": "drlim",
+  "region": "incheon"
+ },
+ {
+  "key": "drlim|약은 밥을 먹고 나서 드세요.",
+  "text": "약은 밥을 먹고 나서 드세요.",
+  "who": "drlim",
+  "region": "incheon"
+ },
+ {
+  "key": "약은 밥을 먹고 나서 드세요.",
+  "text": "약은 밥을 먹고 나서 드세요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "네, 밥을 먹고 나서 먹을게요.",
+  "text": "네, 밥을 먹고 나서 먹을게요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "네, 밥을 먹기 전에 먹을게요.",
+  "text": "네, 밥을 먹기 전에 먹을게요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "drlim|밥을 먹고 나서 30분 후에 드시면 돼요. 그리고 매운 음식은 먹지 마세요.",
+  "text": "밥을 먹고 나서 30분 후에 드시면 돼요. 그리고 매운 음식은 먹지 마세요.",
+  "who": "drlim",
+  "region": "incheon"
+ },
+ {
+  "key": "이 약을 먹으면 졸릴 수 있어요. 약을 먹고 나서 운전하지 마세요.",
+  "text": "이 약을 먹으면 졸릴 수 있어요. 약을 먹고 나서 운전하지 마세요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "drlim|물을 많이 마시고 푹 쉬세요. 빨리 나을 거예요.",
+  "text": "물을 많이 마시고 푹 쉬세요. 빨리 나을 거예요.",
+  "who": "drlim",
+  "region": "incheon"
+ },
+ {
+  "key": "감사합니다, 선생님. 약 잘 먹을게요.",
+  "text": "감사합니다, 선생님. 약 잘 먹을게요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "네, 매운 떡볶이 먹으러 갈게요.",
+  "text": "네, 매운 떡볶이 먹으러 갈게요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "soheevol|반가워요! 저는 다문화 가족 지원 센터에서 일하는 김소희예요.",
+  "text": "반가워요! 저는 다문화 가족 지원 센터에서 일하는 김소희예요.",
+  "who": "soheevol",
+  "region": "incheon"
+ },
+ {
+  "key": "soheevol|요즘 자원봉사자가 부족해서 걱정이에요.",
+  "text": "요즘 자원봉사자가 부족해서 걱정이에요.",
+  "who": "soheevol",
+  "region": "incheon"
+ },
+ {
+  "key": "이번 주말 봉사 활동에 참여하고 싶어요.",
+  "text": "이번 주말 봉사 활동에 참여하고 싶어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "이번 주말 봉사 활동에 참여해서 싶어요.",
+  "text": "이번 주말 봉사 활동에 참여해서 싶어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "이번 주말 봉사 활동이 부족해요.",
+  "text": "이번 주말 봉사 활동이 부족해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "soheevol|정말요? 고마워요! 혹시 베트남어 할 수 있어요?",
+  "text": "정말요? 고마워요! 혹시 베트남어 할 수 있어요?",
+  "who": "soheevol",
+  "region": "incheon"
+ },
+ {
+  "key": "네, 저는 베트남 사람이에요. 베트남어를 잘해요.",
+  "text": "네, 저는 베트남 사람이에요. 베트남어를 잘해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "아니요, 한국어를 몰라요.",
+  "text": "아니요, 한국어를 몰라요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "soheevol|우리 센터에는 베트남에서 온 다문화 가정이 많아요.",
+  "text": "우리 센터에는 베트남에서 온 다문화 가정이 많아요.",
+  "who": "soheevol",
+  "region": "incheon"
+ },
+ {
+  "key": "soheevol|베트남어를 할 수 있어서 큰 도움이 돼요.",
+  "text": "베트남어를 할 수 있어서 큰 도움이 돼요.",
+  "who": "soheevol",
+  "region": "incheon"
+ },
+ {
+  "key": "베트남어를 할 수 있어서 큰 도움이 돼요.",
+  "text": "베트남어를 할 수 있어서 큰 도움이 돼요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "soheevol|자원봉사자들은 여기서 무슨 일을 해요?",
+  "text": "자원봉사자들은 여기서 무슨 일을 해요?",
+  "who": "soheevol",
+  "region": "incheon"
+ },
+ {
+  "key": "soheevol|저는 통역을 하기도 하고 아이들한테 베트남어를 가르치기도 해요.",
+  "text": "저는 통역을 하기도 하고 아이들한테 베트남어를 가르치기도 해요.",
+  "who": "soheevol",
+  "region": "incheon"
+ },
+ {
+  "key": "저는 통역을 하기도 하고 아이들한테 베트남어를 가르치기도 해요.",
+  "text": "저는 통역을 하기도 하고 아이들한테 베트남어를 가르치기도 해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "저도 병원에서 통역을 하기도 할 수 있어요.",
+  "text": "저도 병원에서 통역을 하기도 할 수 있어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "저도 병원에서 통역할 수 있어요.",
+  "text": "저도 병원에서 통역할 수 있어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "저는 통역을 싫어하기도 해요.",
+  "text": "저는 통역을 싫어하기도 해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "soheevol|안 입는 옷을 모아서 기부하기도 해요.",
+  "text": "안 입는 옷을 모아서 기부하기도 해요.",
+  "who": "soheevol",
+  "region": "incheon"
+ },
+ {
+  "key": "안 입는 옷을 모아서 기부하기도 해요.",
+  "text": "안 입는 옷을 모아서 기부하기도 해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "soheevol|봉사 활동을 하면 어떤 점이 좋아요?",
+  "text": "봉사 활동을 하면 어떤 점이 좋아요?",
+  "who": "soheevol",
+  "region": "incheon"
+ },
+ {
+  "key": "봉사 활동은 남을 도울 뿐만 아니라 저도 많이 배워요.",
+  "text": "봉사 활동은 남을 도울 뿐만 아니라 저도 많이 배워요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "봉사 활동은 남을 돕을 뿐만 아니라 저도 많이 배워요.",
+  "text": "봉사 활동은 남을 돕을 뿐만 아니라 저도 많이 배워요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "봉사 활동은 남을 도울 뿐만 아니라 저는 아무것도 안 배워요.",
+  "text": "봉사 활동은 남을 도울 뿐만 아니라 저는 아무것도 안 배워요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "soheevol|조금 힘들지만 정말 보람이 있어요.",
+  "text": "조금 힘들지만 정말 보람이 있어요.",
+  "who": "soheevol",
+  "region": "incheon"
+ },
+ {
+  "key": "조금 힘들지만 정말 보람이 있어요.",
+  "text": "조금 힘들지만 정말 보람이 있어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "저는 주말에 도서관에서 책을 정리하기도 하고 아이들에게 책을 읽어 주기도 해요.",
+  "text": "저는 주말에 도서관에서 책을 정리하기도 하고 아이들에게 책을 읽어 주기도 해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "soheevol|그럼 토요일에 같이 해요. 정말 든든하네요!",
+  "text": "그럼 토요일에 같이 해요. 정말 든든하네요!",
+  "who": "soheevol",
+  "region": "incheon"
+ },
+ {
+  "key": "네, 토요일 2시까지 올게요!",
+  "text": "네, 토요일 2시까지 올게요!",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "네, 일요일 아침에 자요.",
+  "text": "네, 일요일 아침에 자요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "minjiair|안녕하세요, 한빛항공입니다. 어디로 가세요?",
+  "text": "안녕하세요, 한빛항공입니다. 어디로 가세요?",
+  "who": "minjiair",
+  "region": "incheon"
+ },
+ {
+  "key": "하노이로 가요. 방학이라서 고향에 가요.",
+  "text": "하노이로 가요. 방학이라서 고향에 가요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "하노이에서 왔어요. 비행기가 좋아요.",
+  "text": "하노이에서 왔어요. 비행기가 좋아요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "minjiair|여권 주세요. 여기 탑승권이요.",
+  "text": "여권 주세요. 여기 탑승권이요.",
+  "who": "minjiair",
+  "region": "incheon"
+ },
+ {
+  "key": "minjiair|부치실 짐은 이 위에 올려 주세요.",
+  "text": "부치실 짐은 이 위에 올려 주세요.",
+  "who": "minjiair",
+  "region": "incheon"
+ },
+ {
+  "key": "minjiair|가방 무게가 23킬로그램을 넘으면 돈을 더 내야 해요.",
+  "text": "가방 무게가 23킬로그램을 넘으면 돈을 더 내야 해요.",
+  "who": "minjiair",
+  "region": "incheon"
+ },
+ {
+  "key": "가방 무게가 23킬로그램을 넘으면 돈을 더 내야 해요.",
+  "text": "가방 무게가 23킬로그램을 넘으면 돈을 더 내야 해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "minjiair|손님 가방은 25킬로그램이에요.",
+  "text": "손님 가방은 25킬로그램이에요.",
+  "who": "minjiair",
+  "region": "incheon"
+ },
+ {
+  "key": "그럼 짐을 조금 빼서 기내에 가지고 탈게요.",
+  "text": "그럼 짐을 조금 빼서 기내에 가지고 탈게요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "그럼 가방을 하나 더 살게요.",
+  "text": "그럼 가방을 하나 더 살게요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "minjiair|죄송합니다. 날씨 때문에 비행기가 두 시간 지연됐어요.",
+  "text": "죄송합니다. 날씨 때문에 비행기가 두 시간 지연됐어요.",
+  "who": "minjiair",
+  "region": "incheon"
+ },
+ {
+  "key": "비행기가 두 시간이나 지연될 줄 몰랐어요.",
+  "text": "비행기가 두 시간이나 지연될 줄 몰랐어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "비행기가 두 시간이나 지연될 줄 알았어요.",
+  "text": "비행기가 두 시간이나 지연될 줄 알았어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "비행기가 두 시간이나 지연하는 줄 몰랐어요.",
+  "text": "비행기가 두 시간이나 지연하는 줄 몰랐어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "minjiair|탑승구는 출발 30분 전에 닫혀요.",
+  "text": "탑승구는 출발 30분 전에 닫혀요.",
+  "who": "minjiair",
+  "region": "incheon"
+ },
+ {
+  "key": "탑승구는 출발 30분 전에 닫혀요.",
+  "text": "탑승구는 출발 30분 전에 닫혀요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "직항이에요? 환승해야 돼요?",
+  "text": "직항이에요? 환승해야 돼요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "환승이 맛있어요?",
+  "text": "환승이 맛있어요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "minjiair|직항이에요. 환승하지 않아도 돼요.",
+  "text": "직항이에요. 환승하지 않아도 돼요.",
+  "who": "minjiair",
+  "region": "incheon"
+ },
+ {
+  "key": "minjiair|보안 검색을 받을 때 노트북은 가방에서 꺼내 주세요.",
+  "text": "보안 검색을 받을 때 노트북은 가방에서 꺼내 주세요.",
+  "who": "minjiair",
+  "region": "incheon"
+ },
+ {
+  "key": "보안 검색을 받을 때 노트북은 가방에서 꺼내 주세요.",
+  "text": "보안 검색을 받을 때 노트북은 가방에서 꺼내 주세요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "minjiair|시간이 있으니까 면세점에서 선물을 사도 돼요.",
+  "text": "시간이 있으니까 면세점에서 선물을 사도 돼요.",
+  "who": "minjiair",
+  "region": "incheon"
+ },
+ {
+  "key": "minjiair|한국 생활은 어땠어요?",
+  "text": "한국 생활은 어땠어요?",
+  "who": "minjiair",
+  "region": "incheon"
+ },
+ {
+  "key": "다음에 꼭 한국에 다시 왔으면 좋겠어요.",
+  "text": "다음에 꼭 한국에 다시 왔으면 좋겠어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "다음에 꼭 한국에 다시 왔으면 싫겠어요.",
+  "text": "다음에 꼭 한국에 다시 왔으면 싫겠어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "다음에 꼭 한국에 다시 오으면 좋겠어요.",
+  "text": "다음에 꼭 한국에 다시 오으면 좋겠어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "minjiair|한국 친구들이 많이 보고 싶을 거예요.",
+  "text": "한국 친구들이 많이 보고 싶을 거예요.",
+  "who": "minjiair",
+  "region": "incheon"
+ },
+ {
+  "key": "한국 친구들이 많이 보고 싶을 거예요.",
+  "text": "한국 친구들이 많이 보고 싶을 거예요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "하노이로 가는 승객 여러분께 알려 드립니다. 탑승구가 23번에서 31번으로 바뀌었습니다.",
+  "text": "하노이로 가는 승객 여러분께 알려 드립니다. 탑승구가 23번에서 31번으로 바뀌었습니다.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "minjiair|좋은 여행 되세요. 또 만나요!",
+  "text": "좋은 여행 되세요. 또 만나요!",
+  "who": "minjiair",
+  "region": "incheon"
+ },
+ {
+  "key": "감사합니다! 꼭 다시 올게요!",
+  "text": "감사합니다! 꼭 다시 올게요!",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "네, 수하물이에요.",
+  "text": "네, 수하물이에요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
   "key": "네",
   "text": "네",
   "who": "",
@@ -12642,6 +13362,306 @@
   "region": "suncheon"
  },
  {
+  "key": "비자",
+  "text": "비자",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "연장",
+  "text": "연장",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "외국인 등록증",
+  "text": "외국인 등록증",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "서류",
+  "text": "서류",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "신청서",
+  "text": "신청서",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "작성해요",
+  "text": "작성해요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "만료",
+  "text": "만료",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "기간",
+  "text": "기간",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "번호표",
+  "text": "번호표",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "종합병원",
+  "text": "종합병원",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "접수",
+  "text": "접수",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "진료",
+  "text": "진료",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "증상",
+  "text": "증상",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "검사",
+  "text": "검사",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "결과",
+  "text": "결과",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "입원",
+  "text": "입원",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "수술",
+  "text": "수술",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "건강 보험",
+  "text": "건강 보험",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "봉사 활동",
+  "text": "봉사 활동",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "자원봉사자",
+  "text": "자원봉사자",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "다문화 가정",
+  "text": "다문화 가정",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "통역",
+  "text": "통역",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "참여",
+  "text": "참여",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "보람",
+  "text": "보람",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "도움",
+  "text": "도움",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "기부",
+  "text": "기부",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "이주민",
+  "text": "이주민",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "출국",
+  "text": "출국",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "탑승권",
+  "text": "탑승권",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "수하물",
+  "text": "수하물",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "무게",
+  "text": "무게",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "보안 검색",
+  "text": "보안 검색",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "면세점",
+  "text": "면세점",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "탑승구",
+  "text": "탑승구",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "지연",
+  "text": "지연",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "환승",
+  "text": "환승",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "인천",
+  "text": "인천",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "송도 센트럴파크",
+  "text": "송도 센트럴파크",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "해수로",
+  "text": "해수로",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "수상 택시",
+  "text": "수상 택시",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "출입국·외국인청",
+  "text": "출입국·외국인청",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "응급실",
+  "text": "응급실",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "다문화 가족 지원 센터",
+  "text": "다문화 가족 지원 센터",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "공항철도",
+  "text": "공항철도",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "공항 리무진 버스",
+  "text": "공항 리무진 버스",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "인천국제공항 제1여객터미널",
+  "text": "인천국제공항 제1여객터미널",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "관제탑",
+  "text": "관제탑",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "활주로",
+  "text": "활주로",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "수하물 카트",
+  "text": "수하물 카트",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "점박이물범",
+  "text": "점박이물범",
+  "who": "",
+  "region": "incheon"
+ },
+ {
   "key": "학생이에요",
   "text": "학생이에요",
   "who": "",
@@ -16644,6 +17664,342 @@
   "region": "suncheon"
  },
  {
+  "key": "비자를 연장하려면 서류가 필요해요",
+  "text": "비자를 연장하려면 서류가 필요해요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "방문하려면 먼저 예약해야 해요",
+  "text": "방문하려면 먼저 예약해야 해요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "공항에 가려면 공항철도를 타세요",
+  "text": "공항에 가려면 공항철도를 타세요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "한국어를 잘하려면 매일 연습하세요",
+  "text": "한국어를 잘하려면 매일 연습하세요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "책을 빌리려면 회원 카드가 있어야 돼요",
+  "text": "책을 빌리려면 회원 카드가 있어야 돼요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "가려면",
+  "text": "가려면",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "진료를 받으려면 먼저 접수해야 해요.",
+  "text": "진료를 받으려면 먼저 접수해야 해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "비자가 언제 만료되는지 확인해 보세요",
+  "text": "비자가 언제 만료되는지 확인해 보세요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "얼마나 걸리는지 알고 싶어요",
+  "text": "얼마나 걸리는지 알고 싶어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "어디에서 접수하는지 몰라요",
+  "text": "어디에서 접수하는지 몰라요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "그 사람이 누구인지 아세요?",
+  "text": "그 사람이 누구인지 아세요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "날씨가 얼마나 추운지 몰라요",
+  "text": "날씨가 얼마나 추운지 몰라요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "가는지",
+  "text": "가는지",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "응급실이 어디에 있는지 알아요?",
+  "text": "응급실이 어디에 있는지 알아요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "배가 아파서 잠을 못 잘 정도예요",
+  "text": "배가 아파서 잠을 못 잘 정도예요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "눈물이 날 정도로 매워요",
+  "text": "눈물이 날 정도로 매워요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "걸을 수 없을 정도로 다리가 아파요",
+  "text": "걸을 수 없을 정도로 다리가 아파요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "믿을 수 없을 정도로 싸요",
+  "text": "믿을 수 없을 정도로 싸요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "배가 터질 정도로 먹었어요",
+  "text": "배가 터질 정도로 먹었어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "깨질",
+  "text": "깨질",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "손이 얼 정도로 추워요.",
+  "text": "손이 얼 정도로 추워요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "검사를 하고 나서 결과를 알려 드릴게요",
+  "text": "검사를 하고 나서 결과를 알려 드릴게요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "약은 밥을 먹고 나서 드세요",
+  "text": "약은 밥을 먹고 나서 드세요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "숙제를 하고 나서 놀아요",
+  "text": "숙제를 하고 나서 놀아요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "영화를 보고 나서 저녁을 먹었어요",
+  "text": "영화를 보고 나서 저녁을 먹었어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "손을 씻고 나서 드세요",
+  "text": "손을 씻고 나서 드세요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "하고 나서",
+  "text": "하고 나서",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "수업이 끝나고 나서 친구를 만났어요.",
+  "text": "수업이 끝나고 나서 친구를 만났어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "통역을 하기도 하고 베트남어를 가르치기도 해요",
+  "text": "통역을 하기도 하고 베트남어를 가르치기도 해요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "안 입는 옷을 기부하기도 해요",
+  "text": "안 입는 옷을 기부하기도 해요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "주말에는 등산을 하기도 해요",
+  "text": "주말에는 등산을 하기도 해요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "한국 생활은 재미있기도 하고 힘들기도 해요",
+  "text": "한국 생활은 재미있기도 하고 힘들기도 해요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "가끔 혼자 울기도 했어요",
+  "text": "가끔 혼자 울기도 했어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "보기도",
+  "text": "보기도",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "걸어가기도 하고 자전거를 타기도 해요.",
+  "text": "걸어가기도 하고 자전거를 타기도 해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "봉사 활동은 남을 도울 뿐만 아니라 저도 많이 배워요",
+  "text": "봉사 활동은 남을 도울 뿐만 아니라 저도 많이 배워요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "이 식당은 쌀 뿐만 아니라 맛있어요",
+  "text": "이 식당은 쌀 뿐만 아니라 맛있어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "송도는 깨끗할 뿐만 아니라 조용해요",
+  "text": "송도는 깨끗할 뿐만 아니라 조용해요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "한국어뿐만 아니라 영어도 잘해요",
+  "text": "한국어뿐만 아니라 영어도 잘해요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "비가 올 뿐만 아니라 바람도 불어요",
+  "text": "비가 올 뿐만 아니라 바람도 불어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "넓을",
+  "text": "넓을",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "저뿐만 아니라 친구도 좋아해요.",
+  "text": "저뿐만 아니라 친구도 좋아해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "비행기가 지연될 줄 몰랐어요",
+  "text": "비행기가 지연될 줄 몰랐어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "한국어가 이렇게 재미있을 줄 몰랐어요",
+  "text": "한국어가 이렇게 재미있을 줄 몰랐어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "비가 올 줄 알았어요",
+  "text": "비가 올 줄 알았어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "네가 올 줄 몰랐어",
+  "text": "네가 올 줄 몰랐어",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "시험이 쉬울 줄 알았는데 어려웠어요",
+  "text": "시험이 쉬울 줄 알았는데 어려웠어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "매울 줄",
+  "text": "매울 줄",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "친구가 집에 간 줄 알았어요.",
+  "text": "친구가 집에 간 줄 알았어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "다음에 꼭 한국에 다시 왔으면 좋겠어요",
+  "text": "다음에 꼭 한국에 다시 왔으면 좋겠어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "비가 그쳤으면 좋겠어요",
+  "text": "비가 그쳤으면 좋겠어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "토픽 시험에 합격했으면 좋겠어요",
+  "text": "토픽 시험에 합격했으면 좋겠어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "방학이 길었으면 좋겠어요",
+  "text": "방학이 길었으면 좋겠어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "우리 계속 연락했으면 좋겠어요",
+  "text": "우리 계속 연락했으면 좋겠어요",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "맑았으면",
+  "text": "맑았으면",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "친구가 빨리 나았으면 좋겠어요.",
+  "text": "친구가 빨리 나았으면 좋겠어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
   "key": "학생이에요?",
   "text": "학생이에요?",
   "who": "",
@@ -17388,6 +18744,72 @@
   "region": "suncheon"
  },
  {
+  "key": "비자를 연장하려면 뭐가 필요해요?",
+  "text": "비자를 연장하려면 뭐가 필요해요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "여권하고 외국인 등록증이 필요해요.",
+  "text": "여권하고 외국인 등록증이 필요해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "어디가 아프세요?",
+  "text": "어디가 아프세요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "머리가 깨질 정도로 아파요.",
+  "text": "머리가 깨질 정도로 아파요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "센터에서 무슨 봉사를 해요?",
+  "text": "센터에서 무슨 봉사를 해요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "통역을 하기도 하고 한국어를 가르치기도 해요.",
+  "text": "통역을 하기도 하고 한국어를 가르치기도 해요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "비행기가 왜 늦게 출발해요?",
+  "text": "비행기가 왜 늦게 출발해요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "날씨 때문에 지연됐어요.",
+  "text": "날씨 때문에 지연됐어요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "약은 언제 먹어요?",
+  "text": "약은 언제 먹어요?",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "밥을 먹고 나서 드세요.",
+  "text": "밥을 먹고 나서 드세요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
+  "key": "인천국제공항으로 가시는 손님께 알려 드립니다. 공항철도는 공사 때문에 오늘 운행하지 않습니다. 리무진 버스를 이용해 주세요.",
+  "text": "인천국제공항으로 가시는 손님께 알려 드립니다. 공항철도는 공사 때문에 오늘 운행하지 않습니다. 리무진 버스를 이용해 주세요.",
+  "who": "",
+  "region": "incheon"
+ },
+ {
   "key": "ijang|안녕하세요. 저는 이장이에요.",
   "text": "안녕하세요. 저는 이장이에요.",
   "who": "ijang",
@@ -17556,6 +18978,18 @@
   "region": "suncheon"
  },
  {
+  "key": "kwonjang|반가워요. 저는 외국인 지원 센터 센터장 권영호예요.",
+  "text": "반가워요. 저는 외국인 지원 센터 센터장 권영호예요.",
+  "who": "kwonjang",
+  "region": "incheon"
+ },
+ {
+  "key": "kwonjang|토픽 2급 마지막 시험이에요. 지금까지 배운 대로 하면 돼요!",
+  "text": "토픽 2급 마지막 시험이에요. 지금까지 배운 대로 하면 돼요!",
+  "who": "kwonjang",
+  "region": "incheon"
+ },
+ {
   "key": "ijang|먼저 네 가지를 배워요!",
   "text": "먼저 네 가지를 배워요!",
   "who": "ijang",
@@ -17692,6 +19126,18 @@
   "text": "먼저 네 가지를 배워요!",
   "who": "hanjang",
   "region": "suncheon"
+ },
+ {
+  "key": "kwonjang|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "kwonjang",
+  "region": "incheon"
+ },
+ {
+  "key": "인천 송도",
+  "text": "인천 송도",
+  "who": "",
+  "region": "incheon"
  },
  {
   "key": "합격이에요! 축하해요!",

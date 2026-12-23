@@ -3,7 +3,7 @@
 const fs = require('fs'), vm = require('vm'), path = require('path');
 const D = path.join(__dirname, '..', 'game', 'js') + path.sep;
 const ctx = {}; vm.createContext(ctx);
-vm.runInContext(['data.js', 'grammar.js', 'market.js', 'school.js', 'river.js', 'beach.js', 'city.js', 'hanok.js', 'jeju.js', 'campus.js', 'ski.js', 'apt.js', 'yeouido.js', 'gyeongju.js', 'suncheon.js'].map(f => fs.readFileSync(D + f, 'utf8')).join('\n') +
+vm.runInContext(['data.js', 'grammar.js', 'market.js', 'school.js', 'river.js', 'beach.js', 'city.js', 'hanok.js', 'jeju.js', 'campus.js', 'ski.js', 'apt.js', 'yeouido.js', 'gyeongju.js', 'suncheon.js', 'incheon.js'].map(f => fs.readFileSync(D + f, 'utf8')).join('\n') +
   '\n;this.X={W,TOPICS,GRAMMAR,TESTS,TEST_INTRO,NAMES,REGIONS,NPCS};', ctx);
 const { W, TOPICS, GRAMMAR, TESTS, TEST_INTRO, NAMES, REGIONS } = ctx.X;
 const norm = t => String(t).replace(/[_()]/g, ' ').replace(/\s+/g, ' ').trim();

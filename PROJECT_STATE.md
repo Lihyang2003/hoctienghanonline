@@ -5,7 +5,8 @@
 - **Dự án:** game học tiếng Hàn cho người Việt. Người chơi đi lại trong một thế giới chia vùng, mỗi vùng là một nhóm chủ đề của một cấp TOPIK. Luyện nghe, đọc và viết. Điện thoại, màn hình ngang, miễn phí.
 - **Ngày khởi tạo:** 2026-12-22.
 - **Loại dự án:** Mới (Track A).
-- **Giai đoạn hiện tại:** bản 0.14 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3) + Vùng 13 Cố đô Gyeongju (TOPIK 2 vùng 4) + Vùng 14 Vịnh sinh thái Suncheon (TOPIK 2 vùng 5), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
+- **Giai đoạn hiện tại:** bản 0.15 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3) + Vùng 13 Cố đô Gyeongju (TOPIK 2 vùng 4) + Vùng 14 Vịnh sinh thái Suncheon (TOPIK 2 vùng 5) + Vùng 15 Thành phố sân bay Incheon (TOPIK 2 vùng 6, đủ TOPIK 2), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
+- **Link chơi:** artifact https://claude.ai/artifact/3GTcLC26ePzKwD6Gq4woZG và GitHub Pages https://lihyang2003.github.io/hoctienghanonline/game/ (tự cập nhật vài phút sau mỗi lần đẩy lên nhánh main).
 - **Cổng:** Duyệt 1 = bản 0.1 Vùng 1, đã ĐỒNG Ý ngày 2026-12-22. Không tự duyệt.
 - **Phạm vi dùng:** chỉ dùng nội bộ, không phát hành (chủ dự án, 2026-12-22), nên giọng edge-tts dùng được.
 
@@ -27,6 +28,7 @@
 - Chủ đề Vùng 12 (phố văn phòng Yeouido: phỏng vấn xin việc, cuộc họp đầu tiên, báo cáo và hạn chót, liên hoan công ty) do Claude chọn, vì TOPIK II hỏi nhiều về công việc. Mã vùng là yeouido (không dùng office vì đã là tên một kiểu nhân vật).
 - Chủ đề Vùng 13 (cố đô Gyeongju: tham quan di tích, chuyện xưa Silla, lễ hội đèn lồng, đổi trả đồ lưu niệm) do Claude chọn, vì TOPIK II hay hỏi về văn hoá, lịch sử và khiếu nại. Mã vùng là gyeongju; mã nhân vật seoguide và dohyunv vì seo và dohyun đã có.
 - Chủ đề Vùng 14 (vịnh sinh thái Suncheon: bảo vệ môi trường, thời tiết và thiên tai, ngắm chim di cư, một ngày làm nông) do Claude chọn, vì TOPIK II hay hỏi về môi trường, khí hậu và đời sống nông thôn. Mã vùng là suncheon; mã nhân vật taehow, ryubird, ohfarm, hanjang để không trùng mã cũ; chữ đầu biển hiệu là w_.
+- Chủ đề Vùng 15 (thành phố sân bay Incheon: gia hạn visa, khám ở bệnh viện lớn, làm tình nguyện, ra sân bay về nước) do Claude chọn, vì đây là việc thật người Việt ở Hàn hay gặp và hợp làm vùng kết thúc TOPIK 2. Mã vùng là incheon; mã nhân vật jangofc, drlim, soheevol, minjiair, kwonjang; chữ đầu biển hiệu là n_. Vùng cuối không có cổng phía đông.
 
 ## Nội dung Vùng 1
 | Chủ đề | Nhân vật | Từ và câu |
@@ -192,6 +194,18 @@ Bản đồ 2400×1200 buổi chiều: hàng phía bắc là chùa Bulguksa trê
 
 Bản đồ 2400×1200 lúc hoàng hôn: phía bắc là vịnh có đảo sậy và thuyền, bảo tàng sinh thái, khu phân loại rác, trạm khí tượng có máy đo gió quay, vườn quốc gia có bồn hoa và tháp ngắm cảnh; giữa là đường đất; phía tây nam là ruộng lúa (một thửa đã gặt), bù nhìn, đống rơm và chòi canh ruộng; giữa phía nam là bãi bùn có cua và cá thòi lòi; phía đông nam là bãi sậy lớn có lối gỗ uốn lượn dẫn tới chòi quan sát chim với ống nhòm; đàn sếu bay ngang trời. Bãi sậy chỉ đi được trên lối gỗ, bãi bùn không đi vào được. Đi từ cổng phía đông Gyeongju (“Xe buýt đi Suncheon”).
 
+## Nội dung Vùng 15 · Thành phố sân bay Incheon 인천 송도 (TOPIK 2 · vùng 6)
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Gia hạn visa 비자 연장 | Anh Jang, nhân viên Cục xuất nhập cảnh | 15 |
+| Khám ở bệnh viện lớn 종합병원 진료 | Bác sĩ Lim, khoa nội bệnh viện đa khoa | 15 |
+| Làm tình nguyện 봉사 활동 | Chị Sohee, trung tâm hỗ trợ gia đình đa văn hoá | 15 |
+| Ra sân bay về nước 출국하는 날 | Chị Minji, nhân viên hãng bay | 15 |
+| Khám phá 인천 | biển hiệu và đồ vật, hải cẩu đốm 점박이물범 | 14 |
+| Thi thử | Ông Kwon, giám đốc trung tâm hỗ trợ người nước ngoài (ở công viên, qua cầu) | 10 câu |
+
+Bản đồ 2400×1200 ban ngày: nền trời có nhà kính cao tầng Songdo và cầu Incheon trên biển; hàng phía bắc là Cục xuất nhập cảnh có cột cờ, bệnh viện đa khoa có phòng cấp cứu và xe cứu thương, trung tâm đa văn hoá có dây cờ, lối xuống tàu sân bay, nhà ga sân bay mái lượn sóng có bảng giờ bay, xe đẩy hành lý; đại lộ lát gạch có hành khách kéo vali; phía tây nam là công viên Songdo có kênh nước biển (không đi xuống nước được), hai cây cầu gỗ, taxi nước chạy dọc kênh, xe buýt limousine ở bến; phía đông nam là sân bay rào lưới có tháp điều khiển, máy bay đỗ, máy bay chạy đà cất cánh, người đứng xem. Đi từ cổng phía đông Suncheon (“Xe buýt đi Incheon”).
+
 ## Ngữ pháp (grammar.js)
 - Vùng 1: 이에요/예요, 은/는, đếm người 명, 이/가 있어요/없어요, 에 있어요.
 - Vùng 2: số Hán-Hàn, tiền 백/천/만 원, 을/를 좋아해요, 도, 이거/그거/저거, tính từ -아요/어요, 주세요, món + số đếm + 주세요, 하고.
@@ -207,6 +221,7 @@ Bản đồ 2400×1200 lúc hoàng hôn: phía bắc là vịnh có đảo sậy
 - Vùng 12 (trong yeouido.js, TOPIK 2): -기 위해서, -(으)ㄴ/는 편이에요, N에 대해서, -는 게 좋겠어요, -느라고, -(으)ㄹ 뻔했어요, -(으)ㄹ까 봐, 덕분에.
 - Vùng 13 (trong gyeongju.js, TOPIK 2): -(으)ㄹ 만해요, -아/어 보니까, -던, -대요/-(이)래요, bị động 이/히/리/기, -(으)ㄹ수록, 대신에, -(으)ㄴ/는 김에.
 - Vùng 14 (trong suncheon.js, TOPIK 2): -기 때문에, -(으)ㄴ/는 대로, -아/어지다, -(으)ㄹ지도 몰라요, -(으)면서, -다가, -더라고요, 아무리 -아/어도.
+- Vùng 15 (trong incheon.js, TOPIK 2): -(으)려면, -(으)ㄴ/는지, -(으)ㄹ 정도로, -고 나서, -기도 하다, -(으)ㄹ 뿐만 아니라, -(으)ㄹ 줄 몰랐어요 / 알았어요, -았/었으면 좋겠어요.
 - Mỗi điểm: thẻ ngữ pháp trong bài (bảng ví dụ chạm để nghe + giải thích tiếng Việt) rồi 1–2 câu luyện; Ôn nhanh xen 2 câu ngữ pháp; Sổ từ có tab Ngữ pháp theo vùng.
 
 ## Trạng thái artifact
@@ -256,6 +271,9 @@ Bản đồ 2400×1200 lúc hoàng hôn: phía bắc là vịnh có đảo sậy
 | Bản 0.14 | Frontend | Vùng 14 Vịnh sinh thái Suncheon, vùng 5 của TOPIK 2 (suncheon.js, art_suncheon.js, bố cục trong world.js), cổng Gyeongju ↔ Suncheon (xe buýt), nhạc riêng, 36 biểu tượng mới, bảo tàng sinh thái, khu phân loại rác, trạm khí tượng, tháp ngắm cảnh, ruộng lúa, bãi bùn có cua, bãi sậy đung đưa với lối gỗ và chòi ngắm chim, đàn sếu bay, sếu đen đi theo; đồ cầm tay mới (kẹp rác, ống nhòm, liềm); 5 giọng mới | 2026-12-23 |
 | Kiểm tra 0.14 | Tester | Kiểm tra dữ liệu 0 lỗi (1122 từ, 112 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ); bot học hết 4 chủ đề Vùng 14 đều 3 sao; thi thử 10/10; đi cổng Gyeongju → Suncheon tới đúng chỗ; bãi sậy chặn, lối gỗ và chòi đi được, tới nói chuyện được với ông Ryu; ảnh chụp bảo tàng, trạm khí tượng, ruộng lúa, bãi bùn, bãi sậy, chòi ngắm chim, tháp. Chưa thử điện thoại thật | 2026-12-23 |
 | Artifact bản 0.14 | DevOps | Version 1797999971-c6ca, 63 file | 2026-12-23 |
+| Bản 0.15 | Frontend | Vùng 15 Thành phố sân bay Incheon, vùng 6 và vùng cuối của TOPIK 2 (incheon.js, art_incheon.js, bố cục trong world.js), cổng Suncheon ↔ Incheon (xe buýt), nhạc riêng, 36 biểu tượng mới, Cục xuất nhập cảnh, bệnh viện có phòng cấp cứu, trung tâm đa văn hoá, nhà ga sân bay, tháp điều khiển, máy bay đỗ và cất cánh, kênh nước có cầu và taxi nước, hải cẩu đốm đi theo; đồ cầm tay mới (vali kéo); 5 giọng mới | 2026-12-23 |
+| Kiểm tra 0.15 | Tester | Kiểm tra dữ liệu 0 lỗi (1196 từ, 120 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ); bot học hết 4 chủ đề Vùng 15 đều 3 sao; thi thử 10/10; giấy chứng nhận đúng vùng; đi cổng Suncheon → Incheon tới đúng chỗ; kênh và rào sân bay chặn, cầu đi qua được; ảnh chụp đại lộ, công viên và kênh, sân bay, lưới 36 biểu tượng. Chưa thử điện thoại thật | 2026-12-23 |
+| Artifact bản 0.15 | DevOps | Version 1798002148-ae35, 67 file | 2026-12-23 |
 
 ## Log phê duyệt (chỉ con người)
 | Cổng | Kết quả | Người duyệt | Ngày | Ghi chú |
@@ -277,5 +295,5 @@ Bản đồ 2400×1200 lúc hoàng hôn: phía bắc là vịnh có đảo sậy
 ## Việc tiếp theo (sau Duyệt 1)
 - Thử trên điện thoại thật: giọng đọc tiếng Hàn trên iOS và Android, cỡ chữ, nút bấm.
 - Nhờ người giỏi tiếng Hàn soát lại toàn bộ câu chữ.
-- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11), vùng 3 (Vùng 12), vùng 4 (Vùng 13) và vùng 5 (Vùng 14); còn vùng 6 (Vùng 15), chủ đề chưa chốt.
+- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11), vùng 3 (Vùng 12), vùng 4 (Vùng 13), vùng 5 (Vùng 14) và vùng 6 (Vùng 15): đủ 6 vùng TOPIK 2. Số vùng của TOPIK 3–6 chưa chốt.
 - Trước khi phát hành thật: đổi nguồn giọng đọc sang dịch vụ có giấy phép rõ ràng.
