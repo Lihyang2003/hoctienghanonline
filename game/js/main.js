@@ -122,7 +122,8 @@
     hanok: { scale: [294, 330, 392, 440, 494, 587, 659, 784, 880], bass: [147, 110, 131, 98], beat: .42, p: .55, len: .75, vol: .08, hat: false },
     jeju: { scale: [349, 392, 440, 523, 587, 698, 784, 880, 1047], bass: [175, 131, 147, 117], beat: .32, p: .66, len: .5, vol: .08, hat: true },
     campus: { scale: [392, 440, 494, 587, 659, 784, 880, 988, 1175], bass: [196, 165, 131, 147], beat: .3, p: .7, len: .45, vol: .08, hat: true },
-    ski: { scale: [330, 392, 440, 494, 587, 659, 784, 880, 988], bass: [165, 131, 147, 110], beat: .4, p: .58, len: .85, vol: .08, hat: false }
+    ski: { scale: [330, 392, 440, 494, 587, 659, 784, 880, 988], bass: [165, 131, 147, 110], beat: .4, p: .58, len: .85, vol: .08, hat: false },
+    apt: { scale: [262, 294, 330, 392, 440, 523, 587, 659, 784], bass: [131, 110, 98, 123], beat: .34, p: .68, len: .5, vol: .08, hat: true }
   };
   let mStep = 0, mNote = 4, mNext = 0, noise = null;
   function hat(at) {
@@ -299,7 +300,7 @@
     state.near = near;
     const act = $('#act');
     act.classList.toggle('show', !!near);
-    if (near) act.textContent = near.type === 'npc' ? 'Nói chuyện' : near.type === 'pet' ? ({ dog: 'Vuốt cún', cat: 'Vuốt mèo', pigeon: 'Cho chim ăn', ducks: 'Cho vịt ăn', gull: 'Cho hải âu ăn', sparrows: 'Cho chim sẻ ăn', kkachi: 'Cho chim ác là ăn', horse: 'Vuốt ngựa', squirrel: 'Cho sóc ăn', rabbit: 'Vuốt thỏ' })[near.kind] : near.type === 'gate' ? near.act : 'Đọc';
+    if (near) act.textContent = near.type === 'npc' ? 'Nói chuyện' : near.type === 'pet' ? ({ dog: 'Vuốt cún', cat: 'Vuốt mèo', pigeon: 'Cho chim ăn', ducks: 'Cho vịt ăn', gull: 'Cho hải âu ăn', sparrows: 'Cho chim sẻ ăn', kkachi: 'Cho chim ác là ăn', horse: 'Vuốt ngựa', squirrel: 'Cho sóc ăn', rabbit: 'Vuốt thỏ', streetcat: 'Cho mèo ăn' })[near.kind] : near.type === 'gate' ? near.act : 'Đọc';
     follow(dt, P.x, P.y - 30);
     World.updateFx(dt, cam);
     S.pos = { x: Math.round(P.x), y: Math.round(P.y), r: S.region };
@@ -348,7 +349,7 @@
   }
 
   // ───── đi sang vùng khác ─────
-  const ARRIVE = { village: { market: [1850, 1050, 'left'] }, market: { village: [150, 560, 'down'], school: [2070, 560, 'left'] }, school: { market: [125, 820, 'right'], river: [2085, 820, 'left'] }, river: { school: [130, 600, 'right'], beach: [2280, 530, 'left'] }, beach: { river: [130, 560, 'right'], city: [2280, 520, 'left'] }, city: { beach: [130, 640, 'right'], hanok: [2280, 640, 'left'] }, hanok: { city: [130, 640, 'right'], jeju: [2280, 640, 'left'] }, jeju: { hanok: [130, 640, 'right'], campus: [2280, 640, 'left'] }, campus: { jeju: [130, 640, 'right'], ski: [2280, 640, 'left'] }, ski: { campus: [130, 640, 'right'] } };
+  const ARRIVE = { village: { market: [1850, 1050, 'left'] }, market: { village: [150, 560, 'down'], school: [2070, 560, 'left'] }, school: { market: [125, 820, 'right'], river: [2085, 820, 'left'] }, river: { school: [130, 600, 'right'], beach: [2280, 530, 'left'] }, beach: { river: [130, 560, 'right'], city: [2280, 520, 'left'] }, city: { beach: [130, 640, 'right'], hanok: [2280, 640, 'left'] }, hanok: { city: [130, 640, 'right'], jeju: [2280, 640, 'left'] }, jeju: { hanok: [130, 640, 'right'], campus: [2280, 640, 'left'] }, campus: { jeju: [130, 640, 'right'], ski: [2280, 640, 'left'] }, ski: { campus: [130, 640, 'right'], apt: [2280, 640, 'left'] }, apt: { ski: [130, 640, 'right'] } };
   let travelling = false;
   function travel(to) {
     if (travelling) return;
