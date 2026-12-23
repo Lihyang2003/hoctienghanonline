@@ -9816,6 +9816,642 @@
   "region": "daejeon"
  },
  {
+  "key": "painterkim|어서 오세요. 저는 감천마을에서 벽화를 그리는 화가 김다은이에요.",
+  "text": "어서 오세요. 저는 감천마을에서 벽화를 그리는 화가 김다은이에요.",
+  "who": "painterkim",
+  "region": "gamcheon"
+ },
+ {
+  "key": "painterkim|감천마을의 벽화는 마을 주민들과 화가들이 같이 그렸어요.",
+  "text": "감천마을의 벽화는 마을 주민들과 화가들이 같이 그렸어요.",
+  "who": "painterkim",
+  "region": "gamcheon"
+ },
+ {
+  "key": "감천마을의 벽화는 마을 주민들과 화가들이 같이 그렸어요.",
+  "text": "감천마을의 벽화는 마을 주민들과 화가들이 같이 그렸어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "정말요? 주민들도 같이 그렸어요?",
+  "text": "정말요? 주민들도 같이 그렸어요?",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "벽화를 먹어 봤어요.",
+  "text": "벽화를 먹어 봤어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "painterkim|네, 옛날에는 가난한 마을이었는데 벽화 덕분에 예술 마을이 됐어요.",
+  "text": "네, 옛날에는 가난한 마을이었는데 벽화 덕분에 예술 마을이 됐어요.",
+  "who": "painterkim",
+  "region": "gamcheon"
+ },
+ {
+  "key": "painterkim|오늘은 작은 미술관에서 마을 화가들의 전시회가 열려요.",
+  "text": "오늘은 작은 미술관에서 마을 화가들의 전시회가 열려요.",
+  "who": "painterkim",
+  "region": "gamcheon"
+ },
+ {
+  "key": "painterkim|이 벽화는 눈을 뗄 수 없을 만큼 아름다워요.",
+  "text": "이 벽화는 눈을 뗄 수 없을 만큼 아름다워요.",
+  "who": "painterkim",
+  "region": "gamcheon"
+ },
+ {
+  "key": "이 벽화는 눈을 뗄 수 없을 만큼 아름다워요.",
+  "text": "이 벽화는 눈을 뗄 수 없을 만큼 아름다워요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "하루 종일 볼 만큼 작품이 많네요.",
+  "text": "하루 종일 볼 만큼 작품이 많네요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "하루 종일 볼 만큼 작품이 적네요.",
+  "text": "하루 종일 볼 만큼 작품이 적네요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "하루 종일 볼 만큼이 작품이 많네요.",
+  "text": "하루 종일 볼 만큼이 작품이 많네요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "painterkim|이 그림은 바다색 물감과 큰 붓으로 그렸어요.",
+  "text": "이 그림은 바다색 물감과 큰 붓으로 그렸어요.",
+  "who": "painterkim",
+  "region": "gamcheon"
+ },
+ {
+  "key": "painterkim|조금 힘들기는 하지만 벽화를 그리는 일이 정말 즐거워요.",
+  "text": "조금 힘들기는 하지만 벽화를 그리는 일이 정말 즐거워요.",
+  "who": "painterkim",
+  "region": "gamcheon"
+ },
+ {
+  "key": "조금 힘들기는 하지만 벽화를 그리는 일이 정말 즐거워요.",
+  "text": "조금 힘들기는 하지만 벽화를 그리는 일이 정말 즐거워요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "조금 어렵기는 하지만 이 그림이 정말 마음에 들어요.",
+  "text": "조금 어렵기는 하지만 이 그림이 정말 마음에 들어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "조금 어렵기는 하지만 이 그림이 정말 싫어요.",
+  "text": "조금 어렵기는 하지만 이 그림이 정말 싫어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "painterkim|작품을 감상할 때는 카메라 플래시를 꺼 주세요.",
+  "text": "작품을 감상할 때는 카메라 플래시를 꺼 주세요.",
+  "who": "painterkim",
+  "region": "gamcheon"
+ },
+ {
+  "key": "작품을 감상할 때는 카메라 플래시를 꺼 주세요.",
+  "text": "작품을 감상할 때는 카메라 플래시를 꺼 주세요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "painterkim|저기 지붕 위의 새 조각도 마을 화가가 만들었어요.",
+  "text": "저기 지붕 위의 새 조각도 마을 화가가 만들었어요.",
+  "who": "painterkim",
+  "region": "gamcheon"
+ },
+ {
+  "key": "어린 왕자 조각상 옆에서 사진을 찍어도 돼요?",
+  "text": "어린 왕자 조각상 옆에서 사진을 찍어도 돼요?",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "조각을 마셔도 돼요?",
+  "text": "조각을 마셔도 돼요?",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "이 마을 벽화는 1년에 한 번 새로 칠해요. 바닷바람 때문에 색이 빨리 바래기 때문이에요.",
+  "text": "이 마을 벽화는 1년에 한 번 새로 칠해요. 바닷바람 때문에 색이 빨리 바래기 때문이에요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "painterkim|다음에 오면 같이 벽화를 그려 봐요. 붓은 제가 빌려 줄게요.",
+  "text": "다음에 오면 같이 벽화를 그려 봐요. 붓은 제가 빌려 줄게요.",
+  "who": "painterkim",
+  "region": "gamcheon"
+ },
+ {
+  "key": "좋아요! 꼭 같이 그려 봐요.",
+  "text": "좋아요! 꼭 같이 그려 봐요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "네, 붓이에요.",
+  "text": "네, 붓이에요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "cafehan|어서 오세요! 저는 계단 카페 사장 한지수예요. 여기서 보는 바다가 제일 예뻐요.",
+  "text": "어서 오세요! 저는 계단 카페 사장 한지수예요. 여기서 보는 바다가 제일 예뻐요.",
+  "who": "cafehan",
+  "region": "gamcheon"
+ },
+ {
+  "key": "cafehan|새로 온 아르바이트생은 성격이 밝고 꼼꼼해요.",
+  "text": "새로 온 아르바이트생은 성격이 밝고 꼼꼼해요.",
+  "who": "cafehan",
+  "region": "gamcheon"
+ },
+ {
+  "key": "새로 온 아르바이트생은 성격이 밝고 꼼꼼해요.",
+  "text": "새로 온 아르바이트생은 성격이 밝고 꼼꼼해요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "cafehan|어제 보니까 손님들한테 정말 친절하던데요.",
+  "text": "어제 보니까 손님들한테 정말 친절하던데요.",
+  "who": "cafehan",
+  "region": "gamcheon"
+ },
+ {
+  "key": "어제 보니까 손님들한테 정말 친절하던데요.",
+  "text": "어제 보니까 손님들한테 정말 친절하던데요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "cafehan|그 친구 이름은 민호예요. 어제 민호 만나 봤죠? 어땠어요?",
+  "text": "그 친구 이름은 민호예요. 어제 민호 만나 봤죠? 어땠어요?",
+  "who": "cafehan",
+  "region": "gamcheon"
+ },
+ {
+  "key": "어제 만나 보니까 좀 조용하던데요.",
+  "text": "어제 만나 보니까 좀 조용하던데요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "어제 만나 보니까 좀 조용한던데요.",
+  "text": "어제 만나 보니까 좀 조용한던데요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "내일 만나 보니까 좀 조용하던데요.",
+  "text": "내일 만나 보니까 좀 조용하던데요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "cafehan|맞아요. 민호는 좀 내성적이에요. 저는 외향적이라서 반대예요.",
+  "text": "맞아요. 민호는 좀 내성적이에요. 저는 외향적이라서 반대예요.",
+  "who": "cafehan",
+  "region": "gamcheon"
+ },
+ {
+  "key": "cafehan|사실 그 친구는 소심해서 괜찮은 척할 때가 많아요.",
+  "text": "사실 그 친구는 소심해서 괜찮은 척할 때가 많아요.",
+  "who": "cafehan",
+  "region": "gamcheon"
+ },
+ {
+  "key": "사실 그 친구는 소심해서 괜찮은 척할 때가 많아요.",
+  "text": "사실 그 친구는 소심해서 괜찮은 척할 때가 많아요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "저도 처음에는 한국어를 아는 척했어요.",
+  "text": "저도 처음에는 한국어를 아는 척했어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "저도 처음에는 한국어를 알 척했어요.",
+  "text": "저도 처음에는 한국어를 알 척했어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "저도 처음에는 한국어를 아는 척해서 했어요.",
+  "text": "저도 처음에는 한국어를 아는 척해서 했어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "cafehan|하하, 그럴 수 있어요. 모르면 솔직하게 물어보는 게 좋아요.",
+  "text": "하하, 그럴 수 있어요. 모르면 솔직하게 물어보는 게 좋아요.",
+  "who": "cafehan",
+  "region": "gamcheon"
+ },
+ {
+  "key": "cafehan|솔직하게 말해 주는 친구가 진짜 친구예요.",
+  "text": "솔직하게 말해 주는 친구가 진짜 친구예요.",
+  "who": "cafehan",
+  "region": "gamcheon"
+ },
+ {
+  "key": "솔직하게 말해 주는 친구가 진짜 친구예요.",
+  "text": "솔직하게 말해 주는 친구가 진짜 친구예요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "cafehan|저는 고집이 좀 세요. 그래도 성실하다는 말은 자주 들어요.",
+  "text": "저는 고집이 좀 세요. 그래도 성실하다는 말은 자주 들어요.",
+  "who": "cafehan",
+  "region": "gamcheon"
+ },
+ {
+  "key": "사장님은 성격이 털털하고 밝으신 것 같아요.",
+  "text": "사장님은 성격이 털털하고 밝으신 것 같아요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "사장님은 고집을 마셔요.",
+  "text": "사장님은 고집을 마셔요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "제 친구는 처음 보면 차가워 보여요. 그런데 알고 보면 정이 많고 다른 사람 이야기를 잘 들어 줘요.",
+  "text": "제 친구는 처음 보면 차가워 보여요. 그런데 알고 보면 정이 많고 다른 사람 이야기를 잘 들어 줘요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "cafehan|다음에 오면 민호한테 먼저 말 걸어 주세요. 좋아할 거예요.",
+  "text": "다음에 오면 민호한테 먼저 말 걸어 주세요. 좋아할 거예요.",
+  "who": "cafehan",
+  "region": "gamcheon"
+ },
+ {
+  "key": "네, 제가 먼저 인사할게요.",
+  "text": "네, 제가 먼저 인사할게요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "네, 민호는 성격이에요.",
+  "text": "네, 민호는 성격이에요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "yerinfr|안녕하세요… 저는 대학생 최예린이에요. 지금 기분이 좀 안 좋아요.",
+  "text": "안녕하세요… 저는 대학생 최예린이에요. 지금 기분이 좀 안 좋아요.",
+  "who": "yerinfr",
+  "region": "gamcheon"
+ },
+ {
+  "key": "yerinfr|어제 제일 친한 친구 소라랑 크게 다퉜어요.",
+  "text": "어제 제일 친한 친구 소라랑 크게 다퉜어요.",
+  "who": "yerinfr",
+  "region": "gamcheon"
+ },
+ {
+  "key": "어제 제일 친한 친구 소라랑 크게 다퉜어요.",
+  "text": "어제 제일 친한 친구 소라랑 크게 다퉜어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "왜요? 무슨 일이 있었어요?",
+  "text": "왜요? 무슨 일이 있었어요?",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "잘됐네요!",
+  "text": "잘됐네요!",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "yerinfr|소라 생일을 깜빡 잊어버리고 말았어요.",
+  "text": "소라 생일을 깜빡 잊어버리고 말았어요.",
+  "who": "yerinfr",
+  "region": "gamcheon"
+ },
+ {
+  "key": "소라 생일을 깜빡 잊어버리고 말았어요.",
+  "text": "소라 생일을 깜빡 잊어버리고 말았어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "yerinfr|소라가 서운하다고 했는데 저는 별일 아니라고 했어요.",
+  "text": "소라가 서운하다고 했는데 저는 별일 아니라고 했어요.",
+  "who": "yerinfr",
+  "region": "gamcheon"
+ },
+ {
+  "key": "yerinfr|그래서 저도 모르게 화를 내고 말았어요.",
+  "text": "그래서 저도 모르게 화를 내고 말았어요.",
+  "who": "yerinfr",
+  "region": "gamcheon"
+ },
+ {
+  "key": "그래서 저도 모르게 화를 내고 말았어요.",
+  "text": "그래서 저도 모르게 화를 내고 말았어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "yerinfr|소라는 제가 일부러 잊어버렸다고 오해했어요.",
+  "text": "소라는 제가 일부러 잊어버렸다고 오해했어요.",
+  "who": "yerinfr",
+  "region": "gamcheon"
+ },
+ {
+  "key": "yerinfr|여러 번 전화했는데도 소라가 안 받아요.",
+  "text": "여러 번 전화했는데도 소라가 안 받아요.",
+  "who": "yerinfr",
+  "region": "gamcheon"
+ },
+ {
+  "key": "여러 번 전화했는데도 소라가 안 받아요.",
+  "text": "여러 번 전화했는데도 소라가 안 받아요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "미안하다고 했는데도 화가 안 풀렸나 봐요.",
+  "text": "미안하다고 했는데도 화가 안 풀렸나 봐요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "미안하다고 했는데도 화가 다 풀렸나 봐요.",
+  "text": "미안하다고 했는데도 화가 다 풀렸나 봐요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "미안하다고 했는데도서 화가 안 풀렸나 봐요.",
+  "text": "미안하다고 했는데도서 화가 안 풀렸나 봐요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "yerinfr|사실 자존심 때문에 직접 만나서 말하기가 어려워요.",
+  "text": "사실 자존심 때문에 직접 만나서 말하기가 어려워요.",
+  "who": "yerinfr",
+  "region": "gamcheon"
+ },
+ {
+  "key": "진심으로 사과하면 소라도 용서해 줄 거예요.",
+  "text": "진심으로 사과하면 소라도 용서해 줄 거예요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "진심으로 사과하면 소라가 더 화낼 거예요.",
+  "text": "진심으로 사과하면 소라가 더 화낼 거예요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "yerinfr|고마워요. 저기 느린 우체통에 편지를 넣어 볼까요? 1년 후에 도착한대요.",
+  "text": "고마워요. 저기 느린 우체통에 편지를 넣어 볼까요? 1년 후에 도착한대요.",
+  "who": "yerinfr",
+  "region": "gamcheon"
+ },
+ {
+  "key": "편지도 좋지만, 오늘 먼저 만나서 화해하세요!",
+  "text": "편지도 좋지만, 오늘 먼저 만나서 화해하세요!",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "네, 1년 동안 다투세요.",
+  "text": "네, 1년 동안 다투세요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "어제 동생이랑 싸웠는데 오늘 아침에 동생이 먼저 미안하다고 했어요. 그래서 같이 맛있는 걸 먹으면서 화해했어요.",
+  "text": "어제 동생이랑 싸웠는데 오늘 아침에 동생이 먼저 미안하다고 했어요. 그래서 같이 맛있는 걸 먹으면서 화해했어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "yerinfr|지금 바로 소라한테 가 볼게요. 정말 고마워요!",
+  "text": "지금 바로 소라한테 가 볼게요. 정말 고마워요!",
+  "who": "yerinfr",
+  "region": "gamcheon"
+ },
+ {
+  "key": "힘내세요! 잘될 거예요.",
+  "text": "힘내세요! 잘될 거예요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "네, 오해예요.",
+  "text": "네, 오해예요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "bridehana|안녕하세요! 저는 내일 결혼하는 예비 신부 서하나예요.",
+  "text": "안녕하세요! 저는 내일 결혼하는 예비 신부 서하나예요.",
+  "who": "bridehana",
+  "region": "gamcheon"
+ },
+ {
+  "key": "bridehana|내일 이 마을 정원에서 작은 결혼식을 해요.",
+  "text": "내일 이 마을 정원에서 작은 결혼식을 해요.",
+  "who": "bridehana",
+  "region": "gamcheon"
+ },
+ {
+  "key": "내일 이 마을 정원에서 작은 결혼식을 해요.",
+  "text": "내일 이 마을 정원에서 작은 결혼식을 해요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "예식장이 아니라 마을에서 해요? 멋지네요!",
+  "text": "예식장이 아니라 마을에서 해요? 멋지네요!",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "예식장을 먹어요?",
+  "text": "예식장을 먹어요?",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "bridehana|바다도 볼 겸 사진도 찍을 겸 여기서 하기로 했어요.",
+  "text": "바다도 볼 겸 사진도 찍을 겸 여기서 하기로 했어요.",
+  "who": "bridehana",
+  "region": "gamcheon"
+ },
+ {
+  "key": "바다도 볼 겸 사진도 찍을 겸 여기서 하기로 했어요.",
+  "text": "바다도 볼 겸 사진도 찍을 겸 여기서 하기로 했어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "bridehana|여기 청첩장이에요. 하객이 많지 않으니까 내일 편하게 와요.",
+  "text": "여기 청첩장이에요. 하객이 많지 않으니까 내일 편하게 와요.",
+  "who": "bridehana",
+  "region": "gamcheon"
+ },
+ {
+  "key": "그럼요, 당연히 가야지요!",
+  "text": "그럼요, 당연히 가야지요!",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "그럼요, 당연히 갔어야지요!",
+  "text": "그럼요, 당연히 갔어야지요!",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "그럼요, 당연히 가지요야!",
+  "text": "그럼요, 당연히 가지요야!",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "저도 축하해 줄 겸 구경도 할 겸 꼭 올게요.",
+  "text": "저도 축하해 줄 겸 구경도 할 겸 꼭 올게요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "저도 축하해 줄 겸에 구경도 할 겸에 꼭 올게요.",
+  "text": "저도 축하해 줄 겸에 구경도 할 겸에 꼭 올게요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "저도 축하해 주는 겸 구경도 하는 겸 꼭 올게요.",
+  "text": "저도 축하해 주는 겸 구경도 하는 겸 꼭 올게요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "bridehana|한국에서는 결혼식에 갈 때 보통 축의금을 봉투에 넣어 가요.",
+  "text": "한국에서는 결혼식에 갈 때 보통 축의금을 봉투에 넣어 가요.",
+  "who": "bridehana",
+  "region": "gamcheon"
+ },
+ {
+  "key": "한국에서는 결혼식에 갈 때 보통 축의금을 봉투에 넣어 가요.",
+  "text": "한국에서는 결혼식에 갈 때 보통 축의금을 봉투에 넣어 가요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "봉투에 이름도 써야 돼요?",
+  "text": "봉투에 이름도 써야 돼요?",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "축의금을 마셔요?",
+  "text": "축의금을 마셔요?",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "bridehana|네, 봉투 뒤에 이름을 쓰면 돼요. 그리고 하얀 옷은 신부 색이니까 피하세요.",
+  "text": "네, 봉투 뒤에 이름을 쓰면 돼요. 그리고 하얀 옷은 신부 색이니까 피하세요.",
+  "who": "bridehana",
+  "region": "gamcheon"
+ },
+ {
+  "key": "bridehana|식이 끝나면 폐백도 하고, 마지막에 부케를 던질 거예요.",
+  "text": "식이 끝나면 폐백도 하고, 마지막에 부케를 던질 거예요.",
+  "who": "bridehana",
+  "region": "gamcheon"
+ },
+ {
+  "key": "bridehana|신랑이 긴장했나 봐요. 결혼식 전에 잠을 푹 자야지요.",
+  "text": "신랑이 긴장했나 봐요. 결혼식 전에 잠을 푹 자야지요.",
+  "who": "bridehana",
+  "region": "gamcheon"
+ },
+ {
+  "key": "신랑이 긴장했나 봐요. 결혼식 전에 잠을 푹 자야지요.",
+  "text": "신랑이 긴장했나 봐요. 결혼식 전에 잠을 푹 자야지요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "bridehana|신혼여행은 베트남 다낭으로 가요!",
+  "text": "신혼여행은 베트남 다낭으로 가요!",
+  "who": "bridehana",
+  "region": "gamcheon"
+ },
+ {
+  "key": "와, 제 고향이 베트남이에요! 맛있는 식당을 알려 드릴게요.",
+  "text": "와, 제 고향이 베트남이에요! 맛있는 식당을 알려 드릴게요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "와, 신혼여행이 맛있어요.",
+  "text": "와, 신혼여행이 맛있어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "결혼식이 끝나고 신랑 신부가 가족들과 사진을 찍겠습니다. 친구분들은 잠시 후에 나와 주세요.",
+  "text": "결혼식이 끝나고 신랑 신부가 가족들과 사진을 찍겠습니다. 친구분들은 잠시 후에 나와 주세요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "bridehana|내일 꼭 와요! 맛있는 잔치국수도 준비했어요.",
+  "text": "내일 꼭 와요! 맛있는 잔치국수도 준비했어요.",
+  "who": "bridehana",
+  "region": "gamcheon"
+ },
+ {
+  "key": "결혼 정말 축하드려요! 행복하세요!",
+  "text": "결혼 정말 축하드려요! 행복하세요!",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "네, 폐백이에요.",
+  "text": "네, 폐백이에요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
   "key": "네",
   "text": "네",
   "who": "",
@@ -15558,6 +16194,306 @@
   "region": "daejeon"
  },
  {
+  "key": "벽화",
+  "text": "벽화",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "화가",
+  "text": "화가",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "작품",
+  "text": "작품",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "전시회",
+  "text": "전시회",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "물감",
+  "text": "물감",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "붓",
+  "text": "붓",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "감상",
+  "text": "감상",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "관람객",
+  "text": "관람객",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "조각",
+  "text": "조각",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "성격",
+  "text": "성격",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "꼼꼼하다",
+  "text": "꼼꼼하다",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "털털하다",
+  "text": "털털하다",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "소심하다",
+  "text": "소심하다",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "내성적",
+  "text": "내성적",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "외향적",
+  "text": "외향적",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "고집",
+  "text": "고집",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "솔직하다",
+  "text": "솔직하다",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "성실하다",
+  "text": "성실하다",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "다투다",
+  "text": "다투다",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "사이",
+  "text": "사이",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "서운하다",
+  "text": "서운하다",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "감정",
+  "text": "감정",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "오해",
+  "text": "오해",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "자존심",
+  "text": "자존심",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "진심",
+  "text": "진심",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "용서",
+  "text": "용서",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "화해",
+  "text": "화해",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "신부",
+  "text": "신부",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "신랑",
+  "text": "신랑",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "예식장",
+  "text": "예식장",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "청첩장",
+  "text": "청첩장",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "하객",
+  "text": "하객",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "축의금",
+  "text": "축의금",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "부케",
+  "text": "부케",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "폐백",
+  "text": "폐백",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "신혼여행",
+  "text": "신혼여행",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "감천문화마을",
+  "text": "감천문화마을",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "어린 왕자와 사막여우",
+  "text": "어린 왕자와 사막여우",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "하늘마루 전망대",
+  "text": "하늘마루 전망대",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "알록달록한 집",
+  "text": "알록달록한 집",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "미로 골목",
+  "text": "미로 골목",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "물고기 길 안내",
+  "text": "물고기 길 안내",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "느린 우체통",
+  "text": "느린 우체통",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "감천항",
+  "text": "감천항",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "포토존",
+  "text": "포토존",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "공예 공방",
+  "text": "공예 공방",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "부산 어묵",
+  "text": "부산 어묵",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "씨앗호떡",
+  "text": "씨앗호떡",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "스탬프 투어 지도",
+  "text": "스탬프 투어 지도",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "아기 고양이",
+  "text": "아기 고양이",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
   "key": "학생이에요",
   "text": "학생이에요",
   "who": "",
@@ -20562,6 +21498,342 @@
   "region": "daejeon"
  },
  {
+  "key": "이 벽화는 눈을 뗄 수 없을 만큼 아름다워요",
+  "text": "이 벽화는 눈을 뗄 수 없을 만큼 아름다워요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "하루 종일 볼 만큼 작품이 많네요",
+  "text": "하루 종일 볼 만큼 작품이 많네요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "배가 터질 만큼 많이 먹었어요",
+  "text": "배가 터질 만큼 많이 먹었어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "모두가 먹을 만큼 음식을 준비했어요",
+  "text": "모두가 먹을 만큼 음식을 준비했어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "노력한 만큼 결과가 좋을 거예요",
+  "text": "노력한 만큼 결과가 좋을 거예요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "만큼",
+  "text": "만큼",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "반 친구들이 다 먹을 만큼 빵을 샀어요.",
+  "text": "반 친구들이 다 먹을 만큼 빵을 샀어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "조금 힘들기는 하지만 벽화를 그리는 일이 정말 즐거워요",
+  "text": "조금 힘들기는 하지만 벽화를 그리는 일이 정말 즐거워요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "조금 어렵기는 하지만 이 그림이 정말 마음에 들어요",
+  "text": "조금 어렵기는 하지만 이 그림이 정말 마음에 들어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "비싸기는 하지만 맛있어요",
+  "text": "비싸기는 하지만 맛있어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "한국 드라마를 보기는 보지만 자주는 안 봐요",
+  "text": "한국 드라마를 보기는 보지만 자주는 안 봐요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "길이 멀기는 멀지만 경치가 좋아요",
+  "text": "길이 멀기는 멀지만 경치가 좋아요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "예쁘기는",
+  "text": "예쁘기는",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "가기는 갔지만 친구를 못 만났어요.",
+  "text": "가기는 갔지만 친구를 못 만났어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "어제 보니까 손님들한테 정말 친절하던데요",
+  "text": "어제 보니까 손님들한테 정말 친절하던데요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "어제 만나 보니까 좀 조용하던데요",
+  "text": "어제 만나 보니까 좀 조용하던데요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "그 식당 음식이 생각보다 맛있던데요",
+  "text": "그 식당 음식이 생각보다 맛있던데요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "아까 보니까 밖에 비가 오던데요",
+  "text": "아까 보니까 밖에 비가 오던데요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "민수 씨 동생이 고등학생이던데요",
+  "text": "민수 씨 동생이 고등학생이던데요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "있던데요",
+  "text": "있던데요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "아까 민수 씨가 도서관에 있던데요.",
+  "text": "아까 민수 씨가 도서관에 있던데요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "그 친구는 괜찮은 척할 때가 많아요",
+  "text": "그 친구는 괜찮은 척할 때가 많아요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "저도 처음에는 한국어를 아는 척했어요",
+  "text": "저도 처음에는 한국어를 아는 척했어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "동생이 자는 척했어요",
+  "text": "동생이 자는 척했어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "친구가 바쁜 척해서 서운했어요",
+  "text": "친구가 바쁜 척해서 서운했어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "못 들은 척하지 마세요",
+  "text": "못 들은 척하지 마세요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "한",
+  "text": "한",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "모르는 척하지 마세요.",
+  "text": "모르는 척하지 마세요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "여러 번 전화했는데도 소라가 안 받아요",
+  "text": "여러 번 전화했는데도 소라가 안 받아요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "미안하다고 했는데도 화가 안 풀렸나 봐요",
+  "text": "미안하다고 했는데도 화가 안 풀렸나 봐요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "약을 먹었는데도 열이 안 내려요",
+  "text": "약을 먹었는데도 열이 안 내려요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "비가 오는데도 사람이 많아요",
+  "text": "비가 오는데도 사람이 많아요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "이 가방은 싼데도 튼튼해요",
+  "text": "이 가방은 싼데도 튼튼해요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "공부했는데도",
+  "text": "공부했는데도",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "밤 12시인데도 동생이 아직 안 자요.",
+  "text": "밤 12시인데도 동생이 아직 안 자요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "소라 생일을 깜빡 잊어버리고 말았어요",
+  "text": "소라 생일을 깜빡 잊어버리고 말았어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "그래서 저도 모르게 화를 내고 말았어요",
+  "text": "그래서 저도 모르게 화를 내고 말았어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "늦게 일어나서 버스를 놓치고 말았어요",
+  "text": "늦게 일어나서 버스를 놓치고 말았어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "다이어트 중인데 케이크를 다 먹고 말았어요",
+  "text": "다이어트 중인데 케이크를 다 먹고 말았어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "결국 그 영화를 보고 울고 말았어요",
+  "text": "결국 그 영화를 보고 울고 말았어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "깨뜨리고",
+  "text": "깨뜨리고",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "결국 약속 시간에 늦고 말았어요.",
+  "text": "결국 약속 시간에 늦고 말았어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "바다도 볼 겸 사진도 찍을 겸 여기서 하기로 했어요",
+  "text": "바다도 볼 겸 사진도 찍을 겸 여기서 하기로 했어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "저도 축하해 줄 겸 구경도 할 겸 꼭 올게요",
+  "text": "저도 축하해 줄 겸 구경도 할 겸 꼭 올게요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "운동도 할 겸 걸어서 회사에 가요",
+  "text": "운동도 할 겸 걸어서 회사에 가요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "친구도 만날 겸 쇼핑도 할 겸 시내에 갔어요",
+  "text": "친구도 만날 겸 쇼핑도 할 겸 시내에 갔어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "기분 전환도 할 겸 머리를 잘랐어요",
+  "text": "기분 전환도 할 겸 머리를 잘랐어요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "연습할",
+  "text": "연습할",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "부모님도 뵐 겸 쉴 겸 고향에 가요.",
+  "text": "부모님도 뵐 겸 쉴 겸 고향에 가요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "그럼요, 당연히 가야지요",
+  "text": "그럼요, 당연히 가야지요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "결혼식 전에 잠을 푹 자야지요",
+  "text": "결혼식 전에 잠을 푹 자야지요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "많이 걸었으니까 좀 쉬어야지요",
+  "text": "많이 걸었으니까 좀 쉬어야지요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "내일 시험이 있으니까 오늘은 일찍 자야지",
+  "text": "내일 시험이 있으니까 오늘은 일찍 자야지",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "손님이 오시면 먼저 인사를 드려야지요",
+  "text": "손님이 오시면 먼저 인사를 드려야지요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "마셔야지요",
+  "text": "마셔야지요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "내일 시험이니까 오늘은 공부해야지.",
+  "text": "내일 시험이니까 오늘은 공부해야지.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
   "key": "학생이에요?",
   "text": "학생이에요?",
   "who": "",
@@ -21516,6 +22788,78 @@
   "region": "daejeon"
  },
  {
+  "key": "그 영화 어땠어요?",
+  "text": "그 영화 어땠어요?",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "생각보다 재미있던데요.",
+  "text": "생각보다 재미있던데요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "왜 친구랑 다퉜어요?",
+  "text": "왜 친구랑 다퉜어요?",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "약속을 깜빡 잊어버리고 말았어요.",
+  "text": "약속을 깜빡 잊어버리고 말았어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "부산에 왜 왔어요?",
+  "text": "부산에 왜 왔어요?",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "친구도 만날 겸 바다도 볼 겸 왔어요.",
+  "text": "친구도 만날 겸 바다도 볼 겸 왔어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "민호 씨는 성격이 어때요?",
+  "text": "민호 씨는 성격이 어때요?",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "좀 내성적이지만 꼼꼼해요.",
+  "text": "좀 내성적이지만 꼼꼼해요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "감천문화마을을 찾아 주신 여러분, 환영합니다. 마을 안에는 주민들이 살고 있으니 큰 소리로 이야기하지 마세요. 그리고 집 안을 들여다보지 마세요.",
+  "text": "감천문화마을을 찾아 주신 여러분, 환영합니다. 마을 안에는 주민들이 살고 있으니 큰 소리로 이야기하지 마세요. 그리고 집 안을 들여다보지 마세요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "친구가 계속 바쁜 척해서 서운했어요. 그런데 알고 보니 제 생일 파티를 몰래 준비하고 있었어요.",
+  "text": "친구가 계속 바쁜 척해서 서운했어요. 그런데 알고 보니 제 생일 파티를 몰래 준비하고 있었어요.",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "먹었는데도",
+  "text": "먹었는데도",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
+  "key": "쉬어야지요",
+  "text": "쉬어야지요",
+  "who": "",
+  "region": "gamcheon"
+ },
+ {
   "key": "ijang|안녕하세요. 저는 이장이에요.",
   "text": "안녕하세요. 저는 이장이에요.",
   "who": "ijang",
@@ -21720,6 +23064,18 @@
   "region": "daejeon"
  },
  {
+  "key": "elderpark|어서 와요. 나는 감천마을 이장 박순자예요. 이 마을에서 50년을 살았어요.",
+  "text": "어서 와요. 나는 감천마을 이장 박순자예요. 이 마을에서 50년을 살았어요.",
+  "who": "elderpark",
+  "region": "gamcheon"
+ },
+ {
+  "key": "elderpark|골목길을 천천히 걷듯이, 하나씩 차분하게 풀어 봐요!",
+  "text": "골목길을 천천히 걷듯이, 하나씩 차분하게 풀어 봐요!",
+  "who": "elderpark",
+  "region": "gamcheon"
+ },
+ {
   "key": "ijang|먼저 네 가지를 배워요!",
   "text": "먼저 네 가지를 배워요!",
   "who": "ijang",
@@ -21886,6 +23242,12 @@
   "text": "먼저 네 가지를 배워요!",
   "who": "profseok",
   "region": "daejeon"
+ },
+ {
+  "key": "elderpark|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "elderpark",
+  "region": "gamcheon"
  },
  {
   "key": "합격이에요! 축하해요!",

@@ -5,7 +5,7 @@
 - **Dự án:** game học tiếng Hàn cho người Việt. Người chơi đi lại trong một thế giới chia vùng, mỗi vùng là một nhóm chủ đề của một cấp TOPIK. Luyện nghe, đọc và viết. Điện thoại, màn hình ngang, miễn phí.
 - **Ngày khởi tạo:** 2026-12-22.
 - **Loại dự án:** Mới (Track A).
-- **Giai đoạn hiện tại:** bản 0.17 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3) + Vùng 13 Cố đô Gyeongju (TOPIK 2 vùng 4) + Vùng 14 Vịnh sinh thái Suncheon (TOPIK 2 vùng 5) + Vùng 15 Thành phố sân bay Incheon (TOPIK 2 vùng 6, đủ TOPIK 2) + Vùng 16 Phố truyền thông Sangam (TOPIK 3 vùng 1) + Vùng 17 Thành phố khoa học Daejeon (TOPIK 3 vùng 2), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
+- **Giai đoạn hiện tại:** bản 0.18 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3) + Vùng 13 Cố đô Gyeongju (TOPIK 2 vùng 4) + Vùng 14 Vịnh sinh thái Suncheon (TOPIK 2 vùng 5) + Vùng 15 Thành phố sân bay Incheon (TOPIK 2 vùng 6, đủ TOPIK 2) + Vùng 16 Phố truyền thông Sangam (TOPIK 3 vùng 1) + Vùng 17 Thành phố khoa học Daejeon (TOPIK 3 vùng 2) + Vùng 18 Làng văn hoá Gamcheon ở Busan (TOPIK 3 vùng 3), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
 - **Link chơi:** artifact https://claude.ai/artifact/3GTcLC26ePzKwD6Gq4woZG và GitHub Pages https://lihyang2003.github.io/hoctienghanonline/game/ (tự cập nhật vài phút sau mỗi lần đẩy lên nhánh main).
 - **Cổng:** Duyệt 1 = bản 0.1 Vùng 1, đã ĐỒNG Ý ngày 2026-12-22. Không tự duyệt.
 - **Phạm vi dùng:** chỉ dùng nội bộ, không phát hành (chủ dự án, 2026-12-22), nên giọng edge-tts dùng được.
@@ -31,7 +31,8 @@
 - Chủ đề Vùng 14 (vịnh sinh thái Suncheon: bảo vệ môi trường, thời tiết và thiên tai, ngắm chim di cư, một ngày làm nông) do Claude chọn, vì TOPIK II hay hỏi về môi trường, khí hậu và đời sống nông thôn. Mã vùng là suncheon; mã nhân vật taehow, ryubird, ohfarm, hanjang để không trùng mã cũ; chữ đầu biển hiệu là w_.
 - Chủ đề Vùng 15 (thành phố sân bay Incheon: gia hạn visa, khám ở bệnh viện lớn, làm tình nguyện, ra sân bay về nước) do Claude chọn, vì đây là việc thật người Việt ở Hàn hay gặp và hợp làm vùng kết thúc TOPIK 2. Mã vùng là incheon; mã nhân vật jangofc, drlim, soheevol, minjiair, kwonjang; chữ đầu biển hiệu là n_. Cổng phía đông (tàu sân bay) đi tới Vùng 16.
 - Chủ đề Vùng 16 (phố truyền thông Sangam DMC: tin tức, lên sóng truyền hình, quảng cáo, mạng xã hội và YouTube) do Claude chọn, vì TOPIK II cấp 3 hay hỏi về tin tức, quảng cáo và đời sống mạng. Mã vùng là sangam; mã nhân vật reporterha, pdkang, minaad, junyt, baedir; chữ đầu biển hiệu là o_. Cổng phía đông (tàu KTX) đi tới Vùng 17 Daejeon.
-- Chủ đề Vùng 17 (thành phố khoa học Daejeon: phát minh, robot và trí tuệ nhân tạo, vũ trụ và ngắm sao, làm thí nghiệm) do Claude chọn, vì TOPIK II cấp 3 hay có bài đọc về khoa học, công nghệ và AI. Mã vùng là daejeon; mã nhân vật drnoh, engyoon, astrosong, labmin, profseok; chữ đầu biển hiệu là e_. Cổng phía đông (tàu KTX) sẽ đi tới Vùng 18 Gamcheon (Busan).
+- Chủ đề Vùng 17 (thành phố khoa học Daejeon: phát minh, robot và trí tuệ nhân tạo, vũ trụ và ngắm sao, làm thí nghiệm) do Claude chọn, vì TOPIK II cấp 3 hay có bài đọc về khoa học, công nghệ và AI. Mã vùng là daejeon; mã nhân vật drnoh, engyoon, astrosong, labmin, profseok; chữ đầu biển hiệu là e_. Cổng phía đông (tàu KTX) đi tới Vùng 18 Gamcheon (Busan).
+- Chủ đề Vùng 18 (làng văn hoá Gamcheon ở Busan: tranh tường và triển lãm, tính cách, hiểu lầm và làm lành, đám cưới) do Claude chọn, vì TOPIK II cấp 3 hay hỏi về nghệ thuật, tính cách và quan hệ giữa người với người. Mã vùng là gamcheon; mã nhân vật painterkim, cafehan, yerinfr, bridehana, elderpark; chữ đầu biển hiệu là v_. Chưa có cổng phía đông (vùng cuối hiện có).
 
 ## Nội dung Vùng 1
 | Chủ đề | Nhân vật | Từ và câu |
@@ -233,6 +234,18 @@ Bản đồ 2400×1200 ban ngày: nền trời có nhà kính cao tầng và sâ
 
 Bản đồ 2400×1200 ban ngày: nền trời có đồi xanh, nhà cao tầng và tàu đệm từ chạy trên ray cao; hàng phía bắc là bảo tàng khoa học, viện nghiên cứu, nhà trải nghiệm robot có robot vẫy tay, ga KTX Daejeon, tiệm bánh mì; quảng trường Expo lát đá có đài phun nước theo nhạc đổi màu, tháp Hanbit, đài thiên văn, xe đạp công cộng Tashu, robot giao hàng chạy qua lại; bậc gỗ xuống công viên ven sông, sông Gapcheon có cầu Expo đi được. Cổng phía tây về Sangam. Nhạc riêng.
 
+## Nội dung Vùng 18 · Làng văn hoá Gamcheon 감천문화마을 (Busan) (TOPIK 3 · vùng 3)
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Tranh tường và triển lãm 벽화와 전시회 | Chị Daeun, hoạ sĩ vẽ tranh tường (trước bảo tàng mỹ thuật nhỏ) | 15 |
+| Tính cách 성격 | Chị Jisu, chủ quán cà phê bậc thang | 15 |
+| Hiểu lầm và làm lành 오해와 화해 | Chị Yerin, sinh viên (bên hòm thư chậm) | 15 |
+| Đám cưới 결혼식 | Chị Hana, cô dâu sắp cưới (ở cổng hoa cưới) | 15 |
+| Khám phá 감천 | biển hiệu và đồ vật, mèo con 아기 고양이 | 14 |
+| Thi thử | Bà Park, trưởng thôn (trước đài ngắm cảnh Haneulmaru) | 10 câu |
+
+Bản đồ 2400×1200 ban ngày: nền trời là sườn đồi phủ kín nhà nhỏ nhiều màu; hàng phía bắc là bảo tàng mỹ thuật nhỏ vẽ cá, quán cà phê bậc thang có sân thượng, dãy nhà nhiều màu xếp tầng có bồn nước xanh, đài ngắm cảnh Haneulmaru, quầy chả cá Busan; đường làng có vạch vàng và cá vẽ chỉ đường; quảng trường có bức tường đôi cánh để chụp ảnh, tượng Hoàng tử bé và cáo (khăn bay trong gió), xưởng thủ công, cổng hoa cưới có cánh hoa rơi, hòm thư chậm có ốc sên, xe bánh hotteok, biển cá chỉ đường; bậc thang sơn cầu vồng xuống hẻm dưới; lan can xanh nhìn xuống mái nhà và cảng Gamcheon có tàu chở hàng chạy qua. Cổng phía tây về Daejeon. Nhạc riêng nhịp chậm.
+
 ## Ngữ pháp (grammar.js)
 - Vùng 1: 이에요/예요, 은/는, đếm người 명, 이/가 있어요/없어요, 에 있어요.
 - Vùng 2: số Hán-Hàn, tiền 백/천/만 원, 을/를 좋아해요, 도, 이거/그거/저거, tính từ -아요/어요, 주세요, món + số đếm + 주세요, 하고.
@@ -251,6 +264,7 @@ Bản đồ 2400×1200 ban ngày: nền trời có đồi xanh, nhà cao tầng 
 - Vùng 15 (trong incheon.js, TOPIK 2): -(으)려면, -(으)ㄴ/는지, -(으)ㄹ 정도로, -고 나서, -기도 하다, -(으)ㄹ 뿐만 아니라, -(으)ㄹ 줄 몰랐어요 / 알았어요, -았/었으면 좋겠어요.
 - Vùng 16 (trong sangam.js, TOPIK 3): -에 따르면, -(으)ㄴ/는 탓에, -(ㄴ/는)다면, -더니, -(으)ㄴ/는 데다가, -기만 하면, -다(가) 보니(까), -(으)ㄹ 걸 그랬어요.
 - Vùng 17 (trong daejeon.js, TOPIK 3): -게 하다, -는 데 (쓰여요 · 좋아요 · 걸려요), -(으)ㄹ 리가 없어요, -나 봐요 · -(으)ㄴ가 봐요, -(으)ㄹ 텐데, -곤 했어요, -아/어 가지고, -(으)ㄴ 채로.
+- Vùng 18 (trong gamcheon.js, TOPIK 3): -(으)ㄹ 만큼, -기는 하지만, -던데요, -(으)ㄴ/는 척하다, -(으)ㄴ/는데도, -고 말았어요, -(으)ㄹ 겸, -아/어야지요.
 - Mỗi điểm: thẻ ngữ pháp trong bài (bảng ví dụ chạm để nghe + giải thích tiếng Việt) rồi 1–2 câu luyện; Ôn nhanh xen 2 câu ngữ pháp; Sổ từ có tab Ngữ pháp theo vùng.
 
 ## Trạng thái artifact
@@ -310,6 +324,9 @@ Bản đồ 2400×1200 ban ngày: nền trời có đồi xanh, nhà cao tầng 
 | Bản 0.17 | Frontend | Vùng 17 Thành phố khoa học Daejeon, vùng 2 của TOPIK 3 (daejeon.js, art_daejeon.js, bố cục trong world.js), cổng Sangam ↔ Daejeon (tàu KTX), nhạc riêng, 36 biểu tượng mới, tàu đệm từ, đài phun nước động, robot động, rái cá đi lang thang; giọng 5 nhân vật mới. Sửa lỗi nhạc Sangam (thang âm thiếu 1 nốt làm báo lỗi âm thanh) | 2026-12-23 |
 | Kiểm tra 0.17 | Tester | Kiểm tra dữ liệu 0 lỗi (1344 từ, 136 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ); bot học hết 4 chủ đề Vùng 17 đều 3 sao; thi thử 10/10; giấy chứng nhận ghi TOPIK 3, vùng 17; đi cổng Sangam → Daejeon tới đúng chỗ; không còn lỗi trong console; ảnh chụp bảo tàng, tháp, đài phun nước, sông và cầu đều ổn | 2026-12-23 |
 | Artifact bản 0.17 | DevOps | Version 1798012689-3aed, 75 file | 2026-12-23 |
+| Bản 0.18 | Frontend | Vùng 18 Làng văn hoá Gamcheon (Busan), vùng 3 của TOPIK 3 (gamcheon.js, art_gamcheon.js, bố cục trong world.js), cổng Daejeon ↔ Gamcheon (tàu KTX), nhạc riêng, 36 biểu tượng mới, khăn tượng bay, cánh hoa rơi, tàu chạy ngoài cảng, mèo con đi lang thang; voan và bó hoa cho cô dâu; giọng 5 nhân vật mới | 2026-12-23 |
+| Kiểm tra 0.18 | Tester | Kiểm tra dữ liệu 0 lỗi (1418 từ, 144 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ); bot học hết 4 chủ đề Vùng 18 đều 3 sao; thi thử 10/10; giấy chứng nhận ghi TOPIK 3, vùng 18; đi cổng Daejeon → Gamcheon tới đúng chỗ; trang chủ ghi TOPIK 3 · 3/6 vùng; không có lỗi trong console; ảnh chụp các toà nhà, quảng trường, hẻm dưới và cảng đều ổn | 2026-12-23 |
+| Artifact bản 0.18 | DevOps | Version 1798013657-c06a, 79 file | 2026-12-23 |
 
 ## Log phê duyệt (chỉ con người)
 | Cổng | Kết quả | Người duyệt | Ngày | Ghi chú |
@@ -331,5 +348,5 @@ Bản đồ 2400×1200 ban ngày: nền trời có đồi xanh, nhà cao tầng 
 ## Việc tiếp theo (sau Duyệt 1)
 - Thử trên điện thoại thật: giọng đọc tiếng Hàn trên iOS và Android, cỡ chữ, nút bấm.
 - Nhờ người giỏi tiếng Hàn soát lại toàn bộ câu chữ.
-- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11), vùng 3 (Vùng 12), vùng 4 (Vùng 13), vùng 5 (Vùng 14) và vùng 6 (Vùng 15): đủ 6 vùng TOPIK 2. TOPIK 3: 6 vùng (chủ dự án chốt 2026-12-23); đã xong vùng 1 (Vùng 16) và vùng 2 (Vùng 17). Số vùng của TOPIK 4–6 chưa chốt.
+- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11), vùng 3 (Vùng 12), vùng 4 (Vùng 13), vùng 5 (Vùng 14) và vùng 6 (Vùng 15): đủ 6 vùng TOPIK 2. TOPIK 3: 6 vùng (chủ dự án chốt 2026-12-23); đã xong vùng 1 (Vùng 16), vùng 2 (Vùng 17) và vùng 3 (Vùng 18). Số vùng của TOPIK 4–6 chưa chốt.
 - Trước khi phát hành thật: đổi nguồn giọng đọc sang dịch vụ có giấy phép rõ ràng.
