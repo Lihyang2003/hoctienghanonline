@@ -358,7 +358,7 @@ Object.assign(QUEST, {
   joseonera: { text: 'Nghe chú Sangwoo kể chuyện triều Joseon trước cổng Gwanghwamun', npc: 'palacehan' },
   winterlove: { text: 'Gặp cô Eunsook ở điểm sẻ chia than tổ ong trên quảng trường', npc: 'shareoh' },
   test_gwanghwamun: { text: 'Làm bài thi thử với chú Taesik, người đóng vai lính gác cổng cung', npc: 'sumunjang' },
-  done_gwanghwamun: { text: 'Bạn đã học xong Vùng 25. Các vùng TOPIK 4 tiếp theo sẽ sớm mở', npc: null }
+  done_gwanghwamun: { text: 'Bạn đã học xong Vùng 25. Đi xe buýt ở cổng phía đông xuống Boseong, tới Vùng 26 (đồi chè Boseong)', npc: null }
 });
 
 TEST_INTRO.gwanghwamun = [
