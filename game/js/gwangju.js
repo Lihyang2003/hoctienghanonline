@@ -366,7 +366,7 @@ Object.assign(QUEST, {
   pansori: { text: 'Nghe bà Bokrye kể về pansori ở sân diễn ngoài trời', npc: 'singerim' },
   ethics: { text: 'Dự buổi giảng của thầy Dohyun trước Trung tâm Văn hóa châu Á', npc: 'profkwon' },
   test_gwangju: { text: 'Làm bài thi thử với ông Manseok ở xe khoai lang nướng', npc: 'gogumaoh' },
-  done_gwangju: { text: 'Bạn đã học xong Vùng 30. Vùng 31 sẽ sớm mở', npc: null }
+  done_gwangju: { text: 'Bạn đã học xong Vùng 30. Đi tàu KTX ở cổng phía đông tới Vùng 31 (Cheongju, quê hương sách in Jikji)', npc: null }
 });
 
 TEST_INTRO.gwangju = [
