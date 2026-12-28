@@ -361,7 +361,7 @@ Object.assign(QUEST, {
   wastecut: { text: 'Học cách phân loại rác với chú Taeho ở điểm thu gom rác', npc: 'cleanerjo' },
   energysave: { text: 'Đến nhà nghỉ có pin mặt trời gặp cô Sunhee', npc: 'pensionlee' },
   test_sokcho: { text: 'Làm bài thi thử với bà Bokja ở làng Abai', npc: 'abaigran' },
-  done_sokcho: { text: 'Bạn đã học xong Vùng 24. Các vùng TOPIK 4 tiếp theo sẽ sớm mở', npc: null }
+  done_sokcho: { text: 'Bạn đã học xong Vùng 24. Đi xe buýt cao tốc ở cổng phía đông về Seoul, tới Vùng 25 (Gwanghwamun)', npc: null }
 });
 
 TEST_INTRO.sokcho = [

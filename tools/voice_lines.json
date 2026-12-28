@@ -14520,6 +14520,618 @@
   "region": "sokcho"
  },
  {
+  "key": "deskjin|안녕하세요. 저는 광화문에 있는 신문사에서 일하는 기자 진도훈이에요.",
+  "text": "안녕하세요. 저는 광화문에 있는 신문사에서 일하는 기자 진도훈이에요.",
+  "who": "deskjin",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "deskjin|요즘은 SNS 때문에 가짜 뉴스가 아주 빨리 퍼져요.",
+  "text": "요즘은 SNS 때문에 가짜 뉴스가 아주 빨리 퍼져요.",
+  "who": "deskjin",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "요즘은 SNS 때문에 가짜 뉴스가 아주 빨리 퍼져요.",
+  "text": "요즘은 SNS 때문에 가짜 뉴스가 아주 빨리 퍼져요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "맞아요. 저도 어제 친구가 보낸 이상한 뉴스를 봤어요.",
+  "text": "맞아요. 저도 어제 친구가 보낸 이상한 뉴스를 봤어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "가짜 뉴스는 어디에서 사요?",
+  "text": "가짜 뉴스는 어디에서 사요?",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "deskjin|언론은 여론을 만드는 힘이 있어요. 그래서 기사가 한쪽으로 편향되면 안 돼요.",
+  "text": "언론은 여론을 만드는 힘이 있어요. 그래서 기사가 한쪽으로 편향되면 안 돼요.",
+  "who": "deskjin",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "deskjin|폭설이 내리는 가운데 광화문 광장에서 겨울 나눔 행사가 열렸습니다.",
+  "text": "폭설이 내리는 가운데 광화문 광장에서 겨울 나눔 행사가 열렸습니다.",
+  "who": "deskjin",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "폭설이 내리는 가운데 광화문 광장에서 겨울 나눔 행사가 열렸습니다.",
+  "text": "폭설이 내리는 가운데 광화문 광장에서 겨울 나눔 행사가 열렸습니다.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "deskjin|이건 오늘 아침에 제가 쓴 기사예요. 행사 분위기는 어땠다고 했지요?",
+  "text": "이건 오늘 아침에 제가 쓴 기사예요. 행사 분위기는 어땠다고 했지요?",
+  "who": "deskjin",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 많은 시민이 지켜보는 가운데 행사가 시작됐대요.",
+  "text": "네, 많은 시민이 지켜보는 가운데 행사가 시작됐대요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 많은 시민이 지켜보다 가운데 행사가 시작됐대요.",
+  "text": "네, 많은 시민이 지켜보다 가운데 행사가 시작됐대요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 시민이 한 명도 없는 가운데 행사가 아주 붐볐대요.",
+  "text": "네, 시민이 한 명도 없는 가운데 행사가 아주 붐볐대요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "deskjin|기사를 읽을 때는 먼저 출처가 어디인지 확인해 보세요.",
+  "text": "기사를 읽을 때는 먼저 출처가 어디인지 확인해 보세요.",
+  "who": "deskjin",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "기사를 읽을 때는 먼저 출처가 어디인지 확인해 보세요.",
+  "text": "기사를 읽을 때는 먼저 출처가 어디인지 확인해 보세요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "deskjin|우리 신문사에는 기사를 내기 전에 사실 확인만 하는 팀이 따로 있어요.",
+  "text": "우리 신문사에는 기사를 내기 전에 사실 확인만 하는 팀이 따로 있어요.",
+  "who": "deskjin",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "deskjin|사진 한 장도 잘라서 쓰면 사실이 왜곡될 수 있어요. 그러면 독자들이 언론을 신뢰하지 않게 되지요.",
+  "text": "사진 한 장도 잘라서 쓰면 사실이 왜곡될 수 있어요. 그러면 독자들이 언론을 신뢰하지 않게 되지요.",
+  "who": "deskjin",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "deskjin|조회 수가 많다고 해서 다 사실인 건 아니에요.",
+  "text": "조회 수가 많다고 해서 다 사실인 건 아니에요.",
+  "who": "deskjin",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "조회 수가 많다고 해서 다 사실인 건 아니에요.",
+  "text": "조회 수가 많다고 해서 다 사실인 건 아니에요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "deskjin|어떤 배우가 SNS에 올린 글이라서 많은 사람이 그냥 믿었는데, 나중에 가짜로 밝혀졌어요.",
+  "text": "어떤 배우가 SNS에 올린 글이라서 많은 사람이 그냥 믿었는데, 나중에 가짜로 밝혀졌어요.",
+  "who": "deskjin",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 유명한 사람이 말했다고 해서 무조건 믿으면 안 되겠네요.",
+  "text": "네, 유명한 사람이 말했다고 해서 무조건 믿으면 안 되겠네요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 유명한 사람이 말한다고 해서 무조건 믿어야겠네요.",
+  "text": "네, 유명한 사람이 말한다고 해서 무조건 믿어야겠네요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 유명한 사람이 말했다고 하니까 무조건 믿으면 안 되겠네요.",
+  "text": "네, 유명한 사람이 말했다고 하니까 무조건 믿으면 안 되겠네요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "deskjin|뉴스를 볼 때는 늘 비판적으로 생각하는 습관이 필요해요. 누가, 왜 이 글을 썼는지 생각해 보세요.",
+  "text": "뉴스를 볼 때는 늘 비판적으로 생각하는 습관이 필요해요. 누가, 왜 이 글을 썼는지 생각해 보세요.",
+  "who": "deskjin",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "지난주에 할머니께서 이상한 건강 정보를 단체 대화방에 보내셨어요. 출처를 찾아보니 병원 이름도 없고 근거도 없는 가짜 뉴스였어요. 그래서 할머니께 사실 확인하는 방법을 천천히 알려 드렸어요.",
+  "text": "지난주에 할머니께서 이상한 건강 정보를 단체 대화방에 보내셨어요. 출처를 찾아보니 병원 이름도 없고 근거도 없는 가짜 뉴스였어요. 그래서 할머니께 사실 확인하는 방법을 천천히 알려 드렸어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "deskjin|오늘 이야기 재미있었어요? 뉴스를 공유하기 전에 한 번만 더 생각해 주세요.",
+  "text": "오늘 이야기 재미있었어요? 뉴스를 공유하기 전에 한 번만 더 생각해 주세요.",
+  "who": "deskjin",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 앞으로는 출처부터 꼭 확인할게요. 감사합니다!",
+  "text": "네, 앞으로는 출처부터 꼭 확인할게요. 감사합니다!",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 제목만 보고 바로 공유할게요.",
+  "text": "네, 제목만 보고 바로 공유할게요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "minwonyu|어서 오세요. 구청 민원실 직원 유지민입니다. 무엇을 도와드릴까요?",
+  "text": "어서 오세요. 구청 민원실 직원 유지민입니다. 무엇을 도와드릴까요?",
+  "who": "minwonyu",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "minwonyu|민원 종류에 따라 담당자가 달라요. 먼저 번호표를 뽑고 기다려 주세요.",
+  "text": "민원 종류에 따라 담당자가 달라요. 먼저 번호표를 뽑고 기다려 주세요.",
+  "who": "minwonyu",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "minwonyu|이 창구는 외국인 주민의 민원을 돕고자 만든 곳이에요.",
+  "text": "이 창구는 외국인 주민의 민원을 돕고자 만든 곳이에요.",
+  "who": "minwonyu",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "이 창구는 외국인 주민의 민원을 돕고자 만든 곳이에요.",
+  "text": "이 창구는 외국인 주민의 민원을 돕고자 만든 곳이에요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "minwonyu|오늘은 어떤 일로 오셨어요?",
+  "text": "오늘은 어떤 일로 오셨어요?",
+  "who": "minwonyu",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 이사를 해서 주소를 변경하고자 왔어요.",
+  "text": "네, 이사를 해서 주소를 변경하고자 왔어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 이사를 해서 주소를 변경하고자 해서 왔어요.",
+  "text": "네, 이사를 해서 주소를 변경하고자 해서 왔어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 이사를 해서 주소를 변경하고자 안 왔어요.",
+  "text": "네, 이사를 해서 주소를 변경하고자 안 왔어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "minwonyu|주소 변경은 수수료가 없어요. 대신 구비 서류가 필요해요. 외국인 등록증과 새 집의 계약서를 보여 주세요.",
+  "text": "주소 변경은 수수료가 없어요. 대신 구비 서류가 필요해요. 외국인 등록증과 새 집의 계약서를 보여 주세요.",
+  "who": "minwonyu",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "minwonyu|본인이 직접 오지 못하는 경우 위임장이 필요하므로 미리 준비해 주십시오.",
+  "text": "본인이 직접 오지 못하는 경우 위임장이 필요하므로 미리 준비해 주십시오.",
+  "who": "minwonyu",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "본인이 직접 오지 못하는 경우 위임장이 필요하므로 미리 준비해 주십시오.",
+  "text": "본인이 직접 오지 못하는 경우 위임장이 필요하므로 미리 준비해 주십시오.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "minwonyu|아, 계약서를 안 가지고 오셨네요. 계약서가 없으면 오늘은 접수가 어려워요.",
+  "text": "아, 계약서를 안 가지고 오셨네요. 계약서가 없으면 오늘은 접수가 어려워요.",
+  "who": "minwonyu",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "알겠습니다. 오늘은 서류가 부족하므로 내일 다시 오겠습니다.",
+  "text": "알겠습니다. 오늘은 서류가 부족하므로 내일 다시 오겠습니다.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "알겠습니다. 오늘은 서류가 부족하므로 지금 바로 접수해 주세요.",
+  "text": "알겠습니다. 오늘은 서류가 부족하므로 지금 바로 접수해 주세요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "알겠습니다. 오늘은 서류가 부족하니까므로 내일 다시 오겠습니다.",
+  "text": "알겠습니다. 오늘은 서류가 부족하니까므로 내일 다시 오겠습니다.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "minwonyu|아, 그리고 증명서가 필요하시면 꼭 창구에 오지 않으셔도 돼요.",
+  "text": "아, 그리고 증명서가 필요하시면 꼭 창구에 오지 않으셔도 돼요.",
+  "who": "minwonyu",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "minwonyu|간단한 증명서는 1층 무인 발급기에서도 바로 발급받을 수 있어요.",
+  "text": "간단한 증명서는 1층 무인 발급기에서도 바로 발급받을 수 있어요.",
+  "who": "minwonyu",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "간단한 증명서는 1층 무인 발급기에서도 바로 발급받을 수 있어요.",
+  "text": "간단한 증명서는 1층 무인 발급기에서도 바로 발급받을 수 있어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "minwonyu|접수하신 민원은 3일 안에 처리해 드리겠습니다.",
+  "text": "접수하신 민원은 3일 안에 처리해 드리겠습니다.",
+  "who": "minwonyu",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "접수하신 민원은 3일 안에 처리해 드리겠습니다.",
+  "text": "접수하신 민원은 3일 안에 처리해 드리겠습니다.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "저는 회사 일 때문에 증명서가 필요해서 어제 민원실에 갔어요. 그런데 신분증을 집에 두고 가서 발급받지 못했어요. 그래서 오늘 아침에 신분증을 가지고 다시 갔어요.",
+  "text": "저는 회사 일 때문에 증명서가 필요해서 어제 민원실에 갔어요. 그런데 신분증을 집에 두고 가서 발급받지 못했어요. 그래서 오늘 아침에 신분증을 가지고 다시 갔어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "minwonyu|내일 계약서를 가지고 오시면 바로 처리해 드릴게요.",
+  "text": "내일 계약서를 가지고 오시면 바로 처리해 드릴게요.",
+  "who": "minwonyu",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 친절하게 설명해 주셔서 감사합니다.",
+  "text": "네, 친절하게 설명해 주셔서 감사합니다.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 다음 달에 올게요. 급하지 않아요.",
+  "text": "네, 다음 달에 올게요. 급하지 않아요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "palacehan|광화문에 오신 걸 환영합니다. 저는 경복궁 해설사 한상우예요. 눈 오는 궁궐은 정말 아름답지요?",
+  "text": "광화문에 오신 걸 환영합니다. 저는 경복궁 해설사 한상우예요. 눈 오는 궁궐은 정말 아름답지요?",
+  "who": "palacehan",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "palacehan|경복궁은 조선 시대에 처음 지은 궁궐이에요. 임금이 살면서 나랏일을 보던 곳이지요.",
+  "text": "경복궁은 조선 시대에 처음 지은 궁궐이에요. 임금이 살면서 나랏일을 보던 곳이지요.",
+  "who": "palacehan",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "palacehan|세종대왕은 백성들이 쉽게 글을 배우도록 한글을 창제했어요.",
+  "text": "세종대왕은 백성들이 쉽게 글을 배우도록 한글을 창제했어요.",
+  "who": "palacehan",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "세종대왕은 백성들이 쉽게 글을 배우도록 한글을 창제했어요.",
+  "text": "세종대왕은 백성들이 쉽게 글을 배우도록 한글을 창제했어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "그래서 광장에 세종대왕 동상이 있군요.",
+  "text": "그래서 광장에 세종대왕 동상이 있군요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "한글은 중국에서 만들었어요?",
+  "text": "한글은 중국에서 만들었어요?",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "palacehan|한글이야말로 세종대왕의 가장 큰 업적이라고 할 수 있어요.",
+  "text": "한글이야말로 세종대왕의 가장 큰 업적이라고 할 수 있어요.",
+  "who": "palacehan",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "한글이야말로 세종대왕의 가장 큰 업적이라고 할 수 있어요.",
+  "text": "한글이야말로 세종대왕의 가장 큰 업적이라고 할 수 있어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "palacehan|세종대왕 동상 앞에는 이순신 장군 동상이 있어요. 장군은 거북선을 만들어 바다로 침략해 온 적을 물리쳤어요.",
+  "text": "세종대왕 동상 앞에는 이순신 장군 동상이 있어요. 장군은 거북선을 만들어 바다로 침략해 온 적을 물리쳤어요.",
+  "who": "palacehan",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 이순신 장군이야말로 나라를 지킨 영웅이네요.",
+  "text": "네, 이순신 장군이야말로 나라를 지킨 영웅이네요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 이순신 장군이야말로 나라를 침략한 영웅이네요.",
+  "text": "네, 이순신 장군이야말로 나라를 침략한 영웅이네요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 이순신 장군야말로 나라를 지킨 영웅이네요.",
+  "text": "네, 이순신 장군야말로 나라를 지킨 영웅이네요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "palacehan|조선 시대에는 임금이 한 일을 날마다 자세히 적어서 실록으로 남겼어요. 임금도 그 기록을 마음대로 볼 수 없었대요.",
+  "text": "조선 시대에는 임금이 한 일을 날마다 자세히 적어서 실록으로 남겼어요. 임금도 그 기록을 마음대로 볼 수 없었대요.",
+  "who": "palacehan",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "palacehan|백성을 아끼는 마음이 컸기에 세종대왕은 지금도 존경을 받아요.",
+  "text": "백성을 아끼는 마음이 컸기에 세종대왕은 지금도 존경을 받아요.",
+  "who": "palacehan",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "백성을 아끼는 마음이 컸기에 세종대왕은 지금도 존경을 받아요.",
+  "text": "백성을 아끼는 마음이 컸기에 세종대왕은 지금도 존경을 받아요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "palacehan|실록이 500년 동안의 일을 기록해 두었어요. 이 기록 덕분에 무엇을 알 수 있을까요?",
+  "text": "실록이 500년 동안의 일을 기록해 두었어요. 이 기록 덕분에 무엇을 알 수 있을까요?",
+  "who": "palacehan",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 그런 기록이 남아 있기에 옛날 일을 자세히 알 수 있군요.",
+  "text": "네, 그런 기록이 남아 있기에 옛날 일을 자세히 알 수 있군요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 그런 기록이 남아 있기에 옛날 일을 전혀 알 수 없군요.",
+  "text": "네, 그런 기록이 남아 있기에 옛날 일을 전혀 알 수 없군요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 그런 기록이 남아 있었기에서 옛날 일을 자세히 알 수 있군요.",
+  "text": "네, 그런 기록이 남아 있었기에서 옛날 일을 자세히 알 수 있군요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "palacehan|경복궁은 전쟁 때 불에 탔지만 지금도 조금씩 복원하고 있어요.",
+  "text": "경복궁은 전쟁 때 불에 탔지만 지금도 조금씩 복원하고 있어요.",
+  "who": "palacehan",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "경복궁은 전쟁 때 불에 탔지만 지금도 조금씩 복원하고 있어요.",
+  "text": "경복궁은 전쟁 때 불에 탔지만 지금도 조금씩 복원하고 있어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "저는 세종대왕을 가장 존경해요. 한글을 만드신 것도 대단하지만, 저는 신분이 낮은 장영실 같은 사람도 능력만 있으면 일을 맡기셨다는 점이 제일 멋있다고 생각해요.",
+  "text": "저는 세종대왕을 가장 존경해요. 한글을 만드신 것도 대단하지만, 저는 신분이 낮은 장영실 같은 사람도 능력만 있으면 일을 맡기셨다는 점이 제일 멋있다고 생각해요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "palacehan|이제 수문장 교대식이 곧 시작해요. 광화문 앞에서 꼭 보고 가세요.",
+  "text": "이제 수문장 교대식이 곧 시작해요. 광화문 앞에서 꼭 보고 가세요.",
+  "who": "palacehan",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 재미있는 설명 정말 감사합니다!",
+  "text": "네, 재미있는 설명 정말 감사합니다!",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "아니요, 역사는 하나도 재미없었어요.",
+  "text": "아니요, 역사는 하나도 재미없었어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "shareoh|추운데 와 줘서 고마워요. 저는 나눔 단체에서 일하는 오은숙이에요.",
+  "text": "추운데 와 줘서 고마워요. 저는 나눔 단체에서 일하는 오은숙이에요.",
+  "who": "shareoh",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "shareoh|겨울마다 광화문 광장에서 나눔 행사를 해요. 저기 빨간 모금함에 모인 돈은 어려운 이웃에게 전해져요.",
+  "text": "겨울마다 광화문 광장에서 나눔 행사를 해요. 저기 빨간 모금함에 모인 돈은 어려운 이웃에게 전해져요.",
+  "who": "shareoh",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "shareoh|연탄 한 장이면 작은 방을 몇 시간 동안 따뜻하게 할 수 있어요.",
+  "text": "연탄 한 장이면 작은 방을 몇 시간 동안 따뜻하게 할 수 있어요.",
+  "who": "shareoh",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "연탄 한 장이면 작은 방을 몇 시간 동안 따뜻하게 할 수 있어요.",
+  "text": "연탄 한 장이면 작은 방을 몇 시간 동안 따뜻하게 할 수 있어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "shareoh|이번 주말에는 독거노인 댁에 연탄을 배달할 거예요. 혹시 같이 할 수 있어요?",
+  "text": "이번 주말에는 독거노인 댁에 연탄을 배달할 거예요. 혹시 같이 할 수 있어요?",
+  "who": "shareoh",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 좋아요. 무거운 것도 잘 들 수 있어요.",
+  "text": "네, 좋아요. 무거운 것도 잘 들 수 있어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "연탄은 맛있어요?",
+  "text": "연탄은 맛있어요?",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "shareoh|겨울에는 난방비 때문에 취약 계층이 특히 힘들어요.",
+  "text": "겨울에는 난방비 때문에 취약 계층이 특히 힘들어요.",
+  "who": "shareoh",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "shareoh|난방비가 올라서 연탄마저 사기 힘든 어르신이 많아요.",
+  "text": "난방비가 올라서 연탄마저 사기 힘든 어르신이 많아요.",
+  "who": "shareoh",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "난방비가 올라서 연탄마저 사기 힘든 어르신이 많아요.",
+  "text": "난방비가 올라서 연탄마저 사기 힘든 어르신이 많아요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "저런, 이렇게 추운데 난방마저 못 하시면 정말 힘드시겠어요.",
+  "text": "저런, 이렇게 추운데 난방마저 못 하시면 정말 힘드시겠어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "저런, 이렇게 추운데 난방마저 하시면 정말 힘드시겠어요.",
+  "text": "저런, 이렇게 추운데 난방마저 하시면 정말 힘드시겠어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "저런, 이렇게 추운데 난방마저가 못 하시면 정말 힘드시겠어요.",
+  "text": "저런, 이렇게 추운데 난방마저가 못 하시면 정말 힘드시겠어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "shareoh|매달 조금씩 후원해 주시는 분들의 온정 덕분에 우리 단체가 일할 수 있어요.",
+  "text": "매달 조금씩 후원해 주시는 분들의 온정 덕분에 우리 단체가 일할 수 있어요.",
+  "who": "shareoh",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "shareoh|올겨울은 작년보다 기부하는 사람이 조금 줄어든 듯해요.",
+  "text": "올겨울은 작년보다 기부하는 사람이 조금 줄어든 듯해요.",
+  "who": "shareoh",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "올겨울은 작년보다 기부하는 사람이 조금 줄어든 듯해요.",
+  "text": "올겨울은 작년보다 기부하는 사람이 조금 줄어든 듯해요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "shareoh|왜 그런 것 같아요?",
+  "text": "왜 그런 것 같아요?",
+  "who": "shareoh",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "물가가 많이 올라서 다들 여유가 없는 듯해요.",
+  "text": "물가가 많이 올라서 다들 여유가 없는 듯해요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "물가가 많이 올라서 다들 여유가 많은 듯해요.",
+  "text": "물가가 많이 올라서 다들 여유가 많은 듯해요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "물가가 많이 올라서 다들 여유가 없을 듯해서요.",
+  "text": "물가가 많이 올라서 다들 여유가 없을 듯해서요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "shareoh|작은 돈이라도 많은 사람이 동참하면 큰 힘이 돼요.",
+  "text": "작은 돈이라도 많은 사람이 동참하면 큰 힘이 돼요.",
+  "who": "shareoh",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "작은 돈이라도 많은 사람이 동참하면 큰 힘이 돼요.",
+  "text": "작은 돈이라도 많은 사람이 동참하면 큰 힘이 돼요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "저는 대학생이라서 돈이 많지 않아요. 그래도 한 달 동안 커피를 사 마시는 대신 돈을 모았어요. 그 돈으로 오늘 광장에 있는 모금함에 기부했어요. 작은 돈이지만 마음이 정말 따뜻해졌어요.",
+  "text": "저는 대학생이라서 돈이 많지 않아요. 그래도 한 달 동안 커피를 사 마시는 대신 돈을 모았어요. 그 돈으로 오늘 광장에 있는 모금함에 기부했어요. 작은 돈이지만 마음이 정말 따뜻해졌어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "shareoh|그럼 토요일 아침에 광장에서 만나요. 따뜻하게 입고 오세요!",
+  "text": "그럼 토요일 아침에 광장에서 만나요. 따뜻하게 입고 오세요!",
+  "who": "shareoh",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 친구들한테도 같이 동참하자고 할게요!",
+  "text": "네, 친구들한테도 같이 동참하자고 할게요!",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 그런데 저는 안 갈 거예요.",
+  "text": "네, 그런데 저는 안 갈 거예요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
   "key": "네",
   "text": "네",
   "who": "",
@@ -22338,6 +22950,300 @@
   "region": "sokcho"
  },
  {
+  "key": "언론",
+  "text": "언론",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "가짜 뉴스",
+  "text": "가짜 뉴스",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "여론",
+  "text": "여론",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "출처",
+  "text": "출처",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "사실 확인",
+  "text": "사실 확인",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "왜곡하다",
+  "text": "왜곡하다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "편향되다",
+  "text": "편향되다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "신뢰하다",
+  "text": "신뢰하다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "비판적",
+  "text": "비판적",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "민원",
+  "text": "민원",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "발급하다",
+  "text": "발급하다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "증명서",
+  "text": "증명서",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "수수료",
+  "text": "수수료",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "담당자",
+  "text": "담당자",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "구비 서류",
+  "text": "구비 서류",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "무인 발급기",
+  "text": "무인 발급기",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "처리하다",
+  "text": "처리하다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "위임장",
+  "text": "위임장",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "조선 시대",
+  "text": "조선 시대",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "임금",
+  "text": "임금",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "백성",
+  "text": "백성",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "창제하다",
+  "text": "창제하다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "업적",
+  "text": "업적",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "침략",
+  "text": "침략",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "거북선",
+  "text": "거북선",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "복원하다",
+  "text": "복원하다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "실록",
+  "text": "실록",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "나눔",
+  "text": "나눔",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "후원하다",
+  "text": "후원하다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "모금",
+  "text": "모금",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "연탄",
+  "text": "연탄",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "취약 계층",
+  "text": "취약 계층",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "독거노인",
+  "text": "독거노인",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "난방비",
+  "text": "난방비",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "온정",
+  "text": "온정",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "동참하다",
+  "text": "동참하다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "광화문",
+  "text": "광화문",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "경복궁",
+  "text": "경복궁",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "근정전",
+  "text": "근정전",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "세종대왕",
+  "text": "세종대왕",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "이순신 장군",
+  "text": "이순신 장군",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "해치",
+  "text": "해치",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "청계천",
+  "text": "청계천",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "수문장 교대식",
+  "text": "수문장 교대식",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "붕어빵",
+  "text": "붕어빵",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "군밤",
+  "text": "군밤",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "가판대",
+  "text": "가판대",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "빛 축제",
+  "text": "빛 축제",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "직박구리",
+  "text": "직박구리",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
   "key": "학생이에요",
   "text": "학생이에요",
   "who": "",
@@ -29664,6 +30570,342 @@
   "region": "sokcho"
  },
  {
+  "key": "폭설이 내리는 가운데 행사가 열렸습니다",
+  "text": "폭설이 내리는 가운데 행사가 열렸습니다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "많은 시민이 지켜보는 가운데 행사가 시작됐어요",
+  "text": "많은 시민이 지켜보는 가운데 행사가 시작됐어요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "바쁘신 가운데 와 주셔서 감사합니다",
+  "text": "바쁘신 가운데 와 주셔서 감사합니다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "추위가 계속되는 가운데 감기 환자가 늘고 있습니다",
+  "text": "추위가 계속되는 가운데 감기 환자가 늘고 있습니다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "경기가 어려운 가운데 기부가 늘었습니다",
+  "text": "경기가 어려운 가운데 기부가 늘었습니다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "오는 가운데",
+  "text": "오는 가운데",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "바쁘신 가운데 와 주셔서 감사합니다.",
+  "text": "바쁘신 가운데 와 주셔서 감사합니다.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "조회 수가 많다고 해서 다 사실인 건 아니에요",
+  "text": "조회 수가 많다고 해서 다 사실인 건 아니에요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "유명한 사람이 말했다고 해서 무조건 믿으면 안 돼요",
+  "text": "유명한 사람이 말했다고 해서 무조건 믿으면 안 돼요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "비싸다고 해서 다 좋은 건 아니에요",
+  "text": "비싸다고 해서 다 좋은 건 아니에요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "한국 사람이라고 해서 다 김치를 좋아하는 건 아니에요",
+  "text": "한국 사람이라고 해서 다 김치를 좋아하는 건 아니에요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "한 번 실패했다고 해서 포기하지 마세요",
+  "text": "한 번 실패했다고 해서 포기하지 마세요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "예쁘다고 해서",
+  "text": "예쁘다고 해서",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "시험에 한 번 떨어졌다고 해서 포기하지 마세요.",
+  "text": "시험에 한 번 떨어졌다고 해서 포기하지 마세요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "주소를 변경하고자 왔습니다",
+  "text": "주소를 변경하고자 왔습니다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "외국인 주민을 돕고자 이 창구를 만들었어요",
+  "text": "외국인 주민을 돕고자 이 창구를 만들었어요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "증명서를 발급받고자 합니다",
+  "text": "증명서를 발급받고자 합니다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "더 많이 배우고자 대학원에 진학했어요",
+  "text": "더 많이 배우고자 대학원에 진학했어요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "환경을 보호하고자 일회용품을 줄이고 있습니다",
+  "text": "환경을 보호하고자 일회용품을 줄이고 있습니다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "발급받고자",
+  "text": "발급받고자",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "장학금에 대해 문의하고자 왔습니다.",
+  "text": "장학금에 대해 문의하고자 왔습니다.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "위임장이 필요하므로 미리 준비해 주십시오",
+  "text": "위임장이 필요하므로 미리 준비해 주십시오",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "서류가 부족하므로 내일 다시 오겠습니다",
+  "text": "서류가 부족하므로 내일 다시 오겠습니다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "길이 미끄러우므로 조심하시기 바랍니다",
+  "text": "길이 미끄러우므로 조심하시기 바랍니다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "점심시간에도 접수하므로 편하게 오세요",
+  "text": "점심시간에도 접수하므로 편하게 오세요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "공사 중이므로 출입을 금합니다",
+  "text": "공사 중이므로 출입을 금합니다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "미끄러우므로",
+  "text": "미끄러우므로",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "오늘은 공사 중이므로 엘리베이터를 이용할 수 없습니다.",
+  "text": "오늘은 공사 중이므로 엘리베이터를 이용할 수 없습니다.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "한글이야말로 세종대왕의 가장 큰 업적이에요",
+  "text": "한글이야말로 세종대왕의 가장 큰 업적이에요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "이순신 장군이야말로 나라를 지킨 영웅이에요",
+  "text": "이순신 장군이야말로 나라를 지킨 영웅이에요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "겨울이야말로 경복궁이 가장 아름다운 계절이에요",
+  "text": "겨울이야말로 경복궁이 가장 아름다운 계절이에요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "건강이야말로 가장 큰 재산이에요",
+  "text": "건강이야말로 가장 큰 재산이에요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "저야말로 감사합니다",
+  "text": "저야말로 감사합니다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "저야말로",
+  "text": "저야말로",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "건강이야말로 가장 중요해요.",
+  "text": "건강이야말로 가장 중요해요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "백성을 아끼는 마음이 컸기에 지금도 존경을 받아요",
+  "text": "백성을 아끼는 마음이 컸기에 지금도 존경을 받아요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "기록이 남아 있기에 옛날 일을 알 수 있어요",
+  "text": "기록이 남아 있기에 옛날 일을 알 수 있어요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "날씨가 춥기에 따뜻한 차를 준비했어요",
+  "text": "날씨가 춥기에 따뜻한 차를 준비했어요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "길이 막히기에 지하철을 탔어요",
+  "text": "길이 막히기에 지하철을 탔어요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "좋은 책이기에 친구에게도 추천했어요",
+  "text": "좋은 책이기에 친구에게도 추천했어요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "많기에",
+  "text": "많기에",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "비가 오기에 우산을 가지고 나갔어요.",
+  "text": "비가 오기에 우산을 가지고 나갔어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "올겨울은 기부하는 사람이 조금 줄어든 듯해요",
+  "text": "올겨울은 기부하는 사람이 조금 줄어든 듯해요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "다들 여유가 없는 듯해요",
+  "text": "다들 여유가 없는 듯해요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "밖에 눈이 오는 듯해요",
+  "text": "밖에 눈이 오는 듯해요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "내일은 더 추울 듯해요",
+  "text": "내일은 더 추울 듯해요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "그 사람은 이미 집에 간 듯합니다",
+  "text": "그 사람은 이미 집에 간 듯합니다",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "올 듯해요",
+  "text": "올 듯해요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "그분은 지금 바쁜 듯해요.",
+  "text": "그분은 지금 바쁜 듯해요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "연탄마저 사기 힘든 어르신이 많아요",
+  "text": "연탄마저 사기 힘든 어르신이 많아요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "추운데 난방마저 못 하면 정말 힘들어요",
+  "text": "추운데 난방마저 못 하면 정말 힘들어요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "비가 오는데 바람마저 불어요",
+  "text": "비가 오는데 바람마저 불어요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "마지막 희망마저 사라졌어요",
+  "text": "마지막 희망마저 사라졌어요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "가장 친한 친구마저 이사를 갔어요",
+  "text": "가장 친한 친구마저 이사를 갔어요",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "마저",
+  "text": "마저",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "남동생마저 유학을 갔어요.",
+  "text": "남동생마저 유학을 갔어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
   "key": "학생이에요?",
   "text": "학생이에요?",
   "who": "",
@@ -31116,6 +32358,66 @@
   "region": "sokcho"
  },
  {
+  "key": "이 뉴스 정말이에요? 친구가 보내 줬는데요.",
+  "text": "이 뉴스 정말이에요? 친구가 보내 줬는데요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "글쎄요, 친구가 보냈다고 해서 다 사실은 아니니까 출처부터 확인해 봐요.",
+  "text": "글쎄요, 친구가 보냈다고 해서 다 사실은 아니니까 출처부터 확인해 봐요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "주소를 바꾸려면 어디로 가야 해요?",
+  "text": "주소를 바꾸려면 어디로 가야 해요?",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "민원실 3번 창구로 가시면 담당자가 처리해 드릴 거예요.",
+  "text": "민원실 3번 창구로 가시면 담당자가 처리해 드릴 거예요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "세종대왕은 왜 이렇게 존경을 받아요?",
+  "text": "세종대왕은 왜 이렇게 존경을 받아요?",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "백성을 위해 한글을 창제했기에 지금도 존경을 받아요.",
+  "text": "백성을 위해 한글을 창제했기에 지금도 존경을 받아요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "요즘 모금함에 돈이 잘 안 모인다면서요?",
+  "text": "요즘 모금함에 돈이 잘 안 모인다면서요?",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "네, 물가가 올라서 다들 여유가 없는 듯해요.",
+  "text": "네, 물가가 올라서 다들 여유가 없는 듯해요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "경복궁에서 안내 말씀 드립니다. 오늘은 눈이 많이 내려 길이 미끄러우므로 천천히 걸어 주시기 바랍니다. 오후 2시 수문장 교대식은 예정대로 진행되며, 근정전 앞 일부 구역은 눈을 치우는 동안 출입이 제한됩니다.",
+  "text": "경복궁에서 안내 말씀 드립니다. 오늘은 눈이 많이 내려 길이 미끄러우므로 천천히 걸어 주시기 바랍니다. 오후 2시 수문장 교대식은 예정대로 진행되며, 근정전 앞 일부 구역은 눈을 치우는 동안 출입이 제한됩니다.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "저는 동네 주민센터에서 주말마다 외국인 주민을 돕는 봉사를 하고 있어요. 처음에는 서류 작성만 도와드렸는데, 요즘은 가짜 뉴스 때문에 불안해하는 분들이 많아서 믿을 수 있는 정보를 찾는 방법도 알려 드리고 있어요.",
+  "text": "저는 동네 주민센터에서 주말마다 외국인 주민을 돕는 봉사를 하고 있어요. 처음에는 서류 작성만 도와드렸는데, 요즘은 가짜 뉴스 때문에 불안해하는 분들이 많아서 믿을 수 있는 정보를 찾는 방법도 알려 드리고 있어요.",
+  "who": "",
+  "region": "gwanghwamun"
+ },
+ {
   "key": "ijang|안녕하세요. 저는 이장이에요.",
   "text": "안녕하세요. 저는 이장이에요.",
   "who": "ijang",
@@ -31404,6 +32706,18 @@
   "region": "sokcho"
  },
  {
+  "key": "sumunjang|멈추시오! 하하, 놀랐지요? 나는 수문장 교대식에서 수문장 역할을 하는 배우 문태식이에요.",
+  "text": "멈추시오! 하하, 놀랐지요? 나는 수문장 교대식에서 수문장 역할을 하는 배우 문태식이에요.",
+  "who": "sumunjang",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "sumunjang|옛날에는 암호를 맞혀야 궁궐에 들어갈 수 있었어요. 오늘은 암호 대신 시험을 봐요. 자, 시작해 볼까요?",
+  "text": "옛날에는 암호를 맞혀야 궁궐에 들어갈 수 있었어요. 오늘은 암호 대신 시험을 봐요. 자, 시작해 볼까요?",
+  "who": "sumunjang",
+  "region": "gwanghwamun"
+ },
+ {
   "key": "ijang|먼저 네 가지를 배워요!",
   "text": "먼저 네 가지를 배워요!",
   "who": "ijang",
@@ -31636,6 +32950,18 @@
   "text": "가을의 속초와 설악산",
   "who": "",
   "region": "sokcho"
+ },
+ {
+  "key": "sumunjang|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "sumunjang",
+  "region": "gwanghwamun"
+ },
+ {
+  "key": "눈 내리는 광화문",
+  "text": "눈 내리는 광화문",
+  "who": "",
+  "region": "gwanghwamun"
  },
  {
   "key": "합격이에요! 축하해요!",
