@@ -42,6 +42,7 @@ VOICES = {
     'rangerchoi': (H, 4, 2), 'climateyoon': (F, 2, 4), 'cleanerjo': (M, -6, -10), 'pensionlee': (F, -4, -4), 'abaigran': (F, -14, -20),
     'deskjin': (H, 2, 6), 'minwonyu': (F, 4, 2), 'palacehan': (M, -4, -8), 'shareoh': (F, -6, -6), 'sumunjang': (M, -2, -14),
     'teamaster': (F, -2, -4), 'farmerkang': (M, 6, 4), 'grandmajeong': (F, -14, -20), 'livepark': (F, 8, 10), 'icecreamkim': (H, 4, 2),
+    'editoryoo': (F, 0, 2), 'authorbaek': (H, 2, 0), 'bookcafeshin': (F, 6, 8), 'latebloomer': (M, -12, -16), 'printerjung': (M, -2, -6),
 }
 SLOW = -34  # đọc chậm: giảm thêm
 

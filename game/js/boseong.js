@@ -366,7 +366,7 @@ Object.assign(QUEST, {
   generation: { text: 'Nghe bà Sunja kể chuyện đồi chè ba đời', npc: 'grandmajeong' },
   localtrade: { text: 'Gặp chị Seoyun đang chuẩn bị phát trực tiếp bán trà', npc: 'livepark' },
   test_boseong: { text: 'Làm bài thi thử ở quán kem trà xanh của anh Junho', npc: 'icecreamkim' },
-  done_boseong: { text: 'Bạn đã học xong Vùng 26. Các vùng TOPIK 4 tiếp theo sẽ sớm mở', npc: null }
+  done_boseong: { text: 'Bạn đã học xong Vùng 26. Đi xe buýt ở cổng phía đông lên Paju, tới Vùng 27 (thành phố sách Paju)', npc: null }
 });
 
 TEST_INTRO.boseong = [
