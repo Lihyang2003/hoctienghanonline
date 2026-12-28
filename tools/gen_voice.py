@@ -47,6 +47,7 @@ VOICES = {
     'officerhan': (F, 0, 2), 'lawyernam': (M, 0, -2), 'momyoon': (F, 4, 6), 'linguistkang': (F, -2, -4), 'bikejeon': (H, -12, -16),
     'curatorbaek': (F, 2, 6), 'poetmoon': (F, -4, -2), 'singerim': (F, -10, -18), 'profkwon': (M, -4, -6), 'gogumaoh': (H, -8, -12),
     'doctorseong': (M, 0, 2), 'counselorna': (F, -2, -4), 'researcherpyo': (M, 4, 6), 'guidejin': (F, -8, -14), 'sweeperguk': (H, -6, -10),
+    'diplomatyoo': (F, -6, -10), 'mentorthu': (F, 2, 4), 'fisherseo': (H, -4, -8), 'teacherbang': (M, 0, 2), 'captainmo': (H, -2, -6),
 }
 SLOW = -34  # đọc chậm: giảm thêm
 

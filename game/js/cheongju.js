@@ -366,7 +366,7 @@ Object.assign(QUEST, {
   biotech: { text: 'Gặp anh Junseo trước khu khoa học sinh học Osong', npc: 'researcherpyo' },
   printing: { text: 'Nghe bà Okhee thuyết minh trước Bảo tàng in cổ', npc: 'guidejin' },
   test_cheongju: { text: 'Làm bài thi thử với chú Haksu đang quét tuyết trên quảng trường', npc: 'sweeperguk' },
-  done_cheongju: { text: 'Bạn đã học xong Vùng 31. Vùng 32 sẽ sớm mở', npc: null }
+  done_cheongju: { text: 'Bạn đã học xong Vùng 31. Đi tàu KTX ở cổng phía đông tới Vùng 32 (Mokpo, thành phố cảng giữa mùa đông)', npc: null }
 });
 
 TEST_INTRO.cheongju = [
