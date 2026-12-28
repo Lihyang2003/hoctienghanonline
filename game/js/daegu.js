@@ -362,7 +362,7 @@ Object.assign(QUEST, {
   mindcare: { text: 'Trò chuyện với chị Seoyeon ở trung tâm tư vấn tâm lý', npc: 'counselmin' },
   heatwave: { text: 'Vào điểm tránh nóng nghe chú Dongsu dặn cách giữ sức khỏe mùa hè', npc: 'shelterkang' },
   test_daegu: { text: 'Làm bài thi thử với ông Jeongman ở chợ thuốc Bắc', npc: 'herbmaster' },
-  done_daegu: { text: 'Bạn đã học xong Vùng 23. Các vùng TOPIK 4 tiếp theo sẽ sớm mở', npc: null }
+  done_daegu: { text: 'Bạn đã học xong Vùng 23. Đi xe buýt cao tốc ở cổng phía đông tới Vùng 24 (Sokcho)', npc: null }
 });
 
 TEST_INTRO.daegu = [
