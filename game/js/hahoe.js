@@ -370,7 +370,7 @@ Object.assign(QUEST, {
   maskdance: { text: 'Xem múa mặt nạ cùng anh Minjae ở sân diễn', npc: 'talminjae' },
   herbal: { text: 'Đến phòng khám Đông y để bác sĩ Yunjeong bắt mạch', npc: 'hanuiheo' },
   test_hahoe: { text: 'Thi thử với ông lái đò Deoksu ở bến đò', npc: 'ferryjang' },
-  done_hahoe: { text: 'Bạn đã học xong Vùng 20. Các vùng tiếp theo của TOPIK 3 sẽ sớm mở', npc: null }
+  done_hahoe: { text: 'Bạn đã học xong Vùng 20. Đi xe buýt ở cổng phía đông tới Vùng 21 (Chuncheon)', npc: null }
 });
 
 TEST_INTRO.hahoe = [

@@ -11868,6 +11868,666 @@
   "region": "hahoe"
  },
  {
+  "key": "bankseo|어서 오세요. 은행원 서지원입니다. 무엇을 도와드릴까요?",
+  "text": "어서 오세요. 은행원 서지원입니다. 무엇을 도와드릴까요?",
+  "who": "bankseo",
+  "region": "chuncheon"
+ },
+ {
+  "key": "bankseo|매달 월급의 일부를 적금에 넣는 사람이 많아요.",
+  "text": "매달 월급의 일부를 적금에 넣는 사람이 많아요.",
+  "who": "bankseo",
+  "region": "chuncheon"
+ },
+ {
+  "key": "매달 월급의 일부를 적금에 넣는 사람이 많아요.",
+  "text": "매달 월급의 일부를 적금에 넣는 사람이 많아요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "저도 적금을 들고 싶은데요. 어떻게 하면 돼요?",
+  "text": "저도 적금을 들고 싶은데요. 어떻게 하면 돼요?",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "적금이 맛있어요.",
+  "text": "적금이 맛있어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "bankseo|1년짜리 적금은 이자가 1년에 3.5%예요. 매달 조금씩 넣으면 1년 후에 목돈이 돼요.",
+  "text": "1년짜리 적금은 이자가 1년에 3.5%예요. 매달 조금씩 넣으면 1년 후에 목돈이 돼요.",
+  "who": "bankseo",
+  "region": "chuncheon"
+ },
+ {
+  "key": "bankseo|손님은 왜 적금을 들기로 하셨어요?",
+  "text": "손님은 왜 적금을 들기로 하셨어요?",
+  "who": "bankseo",
+  "region": "chuncheon"
+ },
+ {
+  "key": "오래 고민한 끝에 1년짜리 적금을 들기로 했어요.",
+  "text": "오래 고민한 끝에 1년짜리 적금을 들기로 했어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "오래 고민하는 끝에 1년짜리 적금을 들기로 했어요.",
+  "text": "오래 고민하는 끝에 1년짜리 적금을 들기로 했어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "오래 고민한 끝에 적금을 안 들기로 했어요.",
+  "text": "오래 고민한 끝에 적금을 안 들기로 했어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "bankseo|잘 생각하셨어요. 저도 처음 입사했을 때 적금을 들었어요.",
+  "text": "잘 생각하셨어요. 저도 처음 입사했을 때 적금을 들었어요.",
+  "who": "bankseo",
+  "region": "chuncheon"
+ },
+ {
+  "key": "bankseo|1년 동안 꾸준히 저축한 끝에 목돈을 모았어요.",
+  "text": "1년 동안 꾸준히 저축한 끝에 목돈을 모았어요.",
+  "who": "bankseo",
+  "region": "chuncheon"
+ },
+ {
+  "key": "1년 동안 꾸준히 저축한 끝에 목돈을 모았어요.",
+  "text": "1년 동안 꾸준히 저축한 끝에 목돈을 모았어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "bankseo|그런데 요즘 젊은 사람들은 비싼 물건을 할부로 많이 사요. 그러면 돈을 모으기가 어려워요.",
+  "text": "그런데 요즘 젊은 사람들은 비싼 물건을 할부로 많이 사요. 그러면 돈을 모으기가 어려워요.",
+  "who": "bankseo",
+  "region": "chuncheon"
+ },
+ {
+  "key": "bankseo|할부로 사 봤자 결국 이자까지 다 내야 해요.",
+  "text": "할부로 사 봤자 결국 이자까지 다 내야 해요.",
+  "who": "bankseo",
+  "region": "chuncheon"
+ },
+ {
+  "key": "할부로 사 봤자 결국 이자까지 다 내야 해요.",
+  "text": "할부로 사 봤자 결국 이자까지 다 내야 해요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "bankseo|저도 예전에는 돈을 낭비하고 나서 많이 후회했어요.",
+  "text": "저도 예전에는 돈을 낭비하고 나서 많이 후회했어요.",
+  "who": "bankseo",
+  "region": "chuncheon"
+ },
+ {
+  "key": "돈을 낭비하고 나서 후회해 봤자 소용없어요.",
+  "text": "돈을 낭비하고 나서 후회해 봤자 소용없어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "돈을 낭비하고 나서 후회해 봤자 소용있어요.",
+  "text": "돈을 낭비하고 나서 후회해 봤자 소용있어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "돈을 낭비하고 나서 후회한 봤자 소용없어요.",
+  "text": "돈을 낭비하고 나서 후회한 봤자 소용없어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "bankseo|가계부를 쓰면 생활비가 어디에 나가는지 알 수 있어요.",
+  "text": "가계부를 쓰면 생활비가 어디에 나가는지 알 수 있어요.",
+  "who": "bankseo",
+  "region": "chuncheon"
+ },
+ {
+  "key": "가계부를 쓰면 생활비가 어디에 나가는지 알 수 있어요.",
+  "text": "가계부를 쓰면 생활비가 어디에 나가는지 알 수 있어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "bankseo|커피값처럼 작은 돈부터 절약해 보세요. 한 달이면 생각보다 많이 모여요.",
+  "text": "커피값처럼 작은 돈부터 절약해 보세요. 한 달이면 생각보다 많이 모여요.",
+  "who": "bankseo",
+  "region": "chuncheon"
+ },
+ {
+  "key": "네, 오늘부터 가계부를 쓰면서 생활비를 절약해 볼게요.",
+  "text": "네, 오늘부터 가계부를 쓰면서 생활비를 절약해 볼게요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "네, 오늘부터 돈을 낭비해 볼게요.",
+  "text": "네, 오늘부터 돈을 낭비해 볼게요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "저는 생활비를 절약하려고 점심에 도시락을 싸 가요. 그리고 커피는 회사에서 마셔요. 그렇게 아낀 돈은 모두 적금에 넣어요.",
+  "text": "저는 생활비를 절약하려고 점심에 도시락을 싸 가요. 그리고 커피는 회사에서 마셔요. 그렇게 아낀 돈은 모두 적금에 넣어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "bankseo|적금 가입이 다 끝났어요. 1년 후에 목돈을 찾으러 꼭 오세요.",
+  "text": "적금 가입이 다 끝났어요. 1년 후에 목돈을 찾으러 꼭 오세요.",
+  "who": "bankseo",
+  "region": "chuncheon"
+ },
+ {
+  "key": "감사합니다. 1년 동안 열심히 모아 볼게요!",
+  "text": "감사합니다. 1년 동안 열심히 모아 볼게요!",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "네, 할부로 살게요.",
+  "text": "네, 할부로 살게요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "guidekang|반가워요! 저는 관광 가이드 강준호예요. 오늘은 드라마 촬영지를 같이 둘러볼 거예요.",
+  "text": "반가워요! 저는 관광 가이드 강준호예요. 오늘은 드라마 촬영지를 같이 둘러볼 거예요.",
+  "who": "guidekang",
+  "region": "chuncheon"
+ },
+ {
+  "key": "guidekang|한국 드라마 덕분에 한류가 전 세계에서 인기를 끌고 있어요.",
+  "text": "한국 드라마 덕분에 한류가 전 세계에서 인기를 끌고 있어요.",
+  "who": "guidekang",
+  "region": "chuncheon"
+ },
+ {
+  "key": "한국 드라마 덕분에 한류가 전 세계에서 인기를 끌고 있어요.",
+  "text": "한국 드라마 덕분에 한류가 전 세계에서 인기를 끌고 있어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "맞아요. 베트남에서도 한국 드라마가 정말 인기가 많아요.",
+  "text": "맞아요. 베트남에서도 한국 드라마가 정말 인기가 많아요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "한류가 추워요.",
+  "text": "한류가 추워요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "guidekang|두 주인공이 처음 만난 곳이 바로 이 섬이에요.",
+  "text": "두 주인공이 처음 만난 곳이 바로 이 섬이에요.",
+  "who": "guidekang",
+  "region": "chuncheon"
+ },
+ {
+  "key": "두 주인공이 처음 만난 곳이 바로 이 섬이에요.",
+  "text": "두 주인공이 처음 만난 곳이 바로 이 섬이에요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "guidekang|이 섬은 오래전에 방송된 드라마의 촬영지로 유명해졌어요. 그 뒤로 외국 관광객이 많이 찾아와요.",
+  "text": "이 섬은 오래전에 방송된 드라마의 촬영지로 유명해졌어요. 그 뒤로 외국 관광객이 많이 찾아와요.",
+  "who": "guidekang",
+  "region": "chuncheon"
+ },
+ {
+  "key": "그래서 외국 사람들이 이렇게 많군요!",
+  "text": "그래서 외국 사람들이 이렇게 많군요!",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "그래서 섬이 작군요.",
+  "text": "그래서 섬이 작군요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "guidekang|좋은 드라마는 오래 기억에 남기 마련이에요.",
+  "text": "좋은 드라마는 오래 기억에 남기 마련이에요.",
+  "who": "guidekang",
+  "region": "chuncheon"
+ },
+ {
+  "key": "좋은 드라마는 오래 기억에 남기 마련이에요.",
+  "text": "좋은 드라마는 오래 기억에 남기 마련이에요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "guidekang|보세요, 겨울인데도 사진을 찍는 사람들이 이렇게 많아요. 왜 그럴까요?",
+  "text": "보세요, 겨울인데도 사진을 찍는 사람들이 이렇게 많아요. 왜 그럴까요?",
+  "who": "guidekang",
+  "region": "chuncheon"
+ },
+ {
+  "key": "유명한 촬영지에는 팬들이 모이기 마련이에요.",
+  "text": "유명한 촬영지에는 팬들이 모이기 마련이에요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "유명한 촬영지에는 팬들이 모이기 마련해요.",
+  "text": "유명한 촬영지에는 팬들이 모이기 마련해요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "유명한 촬영지에는 팬들이 모일 셈이에요.",
+  "text": "유명한 촬영지에는 팬들이 모일 셈이에요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "guidekang|이 길이 바로 그 명장면을 찍은 곳이에요. 두 사람이 눈 덮인 길을 함께 걸어요.",
+  "text": "이 길이 바로 그 명장면을 찍은 곳이에요. 두 사람이 눈 덮인 길을 함께 걸어요.",
+  "who": "guidekang",
+  "region": "chuncheon"
+ },
+ {
+  "key": "guidekang|줄거리를 다 알더라도 이 명장면은 볼 때마다 감동적이에요.",
+  "text": "줄거리를 다 알더라도 이 명장면은 볼 때마다 감동적이에요.",
+  "who": "guidekang",
+  "region": "chuncheon"
+ },
+ {
+  "key": "줄거리를 다 알더라도 이 명장면은 볼 때마다 감동적이에요.",
+  "text": "줄거리를 다 알더라도 이 명장면은 볼 때마다 감동적이에요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "guidekang|요즘 저는 새로 시작한 드라마를 보는데, 다음 주가 마지막 회라서 벌써 아쉬워요.",
+  "text": "요즘 저는 새로 시작한 드라마를 보는데, 다음 주가 마지막 회라서 벌써 아쉬워요.",
+  "who": "guidekang",
+  "region": "chuncheon"
+ },
+ {
+  "key": "드라마가 끝나더라도 여운은 오래 남을 거예요.",
+  "text": "드라마가 끝나더라도 여운은 오래 남을 거예요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "드라마가 끝나더라도 여운은 오래 남았어요.",
+  "text": "드라마가 끝나더라도 여운은 오래 남았어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "드라마가 끝난더라도 여운은 오래 남을 거예요.",
+  "text": "드라마가 끝난더라도 여운은 오래 남을 거예요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "저는 고등학교 때 한국 드라마를 보고 한국어 공부를 시작했어요. 주인공들이 하는 말을 자막 없이 알아듣고 싶었거든요. 지금은 드라마를 자막 없이 볼 수 있어요.",
+  "text": "저는 고등학교 때 한국 드라마를 보고 한국어 공부를 시작했어요. 주인공들이 하는 말을 자막 없이 알아듣고 싶었거든요. 지금은 드라마를 자막 없이 볼 수 있어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "guidekang|오늘 투어는 여기까지예요. 저기 선착장에서 배를 타면 섬 안쪽도 구경할 수 있어요.",
+  "text": "오늘 투어는 여기까지예요. 저기 선착장에서 배를 타면 섬 안쪽도 구경할 수 있어요.",
+  "who": "guidekang",
+  "region": "chuncheon"
+ },
+ {
+  "key": "오늘 정말 즐거웠어요. 드라마를 다시 보고 싶어졌어요!",
+  "text": "오늘 정말 즐거웠어요. 드라마를 다시 보고 싶어졌어요!",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "네, 배가 맛있어요.",
+  "text": "네, 배가 맛있어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "driveback|안녕하세요. 운전 강사 백경수입니다. 오늘 처음 연습하러 왔죠?",
+  "text": "안녕하세요. 운전 강사 백경수입니다. 오늘 처음 연습하러 왔죠?",
+  "who": "driveback",
+  "region": "chuncheon"
+ },
+ {
+  "key": "운전면허를 따려고 요즘 매일 운전 연습을 하고 있어요.",
+  "text": "운전면허를 따려고 요즘 매일 운전 연습을 하고 있어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "운전면허가 따려고 요즘 매일 운전 연습을 하고 있어요.",
+  "text": "운전면허가 따려고 요즘 매일 운전 연습을 하고 있어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "driveback|아시다시피 운전면허 시험은 세 가지로 나뉘어요.",
+  "text": "아시다시피 운전면허 시험은 세 가지로 나뉘어요.",
+  "who": "driveback",
+  "region": "chuncheon"
+ },
+ {
+  "key": "아시다시피 운전면허 시험은 세 가지로 나뉘어요.",
+  "text": "아시다시피 운전면허 시험은 세 가지로 나뉘어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "driveback|필기시험, 기능 시험, 그리고 도로 주행 시험이에요. 필기시험은 벌써 합격했다고 들었어요.",
+  "text": "필기시험, 기능 시험, 그리고 도로 주행 시험이에요. 필기시험은 벌써 합격했다고 들었어요.",
+  "who": "driveback",
+  "region": "chuncheon"
+ },
+ {
+  "key": "driveback|보시다시피 이 차선은 버스만 다닐 수 있어요.",
+  "text": "보시다시피 이 차선은 버스만 다닐 수 있어요.",
+  "who": "driveback",
+  "region": "chuncheon"
+ },
+ {
+  "key": "보시다시피 이 차선은 버스만 다닐 수 있어요.",
+  "text": "보시다시피 이 차선은 버스만 다닐 수 있어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "driveback|깜빡이를 켜지 않고 갑자기 끼어들면 위험해요.",
+  "text": "깜빡이를 켜지 않고 갑자기 끼어들면 위험해요.",
+  "who": "driveback",
+  "region": "chuncheon"
+ },
+ {
+  "key": "깜빡이를 켜지 않고 갑자기 끼어들면 위험해요.",
+  "text": "깜빡이를 켜지 않고 갑자기 끼어들면 위험해요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "네, 차선을 바꿀 때는 꼭 깜빡이를 켤게요.",
+  "text": "네, 차선을 바꿀 때는 꼭 깜빡이를 켤게요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "네, 갑자기 끼어들게요.",
+  "text": "네, 갑자기 끼어들게요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "driveback|과속하면 큰 사고가 나는 수가 있어요.",
+  "text": "과속하면 큰 사고가 나는 수가 있어요.",
+  "who": "driveback",
+  "region": "chuncheon"
+ },
+ {
+  "key": "과속하면 큰 사고가 나는 수가 있어요.",
+  "text": "과속하면 큰 사고가 나는 수가 있어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "driveback|출발하기 전에 제일 먼저 해야 할 게 뭐예요? 그리고 그걸 안 하면 어떻게 돼요?",
+  "text": "출발하기 전에 제일 먼저 해야 할 게 뭐예요? 그리고 그걸 안 하면 어떻게 돼요?",
+  "who": "driveback",
+  "region": "chuncheon"
+ },
+ {
+  "key": "안전벨트를 안 매면 벌금을 내는 수가 있어요.",
+  "text": "안전벨트를 안 매면 벌금을 내는 수가 있어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "안전벨트를 안 매면 벌금을 낼 수가 없어요.",
+  "text": "안전벨트를 안 매면 벌금을 낼 수가 없어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "안전벨트를 안 매면 벌금을 낸 수가 있어요.",
+  "text": "안전벨트를 안 매면 벌금을 낸 수가 있어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "driveback|신호 위반, 과속, 졸음운전은 모두 큰 사고로 이어질 수 있어요. 졸리면 꼭 쉬었다 가세요.",
+  "text": "신호 위반, 과속, 졸음운전은 모두 큰 사고로 이어질 수 있어요. 졸리면 꼭 쉬었다 가세요.",
+  "who": "driveback",
+  "region": "chuncheon"
+ },
+ {
+  "key": "네, 안전 운전을 꼭 할게요.",
+  "text": "네, 안전 운전을 꼭 할게요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "네, 졸리면 더 빨리 달릴게요.",
+  "text": "네, 졸리면 더 빨리 달릴게요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "driveback|마지막으로 주차 연습을 해 볼게요. 뒤를 잘 보면서 천천히 들어가세요.",
+  "text": "마지막으로 주차 연습을 해 볼게요. 뒤를 잘 보면서 천천히 들어가세요.",
+  "who": "driveback",
+  "region": "chuncheon"
+ },
+ {
+  "key": "주차가 제일 어렵네요. 한 번만 더 해 볼게요.",
+  "text": "주차가 제일 어렵네요. 한 번만 더 해 볼게요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "주차가 제일 맛있네요.",
+  "text": "주차가 제일 맛있네요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "어제 학원에 늦을까 봐 급하게 운전하다가 신호 위반을 했어요. 결국 벌금을 6만 원이나 냈어요. 이제부터는 조금 늦더라도 천천히 갈 거예요.",
+  "text": "어제 학원에 늦을까 봐 급하게 운전하다가 신호 위반을 했어요. 결국 벌금을 6만 원이나 냈어요. 이제부터는 조금 늦더라도 천천히 갈 거예요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "driveback|오늘 연습 잘했어요. 이 정도면 다음 주 도로 주행 시험도 문제없을 거예요.",
+  "text": "오늘 연습 잘했어요. 이 정도면 다음 주 도로 주행 시험도 문제없을 거예요.",
+  "who": "driveback",
+  "region": "chuncheon"
+ },
+ {
+  "key": "감사합니다, 선생님. 꼭 한 번에 합격할게요!",
+  "text": "감사합니다, 선생님. 꼭 한 번에 합격할게요!",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "네, 과속할게요.",
+  "text": "네, 과속할게요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "teacherim|졸업 축하해요! 오늘 정말 멋있네요. 시간이 이렇게 빨리 지나갈 줄 몰랐어요.",
+  "text": "졸업 축하해요! 오늘 정말 멋있네요. 시간이 이렇게 빨리 지나갈 줄 몰랐어요.",
+  "who": "teacherim",
+  "region": "chuncheon"
+ },
+ {
+  "key": "teacherim|드디어 오늘 한국어학당 졸업식이 열려요.",
+  "text": "드디어 오늘 한국어학당 졸업식이 열려요.",
+  "who": "teacherim",
+  "region": "chuncheon"
+ },
+ {
+  "key": "드디어 오늘 한국어학당 졸업식이 열려요.",
+  "text": "드디어 오늘 한국어학당 졸업식이 열려요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "teacherim|이건 선생님이 준비한 꽃다발이에요. 그동안 정말 수고 많았어요.",
+  "text": "이건 선생님이 준비한 꽃다발이에요. 그동안 정말 수고 많았어요.",
+  "who": "teacherim",
+  "region": "chuncheon"
+ },
+ {
+  "key": "감사합니다, 선생님. 정말 예뻐요!",
+  "text": "감사합니다, 선생님. 정말 예뻐요!",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "꽃다발이 시끄러워요.",
+  "text": "꽃다발이 시끄러워요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "teacherim|여기서 보낸 시간은 평생 좋은 추억으로 남을 거예요.",
+  "text": "여기서 보낸 시간은 평생 좋은 추억으로 남을 거예요.",
+  "who": "teacherim",
+  "region": "chuncheon"
+ },
+ {
+  "key": "여기서 보낸 시간은 평생 좋은 추억으로 남을 거예요.",
+  "text": "여기서 보낸 시간은 평생 좋은 추억으로 남을 거예요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "teacherim|한국어를 배우면서 아쉬운 점은 없었어요?",
+  "text": "한국어를 배우면서 아쉬운 점은 없었어요?",
+  "who": "teacherim",
+  "region": "chuncheon"
+ },
+ {
+  "key": "한국어를 좀 더 일찍 배웠더라면 좋았을 텐데요.",
+  "text": "한국어를 좀 더 일찍 배웠더라면 좋았을 텐데요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "한국어를 좀 더 일찍 배웠더라도 좋았을 텐데요.",
+  "text": "한국어를 좀 더 일찍 배웠더라도 좋았을 텐데요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "한국어를 좀 더 일찍 배우더라면 좋았을 텐데요.",
+  "text": "한국어를 좀 더 일찍 배우더라면 좋았을 텐데요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "선생님의 은혜를 잊지 않을게요. 많이 그리울 거예요.",
+  "text": "선생님의 은혜를 잊지 않을게요. 많이 그리울 거예요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "선생님이 그리워서 기뻐요.",
+  "text": "선생님이 그리워서 기뻐요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "teacherim|나도 여러분이 많이 그리울 거예요. 하지만 여러분이 열심히 해서 여기까지 온 거예요.",
+  "text": "나도 여러분이 많이 그리울 거예요. 하지만 여러분이 열심히 해서 여기까지 온 거예요.",
+  "who": "teacherim",
+  "region": "chuncheon"
+ },
+ {
+  "key": "teacherim|앞으로 어떻게 할 셈이에요?",
+  "text": "앞으로 어떻게 할 셈이에요?",
+  "who": "teacherim",
+  "region": "chuncheon"
+ },
+ {
+  "key": "앞으로 어떻게 할 셈이에요?",
+  "text": "앞으로 어떻게 할 셈이에요?",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "졸업하면 한국 회사에 취직할 셈이에요.",
+  "text": "졸업하면 한국 회사에 취직할 셈이에요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "졸업하면 한국 회사에 취직한 셈이에요.",
+  "text": "졸업하면 한국 회사에 취직한 셈이에요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "졸업하면 한국 회사에 취직할 셈했어요.",
+  "text": "졸업하면 한국 회사에 취직할 셈했어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "teacherim|좋은 결심이에요. 앞날이 밝을 거예요. 어디에 있더라도 한국어 공부는 계속하세요.",
+  "text": "좋은 결심이에요. 앞날이 밝을 거예요. 어디에 있더라도 한국어 공부는 계속하세요.",
+  "who": "teacherim",
+  "region": "chuncheon"
+ },
+ {
+  "key": "선생님을 만나지 못했더라면 여기까지 오지 못했을 거예요.",
+  "text": "선생님을 만나지 못했더라면 여기까지 오지 못했을 거예요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "한국에서 보낸 1년이 꿈처럼 지나갔어요. 친구들과 작별 인사를 하니까 눈물이 났어요. 사진을 더 많이 찍었더라면 좋았을 텐데 그게 제일 아쉬워요.",
+  "text": "한국에서 보낸 1년이 꿈처럼 지나갔어요. 친구들과 작별 인사를 하니까 눈물이 났어요. 사진을 더 많이 찍었더라면 좋았을 텐데 그게 제일 아쉬워요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "teacherim|자, 이제 원장님께 마지막으로 인사드리러 가요. 원장님이 마지막 시험을 준비하셨대요.",
+  "text": "자, 이제 원장님께 마지막으로 인사드리러 가요. 원장님이 마지막 시험을 준비하셨대요.",
+  "who": "teacherim",
+  "region": "chuncheon"
+ },
+ {
+  "key": "네, 선생님. 그동안 정말 감사했습니다!",
+  "text": "네, 선생님. 그동안 정말 감사했습니다!",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "네, 앞날이 추워요.",
+  "text": "네, 앞날이 추워요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
   "key": "네",
   "text": "네",
   "who": "",
@@ -18510,6 +19170,300 @@
   "region": "hahoe"
  },
  {
+  "key": "저축하다",
+  "text": "저축하다",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "적금",
+  "text": "적금",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "이자",
+  "text": "이자",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "목돈",
+  "text": "목돈",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "할부",
+  "text": "할부",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "낭비하다",
+  "text": "낭비하다",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "가계부",
+  "text": "가계부",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "생활비",
+  "text": "생활비",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "절약하다",
+  "text": "절약하다",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "한류",
+  "text": "한류",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "인기를 끌다",
+  "text": "인기를 끌다",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "촬영지",
+  "text": "촬영지",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "주인공",
+  "text": "주인공",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "팬",
+  "text": "팬",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "줄거리",
+  "text": "줄거리",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "명장면",
+  "text": "명장면",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "감동적이다",
+  "text": "감동적이다",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "여운이 남다",
+  "text": "여운이 남다",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "운전면허",
+  "text": "운전면허",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "차선",
+  "text": "차선",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "끼어들다",
+  "text": "끼어들다",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "과속",
+  "text": "과속",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "신호 위반",
+  "text": "신호 위반",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "벌금",
+  "text": "벌금",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "안전벨트",
+  "text": "안전벨트",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "졸음운전",
+  "text": "졸음운전",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "주차하다",
+  "text": "주차하다",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "졸업식",
+  "text": "졸업식",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "꽃다발",
+  "text": "꽃다발",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "추억",
+  "text": "추억",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "아쉽다",
+  "text": "아쉽다",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "은혜",
+  "text": "은혜",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "그립다",
+  "text": "그립다",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "작별 인사",
+  "text": "작별 인사",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "앞날",
+  "text": "앞날",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "결심하다",
+  "text": "결심하다",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "춘천",
+  "text": "춘천",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "의암호",
+  "text": "의암호",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "남이섬",
+  "text": "남이섬",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "닭갈비",
+  "text": "닭갈비",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "막국수",
+  "text": "막국수",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "한국어학당",
+  "text": "한국어학당",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "학사모",
+  "text": "학사모",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "운전학원",
+  "text": "운전학원",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "소양강 스카이워크",
+  "text": "소양강 스카이워크",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "케이블카",
+  "text": "케이블카",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "레일바이크",
+  "text": "레일바이크",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "눈꽃",
+  "text": "눈꽃",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "청둥오리",
+  "text": "청둥오리",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
   "key": "학생이에요",
   "text": "학생이에요",
   "who": "",
@@ -24504,6 +25458,336 @@
   "region": "hahoe"
  },
  {
+  "key": "오래 고민한 끝에 적금을 들기로 했어요",
+  "text": "오래 고민한 끝에 적금을 들기로 했어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "꾸준히 저축한 끝에 목돈을 모았어요",
+  "text": "꾸준히 저축한 끝에 목돈을 모았어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "여러 번 떨어진 끝에 드디어 합격했어요",
+  "text": "여러 번 떨어진 끝에 드디어 합격했어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "밤새 이야기한 끝에 화해했어요",
+  "text": "밤새 이야기한 끝에 화해했어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "긴 회의 끝에 계획이 정해졌어요",
+  "text": "긴 회의 끝에 계획이 정해졌어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "끝에",
+  "text": "끝에",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "오래 고민한 끝에 할부로 샀어요.",
+  "text": "오래 고민한 끝에 할부로 샀어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "할부로 사 봤자 이자까지 내야 해요",
+  "text": "할부로 사 봤자 이자까지 내야 해요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "후회해 봤자 소용없어요",
+  "text": "후회해 봤자 소용없어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "지금 가 봤자 은행은 문을 닫았을 거예요",
+  "text": "지금 가 봤자 은행은 문을 닫았을 거예요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "아무리 말해 봤자 동생은 안 들어요",
+  "text": "아무리 말해 봤자 동생은 안 들어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "비싸 봤자 만 원쯤일 거예요",
+  "text": "비싸 봤자 만 원쯤일 거예요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "뛰어가 봤자",
+  "text": "뛰어가 봤자",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "화를 내 봤자 달라지는 건 없어요.",
+  "text": "화를 내 봤자 달라지는 건 없어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "좋은 드라마는 오래 기억에 남기 마련이에요",
+  "text": "좋은 드라마는 오래 기억에 남기 마련이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "유명한 촬영지에는 팬들이 모이기 마련이에요",
+  "text": "유명한 촬영지에는 팬들이 모이기 마련이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "처음에는 누구나 실수하기 마련이에요",
+  "text": "처음에는 누구나 실수하기 마련이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "시간이 지나면 잊어버리기 마련이에요",
+  "text": "시간이 지나면 잊어버리기 마련이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "열심히 하면 좋은 결과가 있기 마련이에요",
+  "text": "열심히 하면 좋은 결과가 있기 마련이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "실수하기 마련이에요",
+  "text": "실수하기 마련이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "소문이 나면 사람들은 궁금해하기 마련이에요.",
+  "text": "소문이 나면 사람들은 궁금해하기 마련이에요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "줄거리를 알더라도 다시 보면 감동적이에요",
+  "text": "줄거리를 알더라도 다시 보면 감동적이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "드라마가 끝나더라도 여운은 남을 거예요",
+  "text": "드라마가 끝나더라도 여운은 남을 거예요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "바쁘더라도 아침은 꼭 드세요",
+  "text": "바쁘더라도 아침은 꼭 드세요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "비가 오더라도 행사는 열려요",
+  "text": "비가 오더라도 행사는 열려요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "힘들더라도 포기하지 마세요",
+  "text": "힘들더라도 포기하지 마세요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "바쁘더라도",
+  "text": "바쁘더라도",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "날씨가 춥더라도 남이섬에 갈 거예요.",
+  "text": "날씨가 춥더라도 남이섬에 갈 거예요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "아시다시피 시험은 세 가지로 나뉘어요",
+  "text": "아시다시피 시험은 세 가지로 나뉘어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "보시다시피 이 차선은 버스 전용이에요",
+  "text": "보시다시피 이 차선은 버스 전용이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "들으셨다시피 내일 수업은 없어요",
+  "text": "들으셨다시피 내일 수업은 없어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "너도 알다시피 나는 운전을 못해",
+  "text": "너도 알다시피 나는 운전을 못해",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "시험 때문에 도서관에서 살다시피 했어요",
+  "text": "시험 때문에 도서관에서 살다시피 했어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "보시다시피",
+  "text": "보시다시피",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "시험 기간에는 도서관에서 살다시피 했어요.",
+  "text": "시험 기간에는 도서관에서 살다시피 했어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "과속하면 큰 사고가 나는 수가 있어요",
+  "text": "과속하면 큰 사고가 나는 수가 있어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "안전벨트를 안 매면 벌금을 내는 수가 있어요",
+  "text": "안전벨트를 안 매면 벌금을 내는 수가 있어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "급하게 먹으면 체하는 수가 있어요",
+  "text": "급하게 먹으면 체하는 수가 있어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "방심하면 시험에 떨어지는 수가 있어요",
+  "text": "방심하면 시험에 떨어지는 수가 있어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "길이 미끄러우면 넘어지는 수가 있어요",
+  "text": "길이 미끄러우면 넘어지는 수가 있어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "미끄러지는 수가 있어요",
+  "text": "미끄러지는 수가 있어요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "지도를 안 보면 길을 잃는 수가 있어요.",
+  "text": "지도를 안 보면 길을 잃는 수가 있어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "한국어를 일찍 배웠더라면 좋았을 텐데요",
+  "text": "한국어를 일찍 배웠더라면 좋았을 텐데요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "선생님을 못 만났더라면 여기까지 못 왔을 거예요",
+  "text": "선생님을 못 만났더라면 여기까지 못 왔을 거예요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "조금만 일찍 출발했더라면 기차를 탔을 거예요",
+  "text": "조금만 일찍 출발했더라면 기차를 탔을 거예요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "우산을 가져왔더라면 비를 안 맞았을 텐데",
+  "text": "우산을 가져왔더라면 비를 안 맞았을 텐데",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "그때 열심히 저축했더라면 지금 편했을 거예요",
+  "text": "그때 열심히 저축했더라면 지금 편했을 거예요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "잤더라면",
+  "text": "잤더라면",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "미리 가계부를 썼더라면 좋았을 텐데요.",
+  "text": "미리 가계부를 썼더라면 좋았을 텐데요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "졸업하면 한국 회사에 취직할 셈이에요",
+  "text": "졸업하면 한국 회사에 취직할 셈이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "이번 방학에는 고향에 갈 셈이에요",
+  "text": "이번 방학에는 고향에 갈 셈이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "숙제는 거의 다 한 셈이에요",
+  "text": "숙제는 거의 다 한 셈이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "3년을 살았으니까 여기가 고향인 셈이에요",
+  "text": "3년을 살았으니까 여기가 고향인 셈이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "딸 셈이에요",
+  "text": "딸 셈이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "한 문제만 남았으니까 다 끝난 셈이에요.",
+  "text": "한 문제만 남았으니까 다 끝난 셈이에요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
   "key": "학생이에요?",
   "text": "학생이에요?",
   "who": "",
@@ -25674,6 +26958,78 @@
   "region": "hahoe"
  },
  {
+  "key": "적금은 언제 들었어요?",
+  "text": "적금은 언제 들었어요?",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "오래 고민한 끝에 지난달에 들었어요.",
+  "text": "오래 고민한 끝에 지난달에 들었어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "그 드라마를 또 봐요? 줄거리 다 알잖아요.",
+  "text": "그 드라마를 또 봐요? 줄거리 다 알잖아요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "줄거리를 알더라도 볼 때마다 감동적이에요.",
+  "text": "줄거리를 알더라도 볼 때마다 감동적이에요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "운전할 때 제일 조심해야 할 게 뭐예요?",
+  "text": "운전할 때 제일 조심해야 할 게 뭐예요?",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "과속하면 사고가 나는 수가 있으니까 속도를 지켜야 해요.",
+  "text": "과속하면 사고가 나는 수가 있으니까 속도를 지켜야 해요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "졸업하고 나서 뭐 할 거예요?",
+  "text": "졸업하고 나서 뭐 할 거예요?",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "한국 회사에 취직할 셈이에요.",
+  "text": "한국 회사에 취직할 셈이에요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "남이섬으로 가는 배를 기다리시는 승객 여러분께 안내 말씀 드립니다. 오늘은 강에 안개가 많이 끼어서 배가 30분 늦게 출발합니다. 기다리시는 동안 선착장 옆 매점에서 따뜻한 차를 무료로 드립니다.",
+  "text": "남이섬으로 가는 배를 기다리시는 승객 여러분께 안내 말씀 드립니다. 오늘은 강에 안개가 많이 끼어서 배가 30분 늦게 출발합니다. 기다리시는 동안 선착장 옆 매점에서 따뜻한 차를 무료로 드립니다.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "저는 대학생 때 돈을 모으지 않고 다 써 버렸어요. 그때 조금씩이라도 저축했더라면 지금 여행 갈 돈이 있었을 거예요. 그래서 요즘은 매달 가계부를 쓰고 적금도 들었어요.",
+  "text": "저는 대학생 때 돈을 모으지 않고 다 써 버렸어요. 그때 조금씩이라도 저축했더라면 지금 여행 갈 돈이 있었을 거예요. 그래서 요즘은 매달 가계부를 쓰고 적금도 들었어요.",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "가 봤자",
+  "text": "가 봤자",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
+  "key": "찾아오기 마련이에요",
+  "text": "찾아오기 마련이에요",
+  "who": "",
+  "region": "chuncheon"
+ },
+ {
   "key": "ijang|안녕하세요. 저는 이장이에요.",
   "text": "안녕하세요. 저는 이장이에요.",
   "who": "ijang",
@@ -25914,6 +27270,18 @@
   "region": "hahoe"
  },
  {
+  "key": "principal|졸업을 축하해요. 나는 이 한국어학당의 원장 조현식이에요.",
+  "text": "졸업을 축하해요. 나는 이 한국어학당의 원장 조현식이에요.",
+  "who": "principal",
+  "region": "chuncheon"
+ },
+ {
+  "key": "principal|이제 TOPIK 3의 마지막 시험이에요. 지금까지 배운 것을 믿고 천천히 풀어 봐요!",
+  "text": "이제 TOPIK 3의 마지막 시험이에요. 지금까지 배운 것을 믿고 천천히 풀어 봐요!",
+  "who": "principal",
+  "region": "chuncheon"
+ },
+ {
   "key": "ijang|먼저 네 가지를 배워요!",
   "text": "먼저 네 가지를 배워요!",
   "who": "ijang",
@@ -26098,6 +27466,18 @@
   "text": "먼저 네 가지를 배워요!",
   "who": "ferryjang",
   "region": "hahoe"
+ },
+ {
+  "key": "principal|먼저 네 가지를 배워요!",
+  "text": "먼저 네 가지를 배워요!",
+  "who": "principal",
+  "region": "chuncheon"
+ },
+ {
+  "key": "춘천 호반도시",
+  "text": "춘천 호반도시",
+  "who": "",
+  "region": "chuncheon"
  },
  {
   "key": "합격이에요! 축하해요!",
