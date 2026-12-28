@@ -366,7 +366,7 @@ Object.assign(QUEST, {
   population: { text: 'Trò chuyện với chị Jiyoung ở sân chơi trong công viên', npc: 'momyoon' },
   hangeul: { text: 'Nghe cô Hyejin kể chuyện chữ Hangeul trước thư viện', npc: 'linguistkang' },
   test_sejong: { text: 'Làm bài thi thử với ông Taesik ở trạm xe đạp công cộng', npc: 'bikejeon' },
-  done_sejong: { text: 'Bạn đã học xong Vùng 29. Vùng 30 sẽ sớm mở', npc: null }
+  done_sejong: { text: 'Bạn đã học xong Vùng 29. Đi tàu KTX ở cổng phía đông tới Vùng 30 (thành phố nghệ thuật Gwangju)', npc: null }
 });
 
 TEST_INTRO.sejong = [
