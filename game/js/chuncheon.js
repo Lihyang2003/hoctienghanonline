@@ -364,7 +364,7 @@ Object.assign(QUEST, {
   drivinglic: { text: 'Tập lái xe với thầy Gyeongsu ở sân tập lái', npc: 'driveback' },
   farewell: { text: 'Dự lễ tốt nghiệp và chia tay cô Seoyeon ở trường tiếng Hàn', npc: 'teacherim' },
   test_chuncheon: { text: 'Làm bài thi cuối TOPIK 3 với thầy hiệu trưởng Hyeonsik', npc: 'principal' },
-  done_chuncheon: { text: 'Bạn đã học xong Vùng 21 và cả TOPIK 3! Các vùng TOPIK 4 sẽ sớm mở', npc: null }
+  done_chuncheon: { text: 'Bạn đã học xong Vùng 21 và cả TOPIK 3! Đi tàu ITX ở cổng phía đông tới Vùng 22 (Seongsu, TOPIK 4)', npc: null }
 });
 
 TEST_INTRO.chuncheon = [

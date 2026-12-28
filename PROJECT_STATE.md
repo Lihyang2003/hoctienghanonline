@@ -5,7 +5,7 @@
 - **Dự án:** game học tiếng Hàn cho người Việt. Người chơi đi lại trong một thế giới chia vùng, mỗi vùng là một nhóm chủ đề của một cấp TOPIK. Luyện nghe, đọc và viết. Điện thoại, màn hình ngang, miễn phí.
 - **Ngày khởi tạo:** 2026-12-22.
 - **Loại dự án:** Mới (Track A).
-- **Giai đoạn hiện tại:** bản 0.21 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3) + Vùng 13 Cố đô Gyeongju (TOPIK 2 vùng 4) + Vùng 14 Vịnh sinh thái Suncheon (TOPIK 2 vùng 5) + Vùng 15 Thành phố sân bay Incheon (TOPIK 2 vùng 6, đủ TOPIK 2) + Vùng 16 Phố truyền thông Sangam (TOPIK 3 vùng 1) + Vùng 17 Thành phố khoa học Daejeon (TOPIK 3 vùng 2) + Vùng 18 Làng văn hoá Gamcheon ở Busan (TOPIK 3 vùng 3) + Vùng 19 Bãi biển Gwangalli ở Busan (TOPIK 3 vùng 4) + Vùng 20 Làng Hahoe ở Andong (TOPIK 3 vùng 5) + Vùng 21 Thành phố hồ Chuncheon (TOPIK 3 vùng 6, đủ TOPIK 3), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
+- **Giai đoạn hiện tại:** bản 0.22 = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3) + Vùng 13 Cố đô Gyeongju (TOPIK 2 vùng 4) + Vùng 14 Vịnh sinh thái Suncheon (TOPIK 2 vùng 5) + Vùng 15 Thành phố sân bay Incheon (TOPIK 2 vùng 6, đủ TOPIK 2) + Vùng 16 Phố truyền thông Sangam (TOPIK 3 vùng 1) + Vùng 17 Thành phố khoa học Daejeon (TOPIK 3 vùng 2) + Vùng 18 Làng văn hoá Gamcheon ở Busan (TOPIK 3 vùng 3) + Vùng 19 Bãi biển Gwangalli ở Busan (TOPIK 3 vùng 4) + Vùng 20 Làng Hahoe ở Andong (TOPIK 3 vùng 5) + Vùng 21 Thành phố hồ Chuncheon (TOPIK 3 vùng 6, đủ TOPIK 3) + Vùng 22 Phố Seongsu và rừng Seoul (TOPIK 4 vùng 1), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
 - **Link chơi:** artifact https://claude.ai/artifact/3GTcLC26ePzKwD6Gq4woZG và GitHub Pages https://lihyang2003.github.io/hoctienghanonline/game/ (tự cập nhật vài phút sau mỗi lần đẩy lên nhánh main).
 - **Cổng:** Duyệt 1 = bản 0.1 Vùng 1, đã ĐỒNG Ý ngày 2026-12-22. Không tự duyệt.
 - **Phạm vi dùng:** chỉ dùng nội bộ, không phát hành (chủ dự án, 2026-12-22), nên giọng edge-tts dùng được.
@@ -35,7 +35,8 @@
 - Chủ đề Vùng 18 (làng văn hoá Gamcheon ở Busan: tranh tường và triển lãm, tính cách, hiểu lầm và làm lành, đám cưới) do Claude chọn, vì TOPIK II cấp 3 hay hỏi về nghệ thuật, tính cách và quan hệ giữa người với người. Mã vùng là gamcheon; mã nhân vật painterkim, cafehan, yerinfr, bridehana, elderpark; chữ đầu biển hiệu là v_. Cổng phía đông (tàu điện ngầm) đi tới Vùng 19 Gwangalli.
 - Chủ đề Vùng 19 (bãi biển Gwangalli ở Busan lúc chạng vạng: lễ hội pháo hoa, cổ vũ bóng chày, khiếu nại ở khách sạn, an toàn khi tắm biển) do Claude chọn, vì TOPIK II cấp 3 hay hỏi về lễ hội, thể thao, cách phàn nàn lịch sự và quy định an toàn. Mã vùng là gwangalli; mã nhân vật festjeon, fansua, frontkang, rescuejo, yachtchoi; chữ đầu biển hiệu là l_. Cổng phía đông (xe buýt liên tỉnh) đi tới Vùng 20 Hahoe.
 - Chủ đề Vùng 20 (làng cổ Hahoe ở Andong chiều thu dịp Chuseok: Tết Trung thu, lễ nghi và khác biệt văn hoá, múa mặt nạ, khám Đông y) do Claude chọn, vì TOPIK II cấp 3 hay hỏi về ngày lễ, phép lịch sự, văn hoá truyền thống và sức khoẻ. Mã vùng là hahoe; mã nhân vật grandokja, elderryu, talminjae, hanuiheo, ferryjang; chữ đầu biển hiệu là f_. Cổng phía đông đi Vùng 21 Chuncheon (xe buýt liên tỉnh).
-- Chủ đề Vùng 21 (thành phố hồ Chuncheon cuối đông, mùa lễ tốt nghiệp: tiết kiệm và chi tiêu, làn sóng Hàn Quốc và phim truyền hình, thi bằng lái xe, tốt nghiệp và chia tay) do Claude chọn, vì TOPIK II cấp 3 hay hỏi về tiền bạc, văn hoá đại chúng, luật giao thông và các dịp chia tay; vùng này khép lại TOPIK 3 nên bài thi do thầy hiệu trưởng trường tiếng Hàn chấm. Mã vùng là chuncheon; mã nhân vật bankseo, guidekang, driveback, teacherim, principal; chữ đầu biển hiệu là r_. Chưa có cổng phía đông (vùng cuối hiện có).
+- Chủ đề Vùng 21 (thành phố hồ Chuncheon cuối đông, mùa lễ tốt nghiệp: tiết kiệm và chi tiêu, làn sóng Hàn Quốc và phim truyền hình, thi bằng lái xe, tốt nghiệp và chia tay) do Claude chọn, vì TOPIK II cấp 3 hay hỏi về tiền bạc, văn hoá đại chúng, luật giao thông và các dịp chia tay; vùng này khép lại TOPIK 3 nên bài thi do thầy hiệu trưởng trường tiếng Hàn chấm. Mã vùng là chuncheon; mã nhân vật bankseo, guidekang, driveback, teacherim, principal; chữ đầu biển hiệu là r_. Cổng phía đông đi Vùng 22 Seongsu (tàu ITX-Cheongchun).
+- Chủ đề Vùng 22 (phố Seongsu và rừng Seoul đầu hè: khởi nghiệp, cân bằng công việc và cuộc sống, mua bán đồ cũ, nuôi thú cưng) do Claude chọn, vì TOPIK II cấp 4 hay hỏi về đời sống công sở, kinh tế và các vấn đề xã hội gần gũi; Seongsu là khu xưởng cũ thành phố khởi nghiệp, có chợ đồ cũ và rừng Seoul. Mã vùng là seongsu; mã nhân vật founderyoon, remotekim, secondpark, dogjung, shoemakeroh; chữ đầu biển hiệu là g_. Chưa có cổng phía đông (vùng cuối hiện có).
 
 ## Nội dung Vùng 1
 | Chủ đề | Nhân vật | Từ và câu |
@@ -285,6 +286,18 @@ Bản đồ 2400×1300 chiều thu: trời xanh pha vàng, núi xa, đồi lá �
 
 Bản đồ 2400×1300 cuối đông: trời xanh nhạt, núi tuyết xa, đồi thông phủ tuyết, dãy chung cư thấp; hàng phía bắc là ngân hàng (biểu tượng ₩, không chữ), phố ẩm thực hai quán 닭갈비 và 막국수 (khói bếp bay), trường tiếng Hàn 한국어학당 có đồng hồ, trường dạy lái xe 운전학원; vỉa hè lát gạch có tuyết, đèn đường, đường đã dọn tuyết có vạch vàng; công viên tuyết có người tuyết, cây trụi lá phủ tuyết, thông tuyết, khung ảnh tốt nghiệp có hai tân sinh viên mặc áo choàng và mũ tốt nghiệp bay lên; sân tập lái có cọc nón, đèn giao thông và xe tập lái chạy vòng; đường ray xe đạp có ga 레일바이크 và xe đạp ray chạy qua lại; lối đi gỗ ven hồ; hồ Uiam có băng mỏng ven bờ, vịt bơi, cầu kính 소양강 스카이워크 đi ra giữa hồ được, bến đò 남이섬 có đò máy bập bềnh, ga cáp treo 케이블카 với cabin chạy qua hồ; xa xa là đảo Nami với hàng metasequoia; tuyết rơi; người đi đường (tân sinh viên, du khách đội mũ len, em bé mặc áo phao).
 
+## Nội dung Vùng 22 · Phố Seongsu và rừng Seoul 성수동과 서울숲 (TOPIK 4 · vùng 1)
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Khởi nghiệp 창업 | Chị Hayoon, chủ công ty khởi nghiệp (trước văn phòng chia sẻ) | 15 |
+| Cân bằng công việc và cuộc sống 재택근무와 워라밸 | Anh Seungmin, thiết kế web (bàn cà phê ngoài trời) | 15 |
+| Mua bán đồ cũ 중고 거래 | Chị Sora, người bán ở chợ đồ cũ | 15 |
+| Nuôi thú cưng 반려동물 | Anh Jiho, huấn luyện chó (cạnh sân chơi cho chó) | 15 |
+| Khám phá 성수동 | biển hiệu và đồ vật, hươu sao 꽃사슴 | 13 |
+| Thi thử | Bác Gilsu, thợ đóng giày thủ công (trước tiệm giày) | 10 câu |
+
+Bản đồ 2400×1300 đầu hè: trời xanh, mây trắng, núi thấp và nhà cao tầng phía xa; hàng phía bắc là văn phòng chia sẻ 공유 오피스 có vườn trên mái, tiệm giày thủ công 수제화, quán cà phê xưởng gạch đỏ mái răng cưa có ống khói (không chữ), cửa hàng pop-up 팝업 스토어 có bóng bay và hàng người xếp hàng, đường ray trên cao với ga 성수역 và tàu tuyến 2 chạy vào ga, dừng rồi chạy tiếp; vỉa hè gạch đỏ kiểu xương cá, bàn cà phê ngoài trời, trạm xe đạp 따릉이, đường phố có vạch qua đường; khu giữa có chợ đồ cũ 플리마켓 ba lều (quần áo, đĩa nhạc, gốm và cây), đài phun nước dưới sàn có em bé chạy chơi, sân chơi cho chó có hàng rào trắng, rào nhảy, đường hầm và ba chú chó; rừng Seoul có vườn bướm 나비정원 bằng kính, bãi cỏ hươu sao có hàng rào gỗ, lối đi rải sỏi, đường xe đạp ven sông có lan can; sông Hàn có cầu 성수대교 xe chạy hai chiều và du thuyền chạy qua lại; hạt bông trắng bay, bướm bay; người đi đường (cô gái cầm cà phê, anh chàng xem điện thoại, em bé đội mũ).
+
 ## Ngữ pháp (grammar.js)
 - Vùng 1: 이에요/예요, 은/는, đếm người 명, 이/가 있어요/없어요, 에 있어요.
 - Vùng 2: số Hán-Hàn, tiền 백/천/만 원, 을/를 좋아해요, 도, 이거/그거/저거, tính từ -아요/어요, 주세요, món + số đếm + 주세요, 하고.
@@ -307,6 +320,7 @@ Bản đồ 2400×1300 cuối đông: trời xanh nhạt, núi tuyết xa, đồ
 - Vùng 19 (trong gwangalli.js, TOPIK 3): -잖아요, -(으)ㄹ 테니까, -(으)ㄹ 때마다, -다(가) 보면, -냐고 했어요 / 물어봤어요, -(으)라고 했어요, -아/어서 그런지, -지 그래요?.
 - Vùng 20 (trong hahoe.js, TOPIK 3): -자고 했어요, -는 사이에, -는 반면에, -(으)ㄹ걸요, -든지, sai khiến -이/히/리/기/우-, -는 길에, -아/어 두다.
 - Vùng 21 (trong chuncheon.js, TOPIK 3): -(으)ㄴ 끝에, -아/어 봤자, -기 마련이다, -더라도, -다시피, -는 수가 있다, -았/었더라면, -(으)ㄹ 셈이다.
+- Vùng 22 (trong seongsu.js, TOPIK 4): -기 나름이다, -(으)ㄴ/는 이상, -기 십상이다, -(으)ㄹ 지경이다, -았/었더니, -기는커녕 · N은/는커녕, -는 한, -(으)ㄹ 게 뻔하다.
 - Mỗi điểm: thẻ ngữ pháp trong bài (bảng ví dụ chạm để nghe + giải thích tiếng Việt) rồi 1–2 câu luyện; Ôn nhanh xen 2 câu ngữ pháp; Sổ từ có tab Ngữ pháp theo vùng.
 
 ## Trạng thái artifact
@@ -378,6 +392,9 @@ Bản đồ 2400×1300 cuối đông: trời xanh nhạt, núi tuyết xa, đồ
 | Bản 0.21 | Frontend | Vùng 21 Thành phố hồ Chuncheon, vùng 6 của TOPIK 3, đủ TOPIK 3 (chuncheon.js, art_chuncheon.js, bố cục trong world.js), cổng Hahoe ↔ Chuncheon (xe buýt liên tỉnh), nhạc riêng, 36 biểu tượng mới, tuyết rơi, mũ tốt nghiệp tung lên, xe tập lái chạy vòng, xe đạp ray, đò máy, cáp treo qua hồ, vịt bơi, cầu kính đi ra giữa hồ được, vịt cổ xanh; áo choàng và mũ tốt nghiệp, bìa kẹp hồ sơ, áo phao; giọng 5 nhân vật mới | 2026-12-28 |
 | Kiểm tra 0.21 | Tester | Kiểm tra dữ liệu 0 lỗi (1639 từ, 168 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ; đổi 5 từ trùng id và 1 tên biểu tượng trùng); bot học hết 4 chủ đề Vùng 21 đều 3 sao; thi cuối 10/10; dòng nhiệm vụ báo xong TOPIK 3; 12 biển, 5 nhân vật, thú cưng và cổng đều tới gần được; cổng Hahoe → Chuncheon có ở mép đông Hahoe; lên được cầu kính tới mép, hồ chặn đúng; console chỉ có lỗi favicon; xem ảnh chụp từng khu | 2026-12-28 |
 | Artifact bản 0.21 | DevOps | Version 1798425289-2037, 91 file | 2026-12-28 |
+| Bản 0.22 | Frontend | Vùng 22 Phố Seongsu và rừng Seoul, vùng 1 của TOPIK 4 (seongsu.js, art_seongsu.js, bố cục trong world.js), cổng Chuncheon ↔ Seongsu (tàu ITX-Cheongchun), đường đi các cấp có TOPIK 4 · 6 vùng, nhạc riêng, 36 biểu tượng mới, tàu điện trên cao chạy vào ga, đài phun nước dưới sàn, chó chạy trong sân, bóng bay, xe chạy trên cầu, du thuyền, hươu sao; laptop, chó nhỏ có dây dắt, giày da trên tay; giọng 5 nhân vật mới | 2026-12-28 |
+| Kiểm tra 0.22 | Tester | Kiểm tra dữ liệu 0 lỗi mới (1712 từ, 176 điểm ngữ pháp, mỗi vùng 10 câu thi, không từ nào học không tới, không id hay chữ Hàn mới nào trùng cái cũ; đổi 4 từ trùng id và 1 mã ngữ pháp trùng với Vùng 13); bot học hết 4 chủ đề Vùng 22 đều 3 sao; thi thử 10/10; dòng nhiệm vụ báo xong Vùng 22; 12 biển, 5 nhân vật, thú cưng và cổng đều tới gần được; cổng Chuncheon → Seongsu có ở mép đông Chuncheon; sông chặn đúng, vào được sân chơi cho chó qua cổng; trang chủ hiện TOPIK 4 · 1/6 vùng; console chỉ có lỗi favicon; xem ảnh chụp từng khu và tấm 36 biểu tượng | 2026-12-28 |
+| Artifact bản 0.22 | DevOps | Version 1798428509-62d3, 95 file | 2026-12-28 |
 
 ## Log phê duyệt (chỉ con người)
 | Cổng | Kết quả | Người duyệt | Ngày | Ghi chú |
@@ -399,5 +416,5 @@ Bản đồ 2400×1300 cuối đông: trời xanh nhạt, núi tuyết xa, đồ
 ## Việc tiếp theo (sau Duyệt 1)
 - Thử trên điện thoại thật: giọng đọc tiếng Hàn trên iOS và Android, cỡ chữ, nút bấm.
 - Nhờ người giỏi tiếng Hàn soát lại toàn bộ câu chữ.
-- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11), vùng 3 (Vùng 12), vùng 4 (Vùng 13), vùng 5 (Vùng 14) và vùng 6 (Vùng 15): đủ 6 vùng TOPIK 2. TOPIK 3: 6 vùng (chủ dự án chốt 2026-12-23); đã xong vùng 1 (Vùng 16), vùng 2 (Vùng 17), vùng 3 (Vùng 18), vùng 4 (Vùng 19), vùng 5 (Vùng 20) và vùng 6 (Vùng 21): đủ 6 vùng TOPIK 3. Số vùng của TOPIK 4–6 chưa chốt.
+- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11), vùng 3 (Vùng 12), vùng 4 (Vùng 13), vùng 5 (Vùng 14) và vùng 6 (Vùng 15): đủ 6 vùng TOPIK 2. TOPIK 3: 6 vùng (chủ dự án chốt 2026-12-23); đã xong vùng 1 (Vùng 16), vùng 2 (Vùng 17), vùng 3 (Vùng 18), vùng 4 (Vùng 19), vùng 5 (Vùng 20) và vùng 6 (Vùng 21): đủ 6 vùng TOPIK 3. TOPIK 4: 6 vùng (chủ dự án chốt 2026-12-28); đã xong vùng 1 (Vùng 22). Số vùng của TOPIK 5–6 chưa chốt.
 - Trước khi phát hành thật: đổi nguồn giọng đọc sang dịch vụ có giấy phép rõ ràng.

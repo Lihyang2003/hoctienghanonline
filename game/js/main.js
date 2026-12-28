@@ -133,7 +133,8 @@
     gamcheon: { scale: [330, 370, 415, 494, 554, 659, 740, 831, 988], bass: [165, 139, 185, 123], beat: .34, p: .5, len: .5, vol: .07 },
     gwangalli: { scale: [294, 330, 370, 440, 494, 587, 659, 740, 880], bass: [147, 196, 165, 220], beat: .3, p: .55, len: .45, vol: .07 },
     hahoe: { scale: [262, 294, 349, 392, 440, 523, 587, 698, 784], bass: [131, 175, 196, 147], beat: .36, p: .5, len: .6, vol: .07 },
-    chuncheon: { scale: [330, 370, 415, 494, 554, 659, 740, 831, 988], bass: [165, 208, 247, 185], beat: .4, p: .45, len: .7, vol: .07 }
+    chuncheon: { scale: [330, 370, 415, 494, 554, 659, 740, 831, 988], bass: [165, 208, 247, 185], beat: .4, p: .45, len: .7, vol: .07 },
+    seongsu: { scale: [294, 330, 370, 440, 494, 587, 659, 740, 880], bass: [147, 196, 220, 165], beat: .34, p: .55, len: .55, vol: .07 }
   };
   let mStep = 0, mNote = 4, mNext = 0, noise = null;
   function hat(at) {
@@ -310,7 +311,7 @@
     state.near = near;
     const act = $('#act');
     act.classList.toggle('show', !!near);
-    if (near) act.textContent = near.type === 'npc' ? 'Nói chuyện' : near.type === 'pet' ? ({ dog: 'Vuốt cún', cat: 'Vuốt mèo', pigeon: 'Cho chim ăn', ducks: 'Cho vịt ăn', gull: 'Cho hải âu ăn', sparrows: 'Cho chim sẻ ăn', kkachi: 'Cho chim ác là ăn', horse: 'Vuốt ngựa', squirrel: 'Cho sóc ăn', rabbit: 'Vuốt thỏ', streetcat: 'Cho mèo ăn', jindo: 'Vuốt chó Jindo', tortoise: 'Ngắm chú rùa', crane: 'Ngắm sếu đen', seal: 'Chơi với hải cẩu', raccoon: 'Ngắm chú lửng chó', otter: 'Ngắm rái cá', kitten: 'Vuốt mèo con', hermit: 'Ngắm ốc mượn hồn', jamjari: 'Ngắm chuồn chuồn ớt', cheongdungori: 'Ngắm vịt cổ xanh' })[near.kind] : near.type === 'gate' ? near.act : 'Đọc';
+    if (near) act.textContent = near.type === 'npc' ? 'Nói chuyện' : near.type === 'pet' ? ({ dog: 'Vuốt cún', cat: 'Vuốt mèo', pigeon: 'Cho chim ăn', ducks: 'Cho vịt ăn', gull: 'Cho hải âu ăn', sparrows: 'Cho chim sẻ ăn', kkachi: 'Cho chim ác là ăn', horse: 'Vuốt ngựa', squirrel: 'Cho sóc ăn', rabbit: 'Vuốt thỏ', streetcat: 'Cho mèo ăn', jindo: 'Vuốt chó Jindo', tortoise: 'Ngắm chú rùa', crane: 'Ngắm sếu đen', seal: 'Chơi với hải cẩu', raccoon: 'Ngắm chú lửng chó', otter: 'Ngắm rái cá', kitten: 'Vuốt mèo con', hermit: 'Ngắm ốc mượn hồn', jamjari: 'Ngắm chuồn chuồn ớt', cheongdungori: 'Ngắm vịt cổ xanh', kkotsasum: 'Ngắm hươu sao' })[near.kind] : near.type === 'gate' ? near.act : 'Đọc';
     follow(dt, P.x, P.y - 30);
     World.updateFx(dt, cam);
     S.pos = { x: Math.round(P.x), y: Math.round(P.y), r: S.region };
@@ -359,7 +360,7 @@
   }
 
   // ───── đi sang vùng khác ─────
-  const ARRIVE = { village: { market: [1850, 1050, 'left'] }, market: { village: [150, 560, 'down'], school: [2070, 560, 'left'] }, school: { market: [125, 820, 'right'], river: [2085, 820, 'left'] }, river: { school: [130, 600, 'right'], beach: [2280, 530, 'left'] }, beach: { river: [130, 560, 'right'], city: [2280, 520, 'left'] }, city: { beach: [130, 640, 'right'], hanok: [2280, 640, 'left'] }, hanok: { city: [130, 640, 'right'], jeju: [2280, 640, 'left'] }, jeju: { hanok: [130, 640, 'right'], campus: [2280, 640, 'left'] }, campus: { jeju: [130, 640, 'right'], ski: [2280, 640, 'left'] }, ski: { campus: [130, 640, 'right'], apt: [2280, 640, 'left'] }, apt: { ski: [130, 640, 'right'], yeouido: [2280, 640, 'left'] }, yeouido: { apt: [130, 640, 'right'], gyeongju: [2280, 640, 'left'] }, gyeongju: { yeouido: [130, 640, 'right'], suncheon: [2280, 640, 'left'] }, suncheon: { gyeongju: [130, 640, 'right'], incheon: [2280, 640, 'left'] }, incheon: { suncheon: [130, 640, 'right'], sangam: [2280, 640, 'left'] }, sangam: { incheon: [130, 640, 'right'], daejeon: [2280, 640, 'left'] }, daejeon: { sangam: [130, 640, 'right'], gamcheon: [2280, 640, 'left'] }, gamcheon: { daejeon: [130, 640, 'right'], gwangalli: [2280, 640, 'left'] }, gwangalli: { gamcheon: [130, 640, 'right'], hahoe: [2280, 640, 'left'] }, hahoe: { gwangalli: [130, 640, 'right'], chuncheon: [2280, 640, 'left'] }, chuncheon: { hahoe: [130, 640, 'right'] } };
+  const ARRIVE = { village: { market: [1850, 1050, 'left'] }, market: { village: [150, 560, 'down'], school: [2070, 560, 'left'] }, school: { market: [125, 820, 'right'], river: [2085, 820, 'left'] }, river: { school: [130, 600, 'right'], beach: [2280, 530, 'left'] }, beach: { river: [130, 560, 'right'], city: [2280, 520, 'left'] }, city: { beach: [130, 640, 'right'], hanok: [2280, 640, 'left'] }, hanok: { city: [130, 640, 'right'], jeju: [2280, 640, 'left'] }, jeju: { hanok: [130, 640, 'right'], campus: [2280, 640, 'left'] }, campus: { jeju: [130, 640, 'right'], ski: [2280, 640, 'left'] }, ski: { campus: [130, 640, 'right'], apt: [2280, 640, 'left'] }, apt: { ski: [130, 640, 'right'], yeouido: [2280, 640, 'left'] }, yeouido: { apt: [130, 640, 'right'], gyeongju: [2280, 640, 'left'] }, gyeongju: { yeouido: [130, 640, 'right'], suncheon: [2280, 640, 'left'] }, suncheon: { gyeongju: [130, 640, 'right'], incheon: [2280, 640, 'left'] }, incheon: { suncheon: [130, 640, 'right'], sangam: [2280, 640, 'left'] }, sangam: { incheon: [130, 640, 'right'], daejeon: [2280, 640, 'left'] }, daejeon: { sangam: [130, 640, 'right'], gamcheon: [2280, 640, 'left'] }, gamcheon: { daejeon: [130, 640, 'right'], gwangalli: [2280, 640, 'left'] }, gwangalli: { gamcheon: [130, 640, 'right'], hahoe: [2280, 640, 'left'] }, hahoe: { gwangalli: [130, 640, 'right'], chuncheon: [2280, 640, 'left'] }, chuncheon: { hahoe: [130, 640, 'right'], seongsu: [2280, 640, 'left'] }, seongsu: { chuncheon: [130, 640, 'right'] } };
   let travelling = false;
   function travel(to) {
     if (travelling) return;
@@ -491,7 +492,7 @@
     $('#title').hidden = false;
   }
   // đường đi các vùng theo cấp TOPIK; PLAN = số vùng dự kiến mỗi cấp (chủ dự án chốt)
-  const PLAN = { 1: 9, 2: 6, 3: 6 };
+  const PLAN = { 1: 9, 2: 6, 3: 6, 4: 6 };
   function titleRoute(has) {
     const lvs = Object.keys(PLAN).map(Number);
     $('#t-route').innerHTML = lvs.map(lv => {

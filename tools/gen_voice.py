@@ -37,6 +37,7 @@ VOICES = {
     'festjeon': (M, 6, 6), 'fansua': (F, 8, 10), 'frontkang': (F, 0, 4), 'rescuejo': (M, 4, -2), 'yachtchoi': (H, -8, -12),
     'grandokja': (F, -12, -20), 'elderryu': (H, -14, -16), 'talminjae': (M, 8, 4), 'hanuiheo': (F, -2, 2), 'ferryjang': (M, -10, -14),
     'bankseo': (F, 2, 4), 'guidekang': (H, 6, 4), 'driveback': (M, -4, -8), 'teacherim': (F, 0, 2), 'principal': (M, -12, -14),
+    'founderyoon': (F, 4, 6), 'remotekim': (H, 2, 0), 'secondpark': (F, 6, 8), 'dogjung': (M, 4, 2), 'shoemakeroh': (M, -12, -16),
 }
 SLOW = -34  # đọc chậm: giảm thêm
 
