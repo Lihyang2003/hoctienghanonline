@@ -366,7 +366,7 @@ Object.assign(QUEST, {
   industry: { text: 'Xem ô tô chạy hydro cùng anh Jihoon ở viện ô tô tương lai', npc: 'engineerseol' },
   restore: { text: 'Dạo rừng tre bên sông Taehwa cùng cô Eunsuk', npc: 'riverbong' },
   test_ulsan: { text: 'Làm bài thi thử với ông Manseok, thuyền trưởng tàu ngắm cá voi', npc: 'whalego' },
-  done_ulsan: { text: 'Bạn đã học xong Vùng 28. Vùng 29 sẽ sớm mở', npc: null }
+  done_ulsan: { text: 'Bạn đã học xong Vùng 28. Đi tàu KTX ở cổng phía đông tới Vùng 29 (thành phố hành chính Sejong)', npc: null }
 });
 
 TEST_INTRO.ulsan = [

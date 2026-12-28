@@ -1644,7 +1644,58 @@ const World = (() => {
     // nhân vật
     N('ecojoo', 470, 580); N('safetykwak', 820, 584); N('engineerseol', 1180, 584); N('whalego', 1720, 584); N('riverbong', 1830, 990);
     gates.push({ type: 'gate', id: 'go_paju', to: 'paju', x: 60, y: 640, label: '← Tàu KTX về Paju', lx: 70, ly: 100, arrow: '←', act: 'Đi tàu KTX về Paju, tới thành phố sách mùa mưa' });
+    gates.push({ type: 'gate', id: 'go_sejong', to: 'sejong', x: 2340, y: 640, label: 'Tàu KTX đi Sejong →', lx: -60, ly: 100, arrow: '→', act: 'Đi tàu KTX lên Sejong, thành phố hành chính đầu thu' });
     pet = { type: 'pet', kind: 'ulegret', id: 'ul_baengno', x: 1330, y: 1000, home: [1330, 990, 110], vx: 0, vy: 0, wait: 2, t: 0, flip: 1, moving: false };
+  }
+
+  // Sejong đầu thu: dãy phía bắc có khu chính phủ dài thấp với vườn trên mái, văn phòng tư vấn pháp luật, thư viện mái cong như trang sách, trạm xe đạp 어울링, trạm xe buýt nhanh, biển đại lộ;
+  // bên kia đường là công viên hồ: bãi cỏ phía tây có luống hoa cánh bướm, quảng trường giữa có hoa mugunghwa và sân chơi, hồ có vịt phía đông; phía nam là đường đi bộ và đường xe đạp ven sông Geum có cầu tròn Ieung
+  const WALKSJ = [{ look: 'sjc1', x: 300, y: 552, v: 13, x0: 150, x1: 760 }, { look: 'sjc2', x: 1300, y: 562, v: -11, x0: 1080, x1: 1460 }, { look: 'sjc3', x: 2000, y: 548, v: -14, x0: 1700, x1: 2250 }, { look: 'sjc4', x: 700, y: 1060, v: 7, x0: 300, x1: 1100 }, { look: 'sjc5', x: 1800, y: 1058, v: -13, x0: 1300, x1: 2300 }, { look: 'sjc6', x: 1000, y: 950, v: 10, x0: 760, x1: 1150 }, { look: 'sjc7', x: 900, y: 990, v: -9, x0: 760, x1: 1020 }];
+  const SJR = 1090, SJL = { x: 2110, y: 880, rx: 210, ry: 88 };
+  function layoutSejong() {
+    const now = () => performance.now() / 1000;
+    const still = (lk, x, y, d) => { dyn.push({ x, y, f: c => { c.save(); c.translate(x, y); drawChibi(c, LOOK[lk], d, now() + x, false); c.restore(); } }); circs.push([x, y, 10]); };
+    // cây hai đầu phố và trên bãi cỏ phía tây
+    for (const x of [160, 290, 2250, 2330]) { add('sjTree', x, 500); circs.push([x, 498, 10]); }
+    for (const [x, y] of [[90, 880], [560, 1012]]) { add('sjTree', x, y); circs.push([x, y - 2, 11]); }
+    // dãy phía bắc: khu chính phủ, văn phòng luật, thư viện, trạm xe đạp, trạm xe buýt, biển đại lộ
+    add('sjCheongsa', 560, 490); rects.push([388, 440, 344, 50]);
+    add('sjLawCenter', 920, 490); rects.push([818, 440, 204, 50]);
+    add('sjLibrary', 1250, 490); rects.push([1116, 436, 268, 54]);
+    add('sjBikeStation', 1560, 490); rects.push([1462, 452, 196, 38]);
+    add('sjBusStop', 1840, 490); rects.push([1770, 456, 128, 34]); circs.push([1916, 492, 5]);
+    add('sjRoadSign', 2060, 494); circs.push([2060, 492, 6]);
+    for (const x of [1060, 1700]) { add('lamp', x, 600); circs.push([x, 598, 6]); }
+    // bãi cỏ phía tây: luống hoa cánh bướm, có người chụp ảnh
+    add('sjCosmos', 420, 820); rects.push([356, 808, 128, 20]); still('sjs1', 470, 872, 'up');
+    for (const [x, y] of [[190, 760], [260, 960]]) { add('sjCosmos', x, y); rects.push([x - 64, y - 12, 128, 20]); }
+    // quảng trường giữa: bụi mugunghwa, ghế, sân chơi có trẻ con, chị Jiyoung với xe đẩy
+    add('sjMugunghwa', 700, 820); circs.push([700, 816, 30]);
+    add('bench', 880, 830); rects.push([852, 816, 56, 14]);
+    add('bench', 1080, 1020); rects.push([1052, 1006, 56, 14]);
+    add('sjPlayground', 1300, 860); rects.push([1192, 836, 216, 26]);
+    still('sjk1', 1200, 922, 'right'); still('sjk2', 1424, 904, 'left');
+    add('sjStroller', 1478, 944); circs.push([1478, 940, 14]);
+    // vịt bơi trên hồ
+    for (const k of [0, 1]) dyn.push({ get x() { return SJL.x + Math.cos(now() * .12 + k * 3) * 140; }, get y() { return SJL.y + Math.sin(now() * .12 + k * 3) * 48; }, f: c => { const a = now() * .12 + k * 3; sjDuck(c, SJL.x + Math.cos(a) * 140, SJL.y + Math.sin(a) * 48, now() + k, -Math.sin(a)); } });
+    for (const w of WALKSJ) dyn.push({ get x() { return w.x; }, y: w.y, f: c => { c.save(); c.translate(w.x, w.y); drawChibi(c, LOOK[w.look], w.v > 0 ? 'right' : 'left', now() + w.y, true); c.restore(); } });
+    // biển hiệu đọc được
+    SG('sj_cheongsa', 530, 492);
+    SG('sj_oksangjeongwon', 600, 494);
+    SG('sj_doseogwan', 1220, 492);
+    SG('sj_eoulling', 1478, 492);
+    SG('sj_beoseuchaero', 1916, 494);
+    SG('sj_hannuri', 2060, 496);
+    SG('sj_kosmoseu', 420, 830);
+    SG('sj_mugunghwa', 700, 824);
+    SG('sj_yumocha', 1478, 946);
+    SG('sj_hosugongwon', 1780, 970, '호수공원');
+    SG('sj_geumgang', 500, 1072);
+    SG('sj_ieungdari', 1700, 1072);
+    // nhân vật
+    N('officerhan', 560, 584); N('lawyernam', 920, 584); N('linguistkang', 1250, 584); N('bikejeon', 1560, 584); N('momyoon', 1530, 944);
+    gates.push({ type: 'gate', id: 'go_ulsan', to: 'ulsan', x: 60, y: 640, label: '← Tàu KTX về Ulsan', lx: 70, ly: 100, arrow: '←', act: 'Đi tàu KTX về Ulsan, thành phố công nghiệp cuối hè' });
+    pet = { type: 'pet', kind: 'sjhedgehog', id: 'sj_goseumdochi', x: 380, y: 990, home: [380, 985, 80], vx: 0, vy: 0, wait: 2, t: 0, flip: 1, moving: false };
   }
 
   const DEF = {
@@ -1675,7 +1726,8 @@ const World = (() => {
     gwanghwamun: { WW: 2400, WH: 1300, B: { x0: 40, x1: 2360, y0: 490, y1: 1170 }, layout: layoutGwanghwamun, petals: 80 },
     boseong: { WW: 2400, WH: 1300, B: { x0: 40, x1: 2360, y0: 490, y1: 1170 }, layout: layoutBoseong, petals: 24 },
     paju: { WW: 2400, WH: 1300, B: { x0: 40, x1: 2360, y0: 490, y1: 1170 }, layout: layoutPaju, petals: 150 },
-    ulsan: { WW: 2400, WH: 1300, B: { x0: 40, x1: 2360, y0: 490, y1: 1170 }, layout: layoutUlsan, petals: 10 }
+    ulsan: { WW: 2400, WH: 1300, B: { x0: 40, x1: 2360, y0: 490, y1: 1170 }, layout: layoutUlsan, petals: 10 },
+    sejong: { WW: 2400, WH: 1300, B: { x0: 40, x1: 2360, y0: 490, y1: 1170 }, layout: layoutSejong, petals: 16 }
   };
   function layout(rid = 'village') {
     RID = rid; const d = DEF[rid];
@@ -1748,6 +1800,8 @@ const World = (() => {
     pjPrintShop: () => [-128, -162, 256, 170], pjTypeCase: () => [-62, -80, 124, 86], pjBookSculpt: () => [-70, -126, 140, 132], pjPicStand: () => [-64, -114, 128, 120], pjReeds: () => [-34, -82, 68, 88],
     ulTree: () => [-60, -160, 120, 168], ulEconLab: () => [-130, -216, 260, 224], ulShipyard: () => [-190, -228, 380, 236], ulCarLab: () => [-126, -174, 252, 182], ulH2Station: () => [-96, -154, 192, 162], ulWhaleMuseum: () => [-142, -218, 284, 226],
     ulContainers: () => [-122, -88, 244, 96], ulPetroglyph: () => [-86, -126, 172, 152], ulWhaleTail: () => [-68, -100, 136, 110], ulTaehwaru: () => [-140, -196, 280, 204], ulBamboo: () => [-52, -164, 104, 170], ulCrape: () => [-50, -134, 100, 140],
+    sjTree: () => [-60, -160, 120, 170], sjCheongsa: () => [-180, -156, 360, 172], sjLawCenter: () => [-110, -160, 220, 176], sjLibrary: () => [-146, -188, 292, 204], sjBikeStation: () => [-104, -122, 208, 136], sjBusStop: () => [-88, -146, 222, 160],
+    sjRoadSign: () => [-70, -150, 140, 160], sjCosmos: () => [-70, -76, 140, 88], sjMugunghwa: () => [-44, -110, 88, 120], sjPlayground: () => [-114, -124, 228, 136], sjStroller: () => [-30, -60, 56, 68],
     well: () => [-52, -120, 104, 128], swing: () => [-62, -156, 124, 162], fanStand: () => [-44, -72, 88, 78], hanjiLine: () => [-64, -80, 128, 86]
   };
   function drawKind(c, ob) {
@@ -1792,7 +1846,7 @@ const World = (() => {
     cv.width = Math.ceil(WW * GS); cv.height = Math.ceil(WH * GS);
     const c = cv.getContext('2d'); c.scale(GS, GS);
     const r = rng(42);
-    ({ village: groundVillage, market: groundMarket, school: groundSchool, river: groundRiver, beach: groundBeach, city: groundCity, hanok: groundHanok, jeju: groundJeju, campus: groundCampus, ski: groundSki, apt: groundApt, yeouido: groundYeouido, gyeongju: groundGyeongju, suncheon: groundSuncheon, incheon: groundIncheon, sangam: groundSangam, daejeon: groundDaejeon, gamcheon: groundGamcheon, gwangalli: groundGwangalli, hahoe: groundHahoe, chuncheon: groundChuncheon, seongsu: groundSeongsu, daegu: groundDaegu, sokcho: groundSokcho, gwanghwamun: groundGwanghwamun, boseong: groundBoseong, paju: groundPaju, ulsan: groundUlsan })[RID](c, r);
+    ({ village: groundVillage, market: groundMarket, school: groundSchool, river: groundRiver, beach: groundBeach, city: groundCity, hanok: groundHanok, jeju: groundJeju, campus: groundCampus, ski: groundSki, apt: groundApt, yeouido: groundYeouido, gyeongju: groundGyeongju, suncheon: groundSuncheon, incheon: groundIncheon, sangam: groundSangam, daejeon: groundDaejeon, gamcheon: groundGamcheon, gwangalli: groundGwangalli, hahoe: groundHahoe, chuncheon: groundChuncheon, seongsu: groundSeongsu, daegu: groundDaegu, sokcho: groundSokcho, gwanghwamun: groundGwanghwamun, boseong: groundBoseong, paju: groundPaju, ulsan: groundUlsan, sejong: groundSejong })[RID](c, r);
     ground = cv;
   }
   function groundVillage(c, r) {
@@ -3383,7 +3437,92 @@ const World = (() => {
     // lan can thép mép đường chạy
     c.fillStyle = '#8a95a3'; for (let x = 20; x < WW; x += 60) c.fillRect(x - 2, 1072, 4, 18);
     c.fillStyle = '#b8c2cc'; c.fillRect(0, 1070, WW, 4); c.fillStyle = '#8a95a3'; c.fillRect(0, 1080, WW, 2);
-    // mũi tên về Paju
+    // mũi tên về Paju và đi Sejong
+    c.fillStyle = 'rgba(255,255,255,.55)';
+    for (const ax of [150, 110]) { c.beginPath(); c.moveTo(ax, 628); c.lineTo(ax - 16, 640); c.lineTo(ax, 652); c.lineTo(ax - 5, 640); c.closePath(); c.fill(); }
+    for (const ax of [2250, 2290]) { c.beginPath(); c.moveTo(ax, 628); c.lineTo(ax + 16, 640); c.lineTo(ax, 652); c.lineTo(ax + 5, 640); c.closePath(); c.fill(); }
+  }
+
+  // Sejong đầu thu: trời xanh cao, mây ti mỏng, núi xa, dãy chung cư cao tầng mới, hàng cây lấm tấm vàng;
+  // vỉa hè đá xám, đường có làn xe buýt riêng sơn đỏ viền xanh, công viên hồ: bãi cỏ, quảng trường lát gạch, thảm cao su sân chơi, hồ có bờ gỗ và lau sậy;
+  // đường đi bộ và đường xe đạp xanh ven sông, lan can, sông Geum rộng với cầu đi bộ tròn hình chữ ㅇ
+  function groundSejong(c, r) {
+    const sky = c.createLinearGradient(0, 0, 0, 330); sky.addColorStop(0, '#3f8fe0'); sky.addColorStop(1, '#cde6f6');
+    c.fillStyle = sky; c.fillRect(0, 0, WW, 330);
+    c.strokeStyle = 'rgba(255,255,255,.7)'; c.lineCap = 'round'; for (let i = 0; i < 16; i++) { const x = r() * WW, y = 40 + r() * 150, w = 60 + r() * 140; c.lineWidth = 2 + r() * 4; c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + w * .5, y - 8 - r() * 8, x + w, y - 4); c.stroke(); } c.lineCap = 'butt';
+    // núi xa
+    const far = x => 262 + Math.sin(x / 300) * 22 + Math.sin(x / 110) * 7;
+    c.fillStyle = '#86aab0'; c.beginPath(); c.moveTo(0, 340); for (let x = 0; x <= WW; x += 12) c.lineTo(x, far(x)); c.lineTo(WW, 340); c.closePath(); c.fill();
+    // dãy chung cư cao tầng mới
+    for (let x = 10; x < WW; x += 70 + r() * 60) { const w = 40 + r() * 20, h = 110 + r() * 70; c.fillStyle = ['#c9d2da', '#d6dce2', '#bcc8d2'][(r() * 3) | 0]; c.fillRect(x, 330 - h, w, h + 10); c.fillStyle = 'rgba(80,110,140,.22)'; for (let y = 338 - h; y < 330; y += 9) c.fillRect(x + 4, y, w - 8, 3); c.fillStyle = 'rgba(255,255,255,.3)'; c.fillRect(x, 330 - h, 4, h); }
+    c.fillStyle = '#a8bcc4'; c.fillRect(0, 326, WW, 164);
+    c.fillStyle = 'rgba(255,255,255,.16)'; c.fillRect(0, 326, WW, 24);
+    for (let x = -20; x < WW; ) { const w = 50 + r() * 70, h = 40 + r() * 60; c.fillStyle = ['#e0dcd4', '#c8d0d8', '#d8d0c4', '#b8c4cc'][(r() * 4) | 0]; c.fillRect(x, 420 - h, w, h + 70); c.fillStyle = 'rgba(70,100,130,.22)'; for (let y = 428 - h; y < 470; y += 14) c.fillRect(x + 5, y, w - 10, 5); x += w + 8 + r() * 30; }
+    for (let i = 0; i < 90; i++) { const x = r() * WW, y = 472 + r() * 14; c.fillStyle = ['#5a8a3a', '#7aa444', '#c8b84a', '#e8a03a'][(r() * 4) | 0]; ell(c, x, y, 18 + r() * 20, 12 + r() * 8); c.fill(); }
+    // vỉa hè đá xám phía bắc
+    c.fillStyle = '#d4d4d0'; c.fillRect(0, 490, WW, 110);
+    c.strokeStyle = 'rgba(110,110,105,.28)'; c.lineWidth = 1.2;
+    for (let y = 512; y < 600; y += 22) { c.beginPath(); c.moveTo(0, y); c.lineTo(WW, y); c.stroke(); }
+    for (let y = 490, row = 0; y < 598; y += 22, row++) for (let x = (row % 2) * 30; x < WW; x += 60) { c.beginPath(); c.moveTo(x, y); c.lineTo(x, Math.min(598, y + 22)); c.stroke(); }
+    c.fillStyle = 'rgba(255,255,255,.14)'; for (let i = 0; i < 90; i++) { c.fillRect(((r() * WW / 60) | 0) * 60 + 1, 491 + ((r() * 5) | 0) * 22, 58, 21); }
+    c.fillStyle = 'rgba(232,145,58,.7)'; for (let i = 0; i < 60; i++) { c.save(); c.translate(r() * WW, 496 + r() * 100); c.rotate(r() * 3); ell(c, 0, 0, 3, 1.6); c.fill(); c.restore(); }
+    c.fillStyle = '#9a9a94'; c.fillRect(0, 598, WW, 6);
+    // đường: làn xe buýt riêng phía bắc sơn đỏ, vạch xanh; vạch qua đường trước văn phòng luật và trạm xe đạp
+    c.fillStyle = '#4a4f57'; c.fillRect(0, 604, WW, 76);
+    c.fillStyle = 'rgba(176,72,58,.55)'; c.fillRect(0, 612, WW, 28);
+    c.fillStyle = 'rgba(255,255,255,.04)'; for (let i = 0; i < 160; i++) { ell(c, r() * WW, 608 + r() * 68, 6 + r() * 12, 1 + r()); c.fill(); }
+    c.strokeStyle = '#3f8ee0'; c.lineWidth = 2.6; c.beginPath(); c.moveTo(0, 640); c.lineTo(WW, 640); c.stroke();
+    c.strokeStyle = '#e0b83a'; c.lineWidth = 2; for (const y of [644, 648]) { c.beginPath(); c.moveTo(0, y); c.lineTo(WW, y); c.stroke(); }
+    c.strokeStyle = 'rgba(255,255,255,.7)'; c.lineWidth = 2; for (const y of [609, 675]) { c.beginPath(); c.moveTo(0, y); c.lineTo(WW, y); c.stroke(); }
+    c.fillStyle = 'rgba(255,255,255,.85)'; for (const cx of [920, 1560]) for (let y = 614; y < 672; y += 12) c.fillRect(cx - 34, y, 68, 7);
+    c.fillStyle = '#9a9a94'; c.fillRect(0, 680, WW, 6);
+    // công viên: bãi cỏ phía tây và quanh hồ, quảng trường lát gạch ở giữa
+    c.fillStyle = '#86ac4a'; c.fillRect(0, 686, WW, 354);
+    for (let i = 0; i < 520; i++) { c.fillStyle = ['#76a042', '#98b852', '#b8b858', '#6a9a3a'][(r() * 4) | 0]; ell(c, r() * WW, 690 + r() * 346, 3 + r() * 6, 1.4 + r() * 2); c.fill(); }
+    c.fillStyle = '#e6ddd0'; c.fillRect(640, 686, 1080, 354);
+    for (let y = 686; y < 1040; y += 36) for (let x = 640; x < 1720; x += 36) if (r() < .3) { c.fillStyle = r() < .5 ? 'rgba(170,120,90,.1)' : 'rgba(255,255,255,.2)'; c.fillRect(x, y, 36, Math.min(36, 1040 - y)); }
+    c.strokeStyle = 'rgba(150,130,110,.26)'; c.lineWidth = 1.2; for (let y = 722; y < 1040; y += 36) { c.beginPath(); c.moveTo(640, y); c.lineTo(1720, y); c.stroke(); } for (let x = 640; x <= 1720; x += 36) { c.beginPath(); c.moveTo(x, 686); c.lineTo(x, 1040); c.stroke(); }
+    c.fillStyle = '#c4b8a4'; c.fillRect(636, 686, 4, 354); c.fillRect(1720, 686, 4, 354);
+    // lối đi lát đá trên bãi cỏ
+    strokePath(c, [[0, 1000], [180, 1010], [380, 900], [560, 880], [640, 900]], 30, '#d8cfbf'); strokePath(c, [[0, 1000], [180, 1010], [380, 900], [560, 880], [640, 900]], 22, '#e6ddd0');
+    strokePath(c, [[1720, 960], [1840, 990], [2120, 1000], [2400, 990]], 30, '#d8cfbf'); strokePath(c, [[1720, 960], [1840, 990], [2120, 1000], [2400, 990]], 22, '#e6ddd0');
+    strokePath(c, [[1720, 740], [1900, 752], [2120, 760], [2400, 756]], 30, '#d8cfbf'); strokePath(c, [[1720, 740], [1900, 752], [2120, 760], [2400, 756]], 22, '#e6ddd0');
+    // lá vàng cam rơi trên cỏ và gạch
+    for (let i = 0; i < 160; i++) { c.fillStyle = r() < .5 ? 'rgba(242,193,78,.8)' : 'rgba(232,145,58,.75)'; c.save(); c.translate(r() * WW, 690 + r() * 346); c.rotate(r() * 3); ell(c, 0, 0, 3.4, 1.8); c.fill(); c.restore(); }
+    // thảm cao su sân chơi
+    c.fillStyle = '#e8a050'; rr(c, 1160, 770, 280, 196, 18); c.fill(); c.fillStyle = '#4fb0a0'; rr(c, 1172, 782, 256, 172, 14); c.fill();
+    c.fillStyle = 'rgba(255,255,255,.18)'; for (let i = 0; i < 40; i++) { circ(c, 1180 + r() * 240, 790 + r() * 156, 1 + r() * 2); c.fill(); }
+    c.fillStyle = '#ffd24a'; for (const [x, y] of [[1220, 930], [1380, 940], [1300, 800]]) { circ(c, x, y, 9); c.fill(); }
+    // hồ công viên: bờ gỗ, nước xanh, lau sậy, lá súng
+    c.fillStyle = '#9a7a52'; ell(c, SJL.x, SJL.y, SJL.rx + 12, SJL.ry + 10); c.fill();
+    c.strokeStyle = 'rgba(70,50,30,.35)'; c.lineWidth = 1.2; for (let k = 0; k < 64; k++) { const a = k * TAU / 64; c.beginPath(); c.moveTo(SJL.x + Math.cos(a) * SJL.rx, SJL.y + Math.sin(a) * SJL.ry); c.lineTo(SJL.x + Math.cos(a) * (SJL.rx + 12), SJL.y + Math.sin(a) * (SJL.ry + 10)); c.stroke(); }
+    const lk = c.createLinearGradient(0, SJL.y - SJL.ry, 0, SJL.y + SJL.ry); lk.addColorStop(0, '#5ab0d0'); lk.addColorStop(1, '#2f80a8'); c.fillStyle = lk; ell(c, SJL.x, SJL.y, SJL.rx, SJL.ry); c.fill();
+    c.fillStyle = 'rgba(255,255,255,.22)'; ell(c, SJL.x - 60, SJL.y - 40, 80, 10); c.fill();
+    c.strokeStyle = 'rgba(255,255,255,.4)'; c.lineWidth = 1.2; for (let i = 0; i < 26; i++) { const a = r() * TAU, d = r() * .8, x = SJL.x + Math.cos(a) * SJL.rx * d, y = SJL.y + Math.sin(a) * SJL.ry * d, w = 4 + r() * 10; c.beginPath(); c.moveTo(x - w, y); c.quadraticCurveTo(x, y - 3, x + w, y); c.stroke(); }
+    for (let i = 0; i < 9; i++) { const a = 2.2 + r() * 1.6, x = SJL.x + Math.cos(a) * SJL.rx * .82, y = SJL.y + Math.sin(a) * SJL.ry * .8; c.fillStyle = '#4f9a3a'; c.beginPath(); c.moveTo(x, y); c.arc(x, y, 7, .4, TAU - .2); c.closePath(); c.fill(); }
+    for (let i = 0; i < 22; i++) { const a = -.6 + r() * 1.4, x = SJL.x + Math.cos(a) * (SJL.rx - 6), y = SJL.y + Math.sin(a) * (SJL.ry - 4); c.strokeStyle = r() < .5 ? '#8a9a4a' : '#b8a85a'; c.lineWidth = 2; c.beginPath(); c.moveTo(x, y + 4); c.quadraticCurveTo(x + 2, y - 10, x + 4, y - 20 - r() * 8); c.stroke(); }
+    // đường đi bộ xám và đường xe đạp xanh ven sông
+    c.fillStyle = '#cfccc4'; c.fillRect(0, 1040, WW, 20); c.fillStyle = '#3f9a6a'; c.fillRect(0, 1060, WW, 26);
+    c.strokeStyle = 'rgba(255,255,255,.8)'; c.lineWidth = 2; c.setLineDash([18, 14]); c.beginPath(); c.moveTo(0, 1073); c.lineTo(WW, 1073); c.stroke(); c.setLineDash([]);
+    c.strokeStyle = 'rgba(255,255,255,.6)'; c.beginPath(); c.moveTo(0, 1060); c.lineTo(WW, 1060); c.stroke();
+    // sông Geum
+    const wv = c.createLinearGradient(0, SJR, 0, WH); wv.addColorStop(0, '#5aa8c8'); wv.addColorStop(1, '#3a7898'); c.fillStyle = wv; c.fillRect(0, SJR - 4, WW, WH - SJR + 4);
+    c.strokeStyle = 'rgba(255,255,255,.36)'; c.lineWidth = 1.4; for (let i = 0; i < 140; i++) { const x = r() * WW, y = SJR + 14 + r() * 190, w = 4 + r() * 12; c.beginPath(); c.moveTo(x - w, y); c.quadraticCurveTo(x, y - 3, x + w, y); c.stroke(); }
+    c.fillStyle = 'rgba(255,255,255,.5)'; for (let i = 0; i < 60; i++) { ell(c, r() * WW, SJR + 10 + r() * 200, 3 + r() * 5, 1); c.fill(); }
+    // cầu đi bộ tròn Ieung: vòng tròn lớn trên các trụ, mặt cầu xám sáng, bóng trên nước
+    const BX = 1700, BY = 1196, BRX = 300, BRY = 66;
+    c.strokeStyle = 'rgba(20,50,70,.25)'; c.lineWidth = 16; ell(c, BX + 6, BY + 14, BRX, BRY); c.stroke();
+    c.fillStyle = '#8a95a3'; for (let k = 0; k < 14; k++) { const a = k * TAU / 14 + .1, x = BX + Math.cos(a) * BRX, y = BY + Math.sin(a) * BRY; c.fillRect(x - 3, y, 6, 22 - Math.sin(a) * 6); }
+    c.strokeStyle = '#6f7a88'; c.lineWidth = 16; ell(c, BX, BY + 4, BRX, BRY); c.stroke();
+    c.strokeStyle = '#dfe4ea'; c.lineWidth = 12; ell(c, BX, BY, BRX, BRY); c.stroke();
+    c.strokeStyle = 'rgba(120,130,145,.5)'; c.lineWidth = 1.2; ell(c, BX, BY, BRX - 4, BRY - 3); c.stroke(); ell(c, BX, BY, BRX + 4, BRY + 3); c.stroke();
+    c.fillStyle = '#b8c2cc'; c.fillRect(BX - 14, SJR - 4, 28, BY - BRY - SJR + 8);
+    c.fillStyle = '#f2c14e'; for (let k = 0; k < 18; k++) { const a = k * TAU / 18, x = BX + Math.cos(a) * BRX, y = BY + Math.sin(a) * BRY; circ(c, x, y, 1.6); c.fill(); }
+    for (const [a, col] of [[-2.2, '#e5484d'], [-1.1, '#3f8ee0'], [.6, '#ffd24a'], [2.4, '#2bb35a']]) { const x = BX + Math.cos(a) * BRX, y = BY + Math.sin(a) * BRY; c.fillStyle = col; rr(c, x - 2.4, y - 9, 4.8, 8, 2); c.fill(); c.fillStyle = '#f0c8a8'; circ(c, x, y - 11, 2.6); c.fill(); }
+    // lan can thép mép đường xe đạp
+    c.fillStyle = '#8a95a3'; for (let x = 20; x < WW; x += 60) if (Math.abs(x - BX) > 20) c.fillRect(x - 2, 1072, 4, 18);
+    c.fillStyle = '#b8c2cc'; c.fillRect(0, 1070, BX - 16, 4); c.fillRect(BX + 16, 1070, WW - BX - 16, 4); c.fillStyle = '#8a95a3'; c.fillRect(0, 1080, BX - 16, 2); c.fillRect(BX + 16, 1080, WW - BX - 16, 2);
+    // mũi tên về Ulsan
     c.fillStyle = 'rgba(255,255,255,.55)';
     for (const ax of [150, 110]) { c.beginPath(); c.moveTo(ax, 628); c.lineTo(ax - 16, 640); c.lineTo(ax, 652); c.lineTo(ax - 5, 640); c.closePath(); c.fill(); }
   }
@@ -3417,6 +3556,7 @@ const World = (() => {
     if (RID === 'boseong') return y + r > BSR - 14;
     if (RID === 'paju') return y + r > PJR - 14;
     if (RID === 'ulsan') return y + r > ULR - 14;
+    if (RID === 'sejong') return y + r > SJR - 14 || ((x - SJL.x) / (SJL.rx + 12 + r)) ** 2 + ((y - SJL.y) / (SJL.ry + 10 + r)) ** 2 < 1;
     if (RID === 'hanok') return ((x - LP.x) / (LP.rx + r)) ** 2 + ((y - LP.y) / (LP.ry + r)) ** 2 < 1;
     if (RID === 'gyeongju') return ((x - GP.x) / (GP.rx + r)) ** 2 + ((y - GP.y) / (GP.ry + r)) ** 2 < 1;
     if (RID === 'suncheon') return ((x - MF.x) / (MF.rx + r)) ** 2 + ((y - MF.y) / (MF.ry + r)) ** 2 < 1 || (x + r > RF.x0 && y + r > RF.y0 && !onBoardwalk(x, y));
@@ -3446,7 +3586,7 @@ const World = (() => {
 
   // ───── hạt: cánh hoa, bướm, mây ─────
   const clouds = [0, 1, 2, 3].map(i => ({ x: i * 600, y: 200 + i * 280, r: 260 + i * 40 }));
-  const FLY = { village: [[880, 850], [1120, 850], [1640, 760], [380, 770], [760, 640]], market: [[300, 880], [760, 890], [1210, 880], [1660, 910], [700, 1100]], school: [[1150, 1110], [700, 1160], [1500, 1150], [1700, 570], [1360, 700]], river: [[700, 800], [1400, 640], [1650, 780], [300, 760], [1050, 640]], beach: [[600, 700], [1100, 760], [1700, 800], [350, 820], [1950, 700]], city: [[260, 1040], [880, 1100], [2150, 1060], [1600, 1080], [700, 900]], hanok: [[560, 1000], [1200, 820], [1900, 900], [1500, 980], [700, 1080]], jeju: [[1150, 900], [1300, 1000], [1050, 980], [1700, 760], [900, 760]], campus: [[1700, 1080], [1500, 950], [1950, 1120], [600, 1000], [2100, 1110]], ski: [[600, 1000], [700, 1100], [800, 1000], [900, 1100], [1000, 1000]], apt: [[1900, 1100], [2100, 1080], [1700, 1110], [800, 880], [1500, 1100]], yeouido: [[1600, 960], [1800, 1060], [2100, 960], [700, 1060], [2250, 1060]], gyeongju: [[820, 1000], [960, 1050], [1060, 990], [1700, 1120], [2250, 960]], suncheon: [[700, 980], [1480, 1060], [1500, 880], [1000, 820], [420, 760]], incheon: [[400, 830], [700, 1030], [1300, 1040], [150, 1060], [900, 820]], sangam: [[480, 1000], [900, 1060], [1300, 1000], [1700, 1060], [700, 900]], daejeon: [[420, 980], [900, 1000], [1600, 990], [1900, 1000], [1200, 860]], gamcheon: [[440, 980], [1000, 960], [1600, 990], [2000, 950], [1300, 760]], gwangalli: [[440, 760], [880, 1000], [1600, 990], [2000, 950], [1300, 760]], hahoe: [[600, 990], [1000, 720], [1560, 990], [1900, 820], [300, 880]], chuncheon: [[600, 760], [1000, 900], [1400, 760], [2200, 760], [300, 900]], seongsu: [[560, 950], [760, 1000], [1100, 740], [1420, 740], [320, 960]], daegu: [[560, 740], [1160, 760], [1480, 760], [2200, 940], [300, 940]], sokcho: [[560, 760], [900, 900], [1300, 740], [1900, 880], [2200, 940]], gwanghwamun: [[560, 760], [900, 940], [1300, 740], [1900, 960], [2200, 940]], boseong: [[1250, 760], [700, 1020], [2150, 860], [1700, 1030], [450, 900]], paju: [[600, 800], [1100, 820], [1500, 900], [1900, 800], [400, 1000]], ulsan: [[700, 760], [1250, 900], [1650, 950], [2000, 880], [420, 980]] };
+  const FLY = { village: [[880, 850], [1120, 850], [1640, 760], [380, 770], [760, 640]], market: [[300, 880], [760, 890], [1210, 880], [1660, 910], [700, 1100]], school: [[1150, 1110], [700, 1160], [1500, 1150], [1700, 570], [1360, 700]], river: [[700, 800], [1400, 640], [1650, 780], [300, 760], [1050, 640]], beach: [[600, 700], [1100, 760], [1700, 800], [350, 820], [1950, 700]], city: [[260, 1040], [880, 1100], [2150, 1060], [1600, 1080], [700, 900]], hanok: [[560, 1000], [1200, 820], [1900, 900], [1500, 980], [700, 1080]], jeju: [[1150, 900], [1300, 1000], [1050, 980], [1700, 760], [900, 760]], campus: [[1700, 1080], [1500, 950], [1950, 1120], [600, 1000], [2100, 1110]], ski: [[600, 1000], [700, 1100], [800, 1000], [900, 1100], [1000, 1000]], apt: [[1900, 1100], [2100, 1080], [1700, 1110], [800, 880], [1500, 1100]], yeouido: [[1600, 960], [1800, 1060], [2100, 960], [700, 1060], [2250, 1060]], gyeongju: [[820, 1000], [960, 1050], [1060, 990], [1700, 1120], [2250, 960]], suncheon: [[700, 980], [1480, 1060], [1500, 880], [1000, 820], [420, 760]], incheon: [[400, 830], [700, 1030], [1300, 1040], [150, 1060], [900, 820]], sangam: [[480, 1000], [900, 1060], [1300, 1000], [1700, 1060], [700, 900]], daejeon: [[420, 980], [900, 1000], [1600, 990], [1900, 1000], [1200, 860]], gamcheon: [[440, 980], [1000, 960], [1600, 990], [2000, 950], [1300, 760]], gwangalli: [[440, 760], [880, 1000], [1600, 990], [2000, 950], [1300, 760]], hahoe: [[600, 990], [1000, 720], [1560, 990], [1900, 820], [300, 880]], chuncheon: [[600, 760], [1000, 900], [1400, 760], [2200, 760], [300, 900]], seongsu: [[560, 950], [760, 1000], [1100, 740], [1420, 740], [320, 960]], daegu: [[560, 740], [1160, 760], [1480, 760], [2200, 940], [300, 940]], sokcho: [[560, 760], [900, 900], [1300, 740], [1900, 880], [2200, 940]], gwanghwamun: [[560, 760], [900, 940], [1300, 740], [1900, 960], [2200, 940]], boseong: [[1250, 760], [700, 1020], [2150, 860], [1700, 1030], [450, 900]], paju: [[600, 800], [1100, 820], [1500, 900], [1900, 800], [400, 1000]], ulsan: [[700, 760], [1250, 900], [1650, 950], [2000, 880], [420, 980]], sejong: [[420, 760], [700, 790], [1000, 900], [1900, 760], [250, 900]] };
   const flies = [0, 1, 2, 3, 4].map(i => ({ x: 860 + i * 80, y: 820 + (i % 2) * 60, i, t: i * 2, c: ['#fff', '#ffe36b', '#ffb3c6', '#fff', '#b3e0ff'][i] }));
   function updateFx(dt, view) {
     const snow = RID === 'ski' || RID === 'chuncheon' || RID === 'gwanghwamun';
@@ -3585,7 +3725,7 @@ const World = (() => {
     if (RID === 'ski') liftOverlay(ctx, t);
     if (RID === 'paju') { ctx.strokeStyle = 'rgba(205,218,234,.55)'; ctx.lineWidth = 1.1; ctx.beginPath(); for (const p of parts) { ctx.moveTo(p.x, p.y); ctx.lineTo(p.x + p.s * .125, p.y - p.s); } ctx.stroke(); ctx.fillStyle = 'rgba(70,90,120,.07)'; ctx.fillRect(cam.x, cam.y, vw, vh); }
     else if (RID === 'ski' || RID === 'chuncheon' || RID === 'gwanghwamun') { for (const p of parts) { ctx.fillStyle = p.s > 2.2 ? 'rgba(255,255,255,.95)' : 'rgba(255,255,255,.75)'; circ(ctx, p.x, p.y, p.s); ctx.fill(); } }
-    else for (const p of parts) { ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.a); ctx.fillStyle = RID === 'hahoe' ? (p.s > 2.4 ? '#f0a03a' : '#d9572e') : RID === 'suncheon' ? (p.s > 2.4 ? '#f6eedb' : '#e6d8b4') : RID === 'seongsu' ? (p.s > 2.4 ? '#ffffff' : '#f1eee6') : RID === 'daegu' ? (p.s > 2.4 ? '#fff6d6' : '#ffe9a8') : RID === 'sokcho' ? (p.s > 2.4 ? '#ffc43a' : '#e5484d') : RID === 'ulsan' ? (p.s > 2.4 ? '#ffffff' : '#fff6c8') : p.s > 2.4 ? '#ffd1dc' : '#ffb3c6'; ell(ctx, 0, 0, p.s * 1.5, p.s * .8); ctx.fill(); ctx.restore(); }
+    else for (const p of parts) { ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.a); ctx.fillStyle = RID === 'hahoe' ? (p.s > 2.4 ? '#f0a03a' : '#d9572e') : RID === 'suncheon' ? (p.s > 2.4 ? '#f6eedb' : '#e6d8b4') : RID === 'seongsu' ? (p.s > 2.4 ? '#ffffff' : '#f1eee6') : RID === 'daegu' ? (p.s > 2.4 ? '#fff6d6' : '#ffe9a8') : RID === 'sokcho' ? (p.s > 2.4 ? '#ffc43a' : '#e5484d') : RID === 'ulsan' ? (p.s > 2.4 ? '#ffffff' : '#fff6c8') : RID === 'sejong' ? (p.s > 2.4 ? '#f2c14e' : '#e8913a') : p.s > 2.4 ? '#ffd1dc' : '#ffb3c6'; ell(ctx, 0, 0, p.s * 1.5, p.s * .8); ctx.fill(); ctx.restore(); }
     if (RID !== 'ski' && RID !== 'chuncheon' && RID !== 'gwanghwamun' && RID !== 'paju') for (const f of flies) { const w = Math.abs(Math.sin(f.t * 18)) * 4 + 1; ctx.fillStyle = f.c; ell(ctx, f.x - 2.5, f.y, w, 3.2); ctx.fill(); ell(ctx, f.x + 2.5, f.y, w, 3.2); ctx.fill(); }
     // bóng mây
     if (RID === 'market') lanterns(ctx, t, cam);
@@ -3631,7 +3771,7 @@ const World = (() => {
     ctx.fillStyle = 'rgba(43,34,48,.82)'; rr(ctx, x - w / 2, y - 9, w, 18, 9); ctx.fill();
     ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, x, y + .5);
   }
-  const MK = { x_namu: 120, z_taegeukgi: 120, z_bomyeok: 120, z_seojeom: 96, z_hakgyo: 110, h_annaeso: 120, h_maejeom: 96, h_bunsu: 140, h_tenteu: 90, h_sseuregi: 60, h_geumji: 104, h_yuramseon: 70, b_parasol: 110, b_morae: 90, b_jogae: 40, b_pado: 40, b_gujodae: 150, b_hoetjip: 96, b_maepyoso: 130, b_deungdae: 205, m_hwanjeonso: 172, m_hwajangpum: 168, m_baekhwajeom: 160, m_nojeom: 136, m_eomuk: 136, m_pachulso: 168, m_yeok: 168, m_dongsang: 150, j_hanji: 112, j_minbak: 118, j_buchae: 112, j_jangdokdae: 66, j_doldam: 52, j_geune: 168, j_hongsi: 112, j_umul: 130, j_yeonkkot: 28, j_jeongja: 168, u_gonghang: 150, u_choga: 140, u_jeongnang: 80, u_olle: 96, u_batdam: 48, u_bawi: 40, u_dolhareubang: 110, c_daehakgyo: 124, c_gisuksa: 78, c_dongari: 120, c_gesipan: 100, c_jeongmun: 172, c_sigyetap: 214, c_haksaengsikdang: 168, c_eunhaengnamu: 132, p_ripeuteu: 180, p_nunsaram: 84, p_sseolmae: 30, p_sanjang: 150, p_eoreum: 24, p_nunssaum: 30, p_seukijang: 72, a_dong: 120, a_sadaricha: 90, a_upyeonham: 80, a_gwallisamuso: 150, a_mikkeureomteul: 120, a_siso: 50, a_gyeongnodang: 150, y_hoejeonmun: 70, y_jeunggwon: 130, y_bilding: 130, y_taeksi: 120, y_foodtruck: 140, y_gogijip: 160, y_daeyeoso: 80, q_bulguksa: 140, q_seokgatap: 168, q_hanbokdaeyeo: 112, q_gyeongjuppang: 112, q_bangmulgwan: 122, q_sinjong: 150, q_cheomseongdae: 168, q_kkotbat: 28, q_mudae: 150, w_saengtaegwan: 170, w_bunlijang: 124, w_gisang: 132, w_jeonmangdae: 186, w_wondumak: 128, w_jjangttungeo: 24, w_nongge: 24, w_tamsaseon: 46, w_dekeugil: 16, n_suro: 14, n_sutaek: 44, n_churipguk: 186, n_eungeupsil: 104, n_jiwonsenteo: 176, n_cheoldo: 106, n_rimujin: 112, n_teomineol: 186, n_kateu: 38, o_bangsongguk: 166, o_onair: 74, o_gonggaehol: 150, o_jeongwangpan: 186, o_dmcyeok: 118, o_junggyecha: 104, o_kamera: 66, o_yaoemudae: 176, o_eoksae: 60, o_pungnyeok: 190, e_gwahakgwan: 180, e_yeonguso: 200, e_robotgwan: 140, e_daejeonyeok: 118, e_ppangjip: 104, e_bunsu: 86, e_hanbittap: 296, e_cheonmundae: 152, e_tashu: 56, e_expodari: 30, v_photozone: 112, v_wangja: 104, v_saekjip: 196, v_jeonmangdae: 204, v_eomuk: 122, v_gongbang: 118, v_hotteok: 100, v_mulgogi: 66, v_uchetong: 132, l_hoesenteo: 206, l_oceanview: 232, l_chimaek: 222, l_busking: 110, l_gwallamseok: 116, l_mangru: 170, l_moraejogak: 70, l_yacht: 60, f_talbangmulgwan: 214, f_jonggatjip: 200, f_giwajip: 196, f_jangseung: 136, f_talchumjang: 116, f_samsindang: 130, f_gamnamu: 100, f_heukdam: 58, f_heosuabi: 84, f_narutbae: 40, r_dakgalbi: 158, r_makguksu: 158, r_hakdang: 102, r_unjeonhagwon: 134, r_nunkkot: 120, r_haksamo: 168, r_reilbaikeu: 90, r_skywalk: 98, r_namiseom: 74, r_keibeulka: 146, g_gongyu: 106, g_sujehwa: 154, g_byeokdol: 120, g_popup: 212, g_seongsuyeok: 180, g_ttareungi: 96, g_peullimaket: 172, g_badakbunsu: 70, g_nabi: 100, dg_geomjinsenteo: 112, dg_yangnyeongsi: 156, dg_yakjae: 138, dg_sangdamsenteo: 122, dg_swimteo: 126, dg_geuneulmak: 100, dg_undonggigu: 80, dg_daejong: 146, dg_napjakmandu: 164, dg_jinggeomdari: 40, sk_seoraksan: 140, sk_sanbuljosim: 116, sk_susansijang: 140, sk_dakgangjeong: 190, sk_ojingeo: 118, sk_heundeulbawi: 140, sk_danpung: 152, sk_abaimaeul: 150, sk_gaetbae: 100, sk_yeonggeumjeong: 40, gh_gapandae: 96, gh_gwanghwamun: 120, gh_sumunjang: 74, gh_geunjeongjeon: 150, gh_haechi: 104, gh_bungeoppang: 120, gh_gunbam: 110, gh_sejong: 160, gh_isunsin: 236, gh_bitchukje: 196, bs_chatjip: 150, bs_gamasot: 120, bs_icecream: 200, bs_chukje: 170, bs_dagi: 60, bs_chatbaguni: 60, bs_mullebanga: 120, bs_cheoljjuk: 60, bs_bomnamul: 50, pj_chulpandosi: 84, pj_heonchaekbang: 150, pj_bukkape: 160, pj_cheoma: 100, pj_inswaeso: 150, pj_hwalja: 84, pj_murungdeongi: 24, pj_ubi: 56, pj_jogaksang: 128, pj_geurimchaek: 116, ul_joseonso: 112, ul_keurein: 150, ul_susochungjeonso: 162, ul_goraebangmulgwan: 126, ul_keonteineo: 100, ul_amgakhwa: 132, ul_gorae: 108, ul_taehwaru: 196, ul_simnidaesup: 84, ul_daenamu: 128, ul_ganjeolgot: 84, ul_yeoneo: 24 };
+  const MK = { x_namu: 120, z_taegeukgi: 120, z_bomyeok: 120, z_seojeom: 96, z_hakgyo: 110, h_annaeso: 120, h_maejeom: 96, h_bunsu: 140, h_tenteu: 90, h_sseuregi: 60, h_geumji: 104, h_yuramseon: 70, b_parasol: 110, b_morae: 90, b_jogae: 40, b_pado: 40, b_gujodae: 150, b_hoetjip: 96, b_maepyoso: 130, b_deungdae: 205, m_hwanjeonso: 172, m_hwajangpum: 168, m_baekhwajeom: 160, m_nojeom: 136, m_eomuk: 136, m_pachulso: 168, m_yeok: 168, m_dongsang: 150, j_hanji: 112, j_minbak: 118, j_buchae: 112, j_jangdokdae: 66, j_doldam: 52, j_geune: 168, j_hongsi: 112, j_umul: 130, j_yeonkkot: 28, j_jeongja: 168, u_gonghang: 150, u_choga: 140, u_jeongnang: 80, u_olle: 96, u_batdam: 48, u_bawi: 40, u_dolhareubang: 110, c_daehakgyo: 124, c_gisuksa: 78, c_dongari: 120, c_gesipan: 100, c_jeongmun: 172, c_sigyetap: 214, c_haksaengsikdang: 168, c_eunhaengnamu: 132, p_ripeuteu: 180, p_nunsaram: 84, p_sseolmae: 30, p_sanjang: 150, p_eoreum: 24, p_nunssaum: 30, p_seukijang: 72, a_dong: 120, a_sadaricha: 90, a_upyeonham: 80, a_gwallisamuso: 150, a_mikkeureomteul: 120, a_siso: 50, a_gyeongnodang: 150, y_hoejeonmun: 70, y_jeunggwon: 130, y_bilding: 130, y_taeksi: 120, y_foodtruck: 140, y_gogijip: 160, y_daeyeoso: 80, q_bulguksa: 140, q_seokgatap: 168, q_hanbokdaeyeo: 112, q_gyeongjuppang: 112, q_bangmulgwan: 122, q_sinjong: 150, q_cheomseongdae: 168, q_kkotbat: 28, q_mudae: 150, w_saengtaegwan: 170, w_bunlijang: 124, w_gisang: 132, w_jeonmangdae: 186, w_wondumak: 128, w_jjangttungeo: 24, w_nongge: 24, w_tamsaseon: 46, w_dekeugil: 16, n_suro: 14, n_sutaek: 44, n_churipguk: 186, n_eungeupsil: 104, n_jiwonsenteo: 176, n_cheoldo: 106, n_rimujin: 112, n_teomineol: 186, n_kateu: 38, o_bangsongguk: 166, o_onair: 74, o_gonggaehol: 150, o_jeongwangpan: 186, o_dmcyeok: 118, o_junggyecha: 104, o_kamera: 66, o_yaoemudae: 176, o_eoksae: 60, o_pungnyeok: 190, e_gwahakgwan: 180, e_yeonguso: 200, e_robotgwan: 140, e_daejeonyeok: 118, e_ppangjip: 104, e_bunsu: 86, e_hanbittap: 296, e_cheonmundae: 152, e_tashu: 56, e_expodari: 30, v_photozone: 112, v_wangja: 104, v_saekjip: 196, v_jeonmangdae: 204, v_eomuk: 122, v_gongbang: 118, v_hotteok: 100, v_mulgogi: 66, v_uchetong: 132, l_hoesenteo: 206, l_oceanview: 232, l_chimaek: 222, l_busking: 110, l_gwallamseok: 116, l_mangru: 170, l_moraejogak: 70, l_yacht: 60, f_talbangmulgwan: 214, f_jonggatjip: 200, f_giwajip: 196, f_jangseung: 136, f_talchumjang: 116, f_samsindang: 130, f_gamnamu: 100, f_heukdam: 58, f_heosuabi: 84, f_narutbae: 40, r_dakgalbi: 158, r_makguksu: 158, r_hakdang: 102, r_unjeonhagwon: 134, r_nunkkot: 120, r_haksamo: 168, r_reilbaikeu: 90, r_skywalk: 98, r_namiseom: 74, r_keibeulka: 146, g_gongyu: 106, g_sujehwa: 154, g_byeokdol: 120, g_popup: 212, g_seongsuyeok: 180, g_ttareungi: 96, g_peullimaket: 172, g_badakbunsu: 70, g_nabi: 100, dg_geomjinsenteo: 112, dg_yangnyeongsi: 156, dg_yakjae: 138, dg_sangdamsenteo: 122, dg_swimteo: 126, dg_geuneulmak: 100, dg_undonggigu: 80, dg_daejong: 146, dg_napjakmandu: 164, dg_jinggeomdari: 40, sk_seoraksan: 140, sk_sanbuljosim: 116, sk_susansijang: 140, sk_dakgangjeong: 190, sk_ojingeo: 118, sk_heundeulbawi: 140, sk_danpung: 152, sk_abaimaeul: 150, sk_gaetbae: 100, sk_yeonggeumjeong: 40, gh_gapandae: 96, gh_gwanghwamun: 120, gh_sumunjang: 74, gh_geunjeongjeon: 150, gh_haechi: 104, gh_bungeoppang: 120, gh_gunbam: 110, gh_sejong: 160, gh_isunsin: 236, gh_bitchukje: 196, bs_chatjip: 150, bs_gamasot: 120, bs_icecream: 200, bs_chukje: 170, bs_dagi: 60, bs_chatbaguni: 60, bs_mullebanga: 120, bs_cheoljjuk: 60, bs_bomnamul: 50, pj_chulpandosi: 84, pj_heonchaekbang: 150, pj_bukkape: 160, pj_cheoma: 100, pj_inswaeso: 150, pj_hwalja: 84, pj_murungdeongi: 24, pj_ubi: 56, pj_jogaksang: 128, pj_geurimchaek: 116, ul_joseonso: 112, ul_keurein: 150, ul_susochungjeonso: 162, ul_goraebangmulgwan: 126, ul_keonteineo: 100, ul_amgakhwa: 132, ul_gorae: 108, ul_taehwaru: 196, ul_simnidaesup: 84, ul_daenamu: 128, ul_ganjeolgot: 84, ul_yeoneo: 24, sj_cheongsa: 66, sj_oksangjeongwon: 162, sj_doseogwan: 72, sj_eoulling: 128, sj_beoseuchaero: 152, sj_hannuri: 150, sj_kosmoseu: 84, sj_mugunghwa: 120, sj_yumocha: 70, sj_hosugongwon: 84, sj_geumgang: 24, sj_ieungdari: 24 };
   function drawMarkers(ctx, P, state) {
     const t = state.time;
     for (const n of npcs) {
@@ -3680,7 +3820,7 @@ const World = (() => {
   function updateActors(dt, P) {
     if (RID === 'school') updateCars(dt, P);
     if (RID === 'river') { RB.x += 26 * dt; if (RB.x > WW + 160) RB.x = -160; }
-    const walkers = RID === 'city' ? WALK : RID === 'hanok' ? WALKH : RID === 'jeju' ? WALKJ : RID === 'campus' ? WALKC : RID === 'ski' ? WALKS : RID === 'apt' ? WALKA : RID === 'yeouido' ? WALKY : RID === 'gyeongju' ? WALKG : RID === 'suncheon' ? WALKN : RID === 'incheon' ? WALKI : RID === 'sangam' ? WALKD : RID === 'daejeon' ? WALKE : RID === 'gamcheon' ? WALKV : RID === 'gwangalli' ? WALKL : RID === 'hahoe' ? WALKHH : RID === 'chuncheon' ? WALKCC : RID === 'seongsu' ? WALKSS : RID === 'daegu' ? WALKDG : RID === 'sokcho' ? WALKSK : RID === 'gwanghwamun' ? WALKGH : RID === 'boseong' ? WALKBS : RID === 'paju' ? WALKPJ : RID === 'ulsan' ? WALKUL : null;
+    const walkers = RID === 'city' ? WALK : RID === 'hanok' ? WALKH : RID === 'jeju' ? WALKJ : RID === 'campus' ? WALKC : RID === 'ski' ? WALKS : RID === 'apt' ? WALKA : RID === 'yeouido' ? WALKY : RID === 'gyeongju' ? WALKG : RID === 'suncheon' ? WALKN : RID === 'incheon' ? WALKI : RID === 'sangam' ? WALKD : RID === 'daejeon' ? WALKE : RID === 'gamcheon' ? WALKV : RID === 'gwangalli' ? WALKL : RID === 'hahoe' ? WALKHH : RID === 'chuncheon' ? WALKCC : RID === 'seongsu' ? WALKSS : RID === 'daegu' ? WALKDG : RID === 'sokcho' ? WALKSK : RID === 'gwanghwamun' ? WALKGH : RID === 'boseong' ? WALKBS : RID === 'paju' ? WALKPJ : RID === 'ulsan' ? WALKUL : RID === 'sejong' ? WALKSJ : null;
     if (RID === 'yeouido') for (const v of VEH) { v.x += v.v * dt; if (v.x > WW + 160) v.x = -160; if (v.x < -160) v.x = WW + 160; }
     if (walkers) for (const w of walkers) { w.x += w.v * dt; if ((w.v > 0 && w.x > (w.x1 || 2330)) || (w.v < 0 && w.x < (w.x0 || 70))) w.v *= -1; }
     for (const n of npcs) {
@@ -3692,7 +3832,7 @@ const World = (() => {
     const c = pet; c.t += dt; c.wait -= dt;
     if (c.wait <= 0) {
       if (c.moving) { c.moving = false; c.wait = 2 + Math.random() * 3; }
-      else { const a = Math.random() * TAU, sp = c.kind === 'tortoise' ? .3 : c.kind === 'crane' ? .55 : c.kind === 'seal' ? .45 : c.kind === 'cheongdungori' ? .55 : c.kind === 'kkotsasum' ? .6 : c.kind === 'waegari' ? .5 : c.kind === 'sanyang' ? .7 : c.kind === 'jikbakguri' ? .6 : c.kind === 'gorani' ? .7 : c.kind === 'pjfrog' ? .5 : c.kind === 'ulegret' ? .55 : 1; c.vx = Math.cos(a) * 40 * sp; c.vy = Math.sin(a) * 28 * sp; c.moving = true; c.wait = (1 + Math.random() * 1.5) / sp; }
+      else { const a = Math.random() * TAU, sp = c.kind === 'tortoise' ? .3 : c.kind === 'crane' ? .55 : c.kind === 'seal' ? .45 : c.kind === 'cheongdungori' ? .55 : c.kind === 'kkotsasum' ? .6 : c.kind === 'waegari' ? .5 : c.kind === 'sanyang' ? .7 : c.kind === 'jikbakguri' ? .6 : c.kind === 'gorani' ? .7 : c.kind === 'pjfrog' ? .5 : c.kind === 'ulegret' ? .55 : c.kind === 'sjhedgehog' ? .5 : 1; c.vx = Math.cos(a) * 40 * sp; c.vy = Math.sin(a) * 28 * sp; c.moving = true; c.wait = (1 + Math.random() * 1.5) / sp; }
     }
     if (c.moving) {
       const [hx, hy, hr] = c.home;
