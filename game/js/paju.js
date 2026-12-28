@@ -367,7 +367,7 @@ Object.assign(QUEST, {
   rainyseason: { text: 'Trú mưa ở quán cà phê sách của chị Daeun', npc: 'bookcafeshin' },
   lifelong: { text: 'Gặp ông Youngsoo, học sinh 70 tuổi, ở hiệu sách cũ', npc: 'latebloomer' },
   test_paju: { text: 'Làm bài thi thử ở xưởng in của chú Taeho', npc: 'printerjung' },
-  done_paju: { text: 'Bạn đã học xong Vùng 27 và cả 6 vùng TOPIK 4. Các vùng TOPIK 5 sẽ sớm mở', npc: null }
+  done_paju: { text: 'Bạn đã học xong Vùng 27 và cả 6 vùng TOPIK 4. Đi tàu KTX ở cổng phía đông tới Ulsan, mở đầu TOPIK 5 (Vùng 28)', npc: null }
 });
 
 TEST_INTRO.paju = [
