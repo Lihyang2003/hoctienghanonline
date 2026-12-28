@@ -369,7 +369,7 @@ Object.assign(QUEST, {
   usedtrade: { text: 'Đi chợ đồ cũ, mua bán với chị Sora', npc: 'secondpark' },
   petlife: { text: 'Gặp anh Jiho, huấn luyện viên chó, ở sân chơi cho chó', npc: 'dogjung' },
   test_seongsu: { text: 'Làm bài thi thử với bác Gilsu, thợ đóng giày thủ công', npc: 'shoemakeroh' },
-  done_seongsu: { text: 'Bạn đã học xong Vùng 22. Các vùng TOPIK 4 tiếp theo sẽ sớm mở', npc: null }
+  done_seongsu: { text: 'Bạn đã học xong Vùng 22. Đi tàu KTX ở cổng phía đông tới Vùng 23 (Daegu)', npc: null }
 });
 
 TEST_INTRO.seongsu = [
