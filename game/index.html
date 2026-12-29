@@ -16,7 +16,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:#2b2230;color:var(--in
 button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline-offset:2px}
 [hidden]{display:none!important}
-#cv{position:fixed;inset:0;width:100%;height:100%;display:block}
+#gl,#cv{position:fixed;inset:0;width:100%;height:100%;display:block}
 .ko,.k{font-family:"Noto Sans KR",sans-serif;font-weight:700;word-break:keep-all;overflow-wrap:anywhere}
 
 /* nút chung */
@@ -319,6 +319,7 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 </style>
 </head>
 <body>
+<canvas id="gl" aria-hidden="true" hidden></canvas>
 <canvas id="cv" aria-label="Làng Hoa Anh Đào"></canvas>
 
 <div id="loading">벚꽃 마을…</div>
@@ -497,6 +498,8 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 <script src="js/art_cheongju.js"></script>
 <script src="js/art_mokpo.js"></script>
 <script src="js/world.js"></script>
+<script src="js/scene3d.js"></script>
+<script src="js/ambience.js"></script>
 <script src="js/lesson.js"></script>
 <script src="js/main.js"></script>
 </body>

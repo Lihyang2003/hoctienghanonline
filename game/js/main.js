@@ -3,7 +3,7 @@
   const $ = s => document.querySelector(s);
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
   const KEY = 'handuky.v1';
-  const fresh = () => ({ v: 1, char: null, region: 'village', topics: {}, words: {}, gram: {}, found: {}, tests: {}, certs: {}, set: { rom: true, vi: true, music: true, sfx: true, voice: true }, pos: null, tut: false });
+  const fresh = () => ({ v: 1, char: null, region: 'village', topics: {}, words: {}, gram: {}, found: {}, tests: {}, certs: {}, set: { rom: true, vi: true, music: true, sfx: true, amb: true, voice: true, gl: true }, pos: null, tut: false });
   function migrate(s) {
     s = { ...fresh(), ...s };
     s.set = { ...fresh().set, ...s.set };
@@ -51,7 +51,7 @@
       voBuf(fi).then(buf => {
         if (tok !== VO.tok) return;
         const s = AU.ctx.createBufferSource(); s.buffer = buf; s.playbackRate.value = rate; s.connect(AU.voice);
-        s.start(0, Math.max(0, st - .02), du + .06); VO.src = s;
+        s.start(0, Math.max(0, st - .02), du + .06); VO.src = s; s.onended = () => { if (VO.src === s) VO.src = null; };
       }).catch(() => { if (tok === VO.tok) speakTTS(k, slow); });
       return;
     }
@@ -80,6 +80,7 @@
       AU.mus = AU.ctx.createGain(); AU.mus.gain.value = 0; AU.mus.connect(AU.out);
       const dl = AU.ctx.createDelay(); dl.delayTime.value = .32; const fb = AU.ctx.createGain(); fb.gain.value = .28;
       AU.mus.connect(dl); dl.connect(fb); fb.connect(dl); dl.connect(AU.out);
+      Ambience.attach(AU.ctx, AU.out);
       startMusic();
     } catch (e) { AU.ctx = null; }
   }
@@ -232,7 +233,14 @@
     cam.w = VW / Z; cam.h = VH / Z;
     World.setScale(Math.min(3, dpr * Z));
     World.makeVignette(VW, VH, dpr);
+    Scene3D.resize(VW, VH, Z);
     if (!built) { World.buildGround(Math.max(1, Math.min(1.25, dpr * Z))); built = true; }
+  }
+  // cảnh 3D: bật được thì cv chỉ còn vẽ dấu hiệu và chữ, nằm trên khung WebGL
+  let use3d = false;
+  async function set3d(on) {
+    if (on && !Scene3D.ok) { await Scene3D.init($('#gl')); if (Scene3D.ok) Scene3D.resize(VW, VH, Z); }
+    use3d = !!(on && Scene3D.ok); $('#gl').hidden = !use3d; if (use3d) Scene3D.forget(); else World.clearSprites();
   }
   function follow(dt, x, y, snap) {
     const tx = Math.max(0, Math.min(World.WW - cam.w, x - cam.w / 2)), ty = Math.max(0, Math.min(World.WH - cam.h, y - cam.h / 2));
@@ -271,11 +279,12 @@
   cv.addEventListener('pointercancel', endPointer);
 
   function tapAt(sx, sy) {
-    const wx = cam.x + sx / Z, wy = cam.y + sy / Z;
+    const w3 = use3d && Scene3D.unproject(sx, sy), wx = w3 ? w3.x : cam.x + sx / Z, wy = w3 ? w3.y : cam.y + sy / Z;
     let best = null, bd = 44;
     for (const o of World.interactables()) {
       const oy = o.type === 'npc' ? o.y - 26 : o.type === 'pet' ? o.y - 10 : o.type === 'gate' ? o.y - 20 : o.y - 30;
-      const d = Math.hypot(wx - o.x, wy - oy);
+      let d;
+      if (w3) { const [px, py] = Scene3D.project(o.x, o.y, o.y - oy); d = Math.hypot(sx - px, sy - py) / Z; } else d = Math.hypot(wx - o.x, wy - oy);
       if (d < bd) { bd = d; best = o; }
     }
     if (best) { P.target = { x: best.x, y: best.y + (best.type === 'npc' ? 26 : 22) }; P.goal = best; }
@@ -289,9 +298,10 @@
     if (mode !== 'play') {
       const t = state.time * .05;
       follow(dt, 1000 + Math.sin(t) * 420, 650 + Math.cos(t * 1.3) * 230);
-      World.updateActors(dt, P); World.updateFx(dt, cam);
+      World.updateActors(dt, P); World.updateFx(dt, cam); cam.free = true;
       return;
     }
+    cam.free = false;
     let mx = 0, my = 0;
     if (joy.on) { const dx = joy.x - joy.sx, dy = joy.y - joy.sy, d = Math.hypot(dx, dy); if (d > 6) { const m = Math.min(1, d / 46); mx = dx / d * m; my = dy / d * m; } }
     if (keys.has('arrowleft') || keys.has('a')) mx -= 1;
@@ -314,7 +324,8 @@
       if (P.target && !moved) { P.stuck += dt; if (P.stuck > .5) { P.target = null; P.goal = null; } }
       P.dir = Math.abs(mx) > Math.abs(my) ? (mx > 0 ? 'right' : 'left') : (my > 0 ? 'down' : 'up');
       P.t += dt;
-    } else P.t += dt * .3;
+      if (moved && (P.foot = (P.foot || 0) + dt * Math.min(1, len)) > .31) { P.foot = 0; if (S.set.sfx && AU.ctx) Ambience.step(Scene3D.surface(P.x, P.y)); }
+    } else { P.t += dt * .3; P.foot = .24; }
     World.updateActors(dt, P);
     let near = null, nd = 1e9;
     for (const o of World.interactables()) { const d = Math.hypot(o.x - P.x, o.y - P.y); if (d < reach(o) && d < nd) { nd = d; near = o; } }
@@ -330,8 +341,14 @@
   let last = performance.now();
   function frame(now) {
     const dt = Math.min(.05, (now - last) / 1000); last = now;
+    Ambience.update(dt, S.region, P, S.set.amb && !document.hidden && !Lesson.active() && !!AU.ctx, !!VO.src);
     if (!Lesson.active()) {
       update(dt);
+      if (use3d) {
+        if (!Scene3D.draw(cam, P, state)) { S.set.gl = false; persist(); set3d(false); toast('Máy hơi chậm nên game chuyển sang cảnh 2D cho mượt. Bật lại cảnh 3D trong Cài đặt.'); }
+        else Scene3D.overlay(ctx, dpr, P, state);
+        return requestAnimationFrame(frame);
+      }
       const k = dpr * Z;
       const c2 = { ...cam, x: Math.round(cam.x * k) / k, y: Math.round(cam.y * k) / k };
       World.draw(ctx, c2, Z, dpr, P, state);
@@ -361,7 +378,7 @@
     } else {
       const id = o.id, w = W[id], isNew = !S.found[id];
       S.found[id] = 1; App.learn(id); persist(); hud();
-      sfx('pop'); speak(w.ko);
+      sfx('pop'); if (o.type === 'pet' && S.set.sfx) Ambience.pet(o.kind); speak(w.ko);
       $('#pop .pc').innerHTML = `<div class="tag">${isNew ? 'Khám phá mới · thêm vào Sổ từ' : 'Đã có trong Sổ từ'}</div>
         <div class="ko huge">${esc(w.ko)}</div>${S.set.rom ? `<div class="rom">${esc(w.rom)}</div>` : ''}<div class="vi">${esc(w.vi)}</div>
         <div class="row"><button class="ib" data-say="${esc(w.ko)}" aria-label="Nghe lại"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button><span class="sp"></span><button class="btn pri" data-close>Đóng</button></div>`;
@@ -463,12 +480,12 @@
 
   // Cài đặt
   function renderSet() {
-    const T = [['rom', 'Hiện phiên âm La-tinh', 'Ví dụ: annyeonghaseyo'], ['vi', 'Luôn hiện nghĩa tiếng Việt', 'Tắt đi thì chạm “Xem nghĩa” mới hiện'], ['voice', 'Giọng người Hàn thu sẵn', 'Tắt thì dùng giọng đọc của máy'], ['music', 'Nhạc nền', 'Tự tắt khi đang học'], ['sfx', 'Âm thanh', 'Tiếng bấm, đúng, sai']];
+    const T = [['rom', 'Hiện phiên âm La-tinh', 'Ví dụ: annyeonghaseyo'], ['vi', 'Luôn hiện nghĩa tiếng Việt', 'Tắt đi thì chạm “Xem nghĩa” mới hiện'], ['voice', 'Giọng người Hàn thu sẵn', 'Tắt thì dùng giọng đọc của máy'], ['music', 'Nhạc nền', 'Tự tắt khi đang học'], ['amb', 'Tiếng môi trường', 'Sóng, gió, chim, xe cộ quanh bạn'], ['sfx', 'Âm thanh', 'Tiếng bấm, đúng, sai, bước chân'], ['gl', 'Cảnh 3D', 'Tắt nếu máy nóng hoặc giật']];
     $('#set .opts2').innerHTML = T.map(([k, a, b]) => `<label class="tg"><span><b>${a}</b><small>${b}</small></span><input type="checkbox" id="set-${k}" data-k="${k}" ${S.set[k] ? 'checked' : ''}><i></i></label>`).join('');
     const dev = !window.speechSynthesis ? 'máy không có giọng tiếng Hàn' : koVoice ? `giọng của máy: ${koVoice.name}` : 'máy chưa có giọng tiếng Hàn';
     $('#set .voice').textContent = VO.man ? `Đang dùng giọng người Hàn thu sẵn (${Object.keys(VO.man.c).length} câu). Câu nào chưa thu thì dùng ${dev}.` : `Chưa tải được giọng thu sẵn, đang dùng ${dev}.`;
   }
-  $('#set').addEventListener('change', e => { const k = e.target.dataset.k; if (k) { S.set[k] = e.target.checked; persist(); } });
+  $('#set').addEventListener('change', e => { const k = e.target.dataset.k; if (k) { S.set[k] = e.target.checked; persist(); if (k === 'gl') set3d(S.set.gl); } });
   $('#b-set').addEventListener('click', () => { renderSet(); openModal('#set'); });
   $('#b-test-voice').addEventListener('click', () => speak('안녕하세요! 만나서 반갑습니다.'));
   $('#b-reset').addEventListener('click', () => dialog('Xoá toàn bộ tiến trình và bắt đầu lại?', 'Xoá', () => { S = fresh(); persist(); location.reload(); }));
@@ -568,8 +585,9 @@
     resize();
     addEventListener('resize', resize);
     showTitle();
-    requestAnimationFrame(t => { last = t; frame(t); });
-    $('#loading').hidden = true;
+    const go = () => { if (go.done) return; go.done = true; requestAnimationFrame(t => { last = t; frame(t); }); $('#loading').hidden = true; };
+    if (S.set.gl) set3d(true).then(go, go); else go();
+    setTimeout(go, 5000);
   }
   const fontsReady = Promise.race([
     Promise.all(['16px Jua', '700 16px "Noto Sans KR"', '700 16px "Be Vietnam Pro"'].map(f => document.fonts?.load(f, '가나다 Ạ') || 0)),
