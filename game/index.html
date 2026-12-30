@@ -104,6 +104,35 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 #toast.in{animation:tin .35s ease-out}
 #lesson.on~#toast{display:none}
 
+#mini{position:absolute;right:max(12px,var(--sr));top:calc(max(10px,var(--st)) + 64px);width:clamp(92px,29vh,124px);aspect-ratio:1;border-radius:50%;border:4px solid #fff;background:#dfeee0;padding:0;box-shadow:0 4px 0 rgba(43,34,48,.18),0 8px 20px rgba(43,34,48,.18)}
+#mini canvas{width:100%;height:100%;display:block;border-radius:50%}
+#mini span{position:absolute;left:50%;bottom:-9px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:9px;padding:1px 9px;font-size:11px;font-weight:700;white-space:nowrap}
+
+/* bản đồ tổng quan */
+#map .panel{width:min(1080px,96vw);padding:10px 14px 14px;overflow:hidden}
+#map .bk-h{align-items:center;margin-bottom:6px}#map .bk-h h3,#map .bk-h small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#map .bk-h h3{flex:0 1 auto;font-size:18px}#map .bk-h small{flex:0 2 auto}#map .bk-h .ib{flex:none}
+.mapw{display:flex;gap:12px;align-items:stretch;--mh:calc(92vh - 82px)}
+.mapv{position:relative;flex:0 1 auto;width:min(calc(100% - 244px),calc(var(--mh) * var(--ar,2)));aspect-ratio:var(--ar,2);align-self:flex-start;border-radius:14px;overflow:hidden;background:#dfeee0;box-shadow:inset 0 0 0 2px var(--line)}
+.mapv canvas{width:100%;height:100%;display:block}
+.mlist{flex:1 1 232px;min-width:0;max-height:var(--mh);overflow:auto;touch-action:pan-y;overscroll-behavior:contain}
+.mlist h4{margin:8px 0 4px;font-size:13px;color:var(--pink)}.mlist h4:first-child{margin-top:0}.mlist h4 small{color:var(--mute);font-weight:600}
+.mi{display:flex;gap:9px;align-items:center;width:100%;min-height:44px;border:0;background:transparent;border-radius:12px;padding:4px 8px;text-align:left;color:var(--ink)}
+.mi:hover{background:#fff4f8}.mi.on{background:#ffe6ee}
+.mi>span{flex:1;min-width:0;line-height:1.25}.mi b{display:block;font-size:14px}.mi span small{font-size:12.5px;color:#6b5a66}
+.mi em{font-style:normal;font-size:12px;font-weight:700;color:var(--mute);white-space:nowrap}.mi em.ok{color:#17a085}.mi em.ms{color:#eba400}.mi em.ms i{color:#e3d9de;font-style:normal}
+.no,.pin.np i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--c);color:#fff;font-style:normal;font-weight:800;font-size:13px;display:grid;place-items:center}
+.mdia{flex:none;width:12px;height:12px;margin:0 7px;background:#2bb38a;transform:rotate(45deg);border-radius:2px}.mdia.f{opacity:.45}
+.pin{position:absolute;transform:translate(-50%,-50%);border:0;background:transparent;padding:0;width:34px;height:34px;display:grid;place-items:center;z-index:2}
+.pin span,.me span{position:absolute;top:calc(50% + 14px);left:50%;transform:translateX(-50%);background:rgba(43,34,48,.86);color:#fff;border-radius:8px;padding:1px 7px;font-size:11px;font-weight:700;white-space:nowrap;pointer-events:none}
+.pin.np i{border:2px solid #fff;box-shadow:0 2px 5px rgba(0,0,0,.35);font-size:12px}
+.pin.go i{animation:mgo 1.4s ease-in-out infinite}@keyframes mgo{50%{box-shadow:0 0 0 7px rgba(245,159,0,.35)}}
+.pin.gt span{position:static;transform:none}.pin.gt span{padding:2px 6px}.pin.gt{width:max-content;padding:8px 0;transform:translate(-100%,-50%)}.pin.gt.l{transform:translate(0,-50%)}.pin.gt.go span{background:#f59f00}
+.pin.sg{width:28px;height:28px;z-index:1}.pin.sg i{width:10px;height:10px;background:#2bb38a;border:2px solid #fff;transform:rotate(45deg);box-shadow:0 1px 3px rgba(0,0,0,.4)}.pin.sg.f i{opacity:.7}
+.pin.sg span{display:none;line-height:1.3;padding:3px 8px;white-space:normal;width:max-content;max-width:180px}.pin.el span{left:0;transform:none}.pin.er span{left:auto;right:0;transform:none}.pin.up span{top:auto;bottom:calc(50% + 14px)}.pin.on{z-index:5}.pin.on span{display:block;background:var(--pink)}.pin.sg.on i{width:14px;height:14px;background:var(--pink)}
+.me{position:absolute;transform:translate(-50%,-50%);z-index:4;pointer-events:none;width:0;height:0}.me i{position:absolute;left:-8px;top:-8px;width:16px;height:16px;border-radius:50%;background:#e5386d;border:3px solid #fff;box-shadow:0 0 0 4px rgba(229,56,109,.35),0 2px 6px rgba(0,0,0,.4)}
+.me span{top:auto;bottom:12px;background:#e5386d}
+@media (prefers-reduced-motion:reduce){.pin.go i{animation:none}}
+
 /* hộp thoại */
 .modal{position:fixed;inset:0;z-index:30;background:rgba(30,20,35,.5);display:grid;place-items:center;padding:12px max(12px,var(--sr)) 12px max(12px,var(--sl))}
 .panel{background:#fff;border-radius:24px;padding:18px 22px;width:min(680px,94vw);max-height:92vh;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.3);animation:pin .25s ease-out;touch-action:pan-y}
@@ -365,6 +394,7 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
     <button class="hb" id="b-help" aria-label="Hướng dẫn"><svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="10" fill="#17a085"/><path d="M9.2 9.3a2.9 2.9 0 1 1 4.3 2.5c-.9.5-1.5 1-1.5 2v.6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.3" fill="#fff"/></svg></button>
     <button class="hb" id="b-set" aria-label="Cài đặt"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="#2b2230" d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm9 3.5-2.1-.6a7 7 0 0 0-.7-1.7l1-1.9-1.9-1.9-1.9 1a7 7 0 0 0-1.7-.7L13 3h-2l-.6 2.2a7 7 0 0 0-1.7.7l-1.9-1-1.9 1.9 1 1.9a7 7 0 0 0-.7 1.7L3 11v2l2.2.6c.2.6.4 1.2.7 1.7l-1 1.9 1.9 1.9 1.9-1c.5.3 1.1.5 1.7.7L11 21h2l.6-2.2c.6-.2 1.2-.4 1.7-.7l1.9 1 1.9-1.9-1-1.9c.3-.5.5-1.1.7-1.7L21 13z"/></svg></button>
   </div>
+  <button id="mini" aria-label="Bản đồ vùng này"><canvas></canvas><span>Bản đồ</span></button>
   <button id="act"></button>
   <div id="joy" hidden><div id="knob"></div></div>
 </div>
@@ -378,6 +408,10 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 <div class="modal" id="book" hidden><div class="panel">
   <div class="bk-h"><h3>Sổ từ</h3><small></small><span class="sp"></span><button class="btn pri" id="bk-rev">Ôn nhanh</button><button class="ib ghost" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
   <div class="regs"></div><div class="tabs"></div><div class="bk-sub"></div><div class="wgrid"></div>
+</div></div>
+<div class="modal" id="map" hidden><div class="panel">
+  <div class="bk-h"><h3></h3><small></small><span class="sp"></span><button class="ib ghost" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
+  <div class="mapw"><div class="mapv"><canvas></canvas><div class="pins"></div></div><div class="mlist"></div></div>
 </div></div>
 <div class="modal" id="set" hidden><div class="panel" style="width:min(480px,92vw)">
   <div class="bk-h"><h3>Cài đặt</h3><span class="sp"></span><button class="ib ghost" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
@@ -414,6 +448,7 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
     <div>
       <h4>Nút góc trên</h4>
       <div class="hl2"><span class="sym" style="background:#ff5d8f">Sổ</span>Sổ từ: từ đã học và tab Ngữ pháp của từng vùng, chạm để nghe, bấm “Ôn nhanh” để ôn</div>
+      <div class="hl2"><span class="sym" style="background:#17a085">◎</span>Ô tròn là bản đồ quanh bạn. Chạm vào để xem bản đồ cả vùng</div>
       <div class="hl2"><span class="sym" style="background:#2b2230">⚙</span>Cài đặt: phiên âm, nghĩa tiếng Việt, giọng đọc, nhạc</div>
     </div>
   </div>
@@ -500,6 +535,7 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 <script src="js/world.js"></script>
 <script src="js/scene3d.js"></script>
 <script src="js/ambience.js"></script>
+<script src="js/minimap.js"></script>
 <script src="js/lesson.js"></script>
 <script src="js/main.js"></script>
 </body>

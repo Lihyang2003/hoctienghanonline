@@ -4277,7 +4277,7 @@ const World = (() => {
     get WW() { return WW; }, get WH() { return WH; }, get region() { return RID; }, get pet() { return pet; },
     setScale(s) { S = s; }, get GS() { return GS; },
     // cho bộ vẽ 3D và âm thanh môi trường
-    objs, dyn, cars, flies, spriteOf, drawMarkers, lanterns, liftOverlay, LIFT,
+    objs, dyn, cars, flies, spriteOf, drawKind, drawMarkers, lanterns, liftOverlay, LIFT,
     get ground() { if (!ground) buildGround(GS); return ground; }, get rev() { return REV; }, get petals() { return DEF[RID].petals; },
     clearSprites() { for (const k in sprites) delete sprites[k]; }
   };

@@ -1,10 +1,10 @@
 // Bộ vẽ 3D bằng three.js, dùng chung cho mọi vùng.
 // Mặt đất nằm ngang, phần trời núi phía bắc dựng đứng làm phông, nhà cửa và nhân vật đứng thẳng trên mặt đất;
-// thêm camera phối cảnh, bóng đổ, nước động có phản chiếu, cỏ 3D, gió, thời tiết, nhoè xa gần và ánh sáng loé.
+// thêm camera chiếu song song, bóng đổ, nước động có phản chiếu, cỏ 3D, gió, thời tiết, nhoè xa gần và ánh sáng loé.
 // Máy không chạy được WebGL thì main.js tự dùng lại bộ vẽ 2D trong world.js.
 const Scene3D = (() => {
-  const PHI = 40 * Math.PI / 180, SN = Math.sin(PHI), CS = Math.cos(PHI), FOV = 28, LEAN = .62, TANF = Math.tan(FOV * Math.PI / 360);
-  // LEAN: hình đứng ngả về phía camera để không bị xoè ra ở hai mép màn hình
+  const PHI = 40 * Math.PI / 180, SN = Math.sin(PHI), CS = Math.cos(PHI), LEAN = .62, DIST = 2.2;
+  // LEAN: hình đứng ngả về phía camera; DIST: khoảng cách camera, tính theo chiều cao khung nhìn
   const HU = (1 - LEAN) / CS + LEAN * CS, HB = LEAN * SN;
   // đường gập giữa mặt đất và phông nền
   const FOLD = { village: 128, beach: 470 }, FOLD0 = 466;
@@ -31,7 +31,7 @@ const Scene3D = (() => {
 
   let T = null, R = null, scene, camera, ok = false, failed = false, rid = null, items = [], pool = [], sprites = new Set();
   let rtMain, rtSh, rtRf, rtA, rtB, quadScene, quadCam, quad, matBlur, matOut, floor, wall, grass, weather, low = null, unit, unitThick, night = 0;
-  let VW = 1, VH = 1, Z = 1, fold = FOLD0, lean = 0, q = 0, slow = 0, frames = 0, acc = 0, cullRf = false;
+  let VW = 1, VH = 1, Z = 1, fold = FOLD0, q = 0, slow = 0, frames = 0, acc = 0, cullRf = false;
   const QUAL = [1.5, 1.25, 1, .8];
   const U = { uT: { value: 0 }, uFold: { value: FOLD0 }, uHaze: { value: null }, uTint: { value: null }, uCam: { value: null }, uSun: { value: null }, uFar: { value: 1000 }, uNight: { value: 0 } };
 
@@ -192,7 +192,7 @@ const Scene3D = (() => {
     void main() {
       vec3 b = texture2D(blur, vUv).rgb, c = texture2D(map, vUv).rgb;
       float far = smoothstep(.84, 1.1, vUv.y), near = smoothstep(.17, -.06, vUv.y);
-      c = mix(c, b, clamp(far * .6 + near * .85, 0., .9));
+      c = mix(c, b, clamp(far * .3 + near * .45, 0., .9));
       float lum = dot(b, vec3(.3, .59, .11));
       c += b * smoothstep(mix(.86, .4, uNight), 1.08, lum) * mix(.1, .42, uNight);
       vec2 q = vUv - vec2(-.05, 1.12); float ang = atan(q.y, q.x);
@@ -214,7 +214,7 @@ const Scene3D = (() => {
       T = await import('./vendor/three.module.min.js');
       R = new T.WebGLRenderer({ canvas, antialias: false, alpha: false, powerPreference: 'high-performance' });
       R.outputColorSpace = T.LinearSRGBColorSpace; R.autoClear = false; R.info.autoReset = false;
-      scene = new T.Scene(); camera = new T.PerspectiveCamera(FOV, 2, 10, 9000);
+      scene = new T.Scene(); camera = new T.OrthographicCamera(-1, 1, 1, -1, 0, 9000);
       U.uHaze.value = new T.Color(); U.uTint.value = new T.Color(1, 1, 1); U.uCam.value = camera.position; U.uSun.value = new T.Vector2(.55, .3);
       unit = strip(0); unitThick = strip(24);
       const o = { type: T.UnsignedByteType, depthBuffer: false, generateMipmaps: false, minFilter: T.LinearFilter, magFilter: T.LinearFilter };
@@ -409,19 +409,25 @@ const Scene3D = (() => {
   // ───── camera ─────
   const v3 = () => new T.Vector3();
   function placeV(x, y, h, out) { return y >= fold ? out.set(x, h * HU, y / SN - h * HB) : out.set(x, (fold - y + h) / CS, fold / SN); }
+  // Chiếu song song, góc nhìn cố định: đi hướng nào thì cả bản đồ trượt đều theo hướng đó, không xoay, không nghiêng.
+  const VIEW = 1.1;
+  const clamp = (v, a, b) => a > b ? (a + b) / 2 : Math.max(a, Math.min(b, v));
   function aim(cam, P, dt) {
-    const cx = cam.x + cam.w / 2, cy = Math.min(World.WH - cam.h * .36, Math.max(fold + 4, P.y > fold && cam.free !== true ? P.y - 34 - 62 * Math.max(0, Math.min(1, (fold + 260 - P.y) / 170)) + 78 * Math.max(0, Math.min(1, (P.y - World.WH + 400) / 160)) : cam.y + cam.h / 2));
-    if (aim.x === undefined || Math.abs(aim.x - cx) > 500 || dt === 0) { aim.x = cx; aim.y = cy; } else { const k = 1 - Math.exp(-dt * 7); aim.x = cx; aim.y += (cy - aim.y) * k; }
-    const want = P.walk && !cam.free ? (P.dir === 'right' ? 1 : P.dir === 'left' ? -1 : 0) : 0; lean += (want - lean) * (1 - Math.exp(-dt * 1.6));
-    const d = cam.h * 1.1 / (2 * TANF), t = placeV(aim.x, aim.y, 0, aim.t || (aim.t = v3()));
-    camera.position.set(t.x - lean * d * .07 + Math.sin(U.uT.value * .21) * d * .008, t.y + d * SN, t.z + d * CS); camera.lookAt(t.x, t.y, t.z);
-    camera.aspect = cam.w / cam.h; camera.near = d * .15; camera.far = d * 9; camera.updateProjectionMatrix(); camera.updateMatrixWorld(); U.uFar.value = d;
+    const vw = cam.w * VIEW, vh = cam.h * VIEW, WH = World.WH, top = Math.max(vh / 2, fold - 100), bot = WH - vh / 2;
+    let cx = P.x, cy;
+    if (cam.free) { cx = cam.x + cam.w / 2; cy = cam.y + cam.h / 2; }
+    else { const k = (P.y - fold - 40) / (WH - 170 - fold); cy = top + (bot - top) * k; } // đi hết chiều dọc của vùng thì khung nhìn cũng trượt hết từ trời tới biển
+    cx = clamp(cx, vw / 2, World.WW - vw / 2); cy = clamp(cy, top, bot);
+    if (aim.x === undefined || Math.abs(aim.x - cx) > 500 || dt === 0) { aim.x = cx; aim.y = cy; } else { const k = 1 - Math.exp(-dt * 8); aim.x += (cx - aim.x) * k; aim.y += (cy - aim.y) * k; }
+    const d = cam.h * DIST, t = placeV(aim.x, aim.y, 0, aim.t || (aim.t = v3()));
+    camera.position.set(t.x, t.y + d * SN, t.z + d * CS); camera.lookAt(t.x, t.y, t.z);
+    camera.left = -vw / 2; camera.right = vw / 2; camera.top = vh / 2; camera.bottom = -vh / 2; camera.near = -d * 4; camera.far = d * 9; camera.updateProjectionMatrix(); camera.updateMatrixWorld(); U.uFar.value = d;
   }
   let tmp = null;
   // điểm trên bản đồ -> toạ độ màn hình (điểm ảnh CSS)
   function project(x, y, h = 0) { tmp = tmp || v3(); placeV(x, y, h, tmp).project(camera); return [(tmp.x * .5 + .5) * VW, (.5 - tmp.y * .5) * VH]; }
   function unproject(sx, sy) {
-    const o = camera.position, d = v3().set(sx / VW * 2 - 1, 1 - sy / VH * 2, .5).unproject(camera).sub(o); let k = d.y < 0 ? -o.y / d.y : 1e9;
+    const nx = sx / VW * 2 - 1, ny = 1 - sy / VH * 2, o = v3().set(nx, ny, -1).unproject(camera), d = v3().set(nx, ny, 1).unproject(camera).sub(o); let k = d.y < 0 ? -o.y / d.y : 1e9;
     const y = (o.z + d.z * k) * SN; if (y < fold || k > 1e8) { k = (fold / SN - o.z) / d.z; return { x: o.x + d.x * k, y: fold }; }
     return { x: o.x + d.x * k, y };
   }

@@ -347,11 +347,13 @@
       if (use3d) {
         if (!Scene3D.draw(cam, P, state)) { S.set.gl = false; persist(); set3d(false); toast('Máy hơi chậm nên game chuyển sang cảnh 2D cho mượt. Bật lại cảnh 3D trong Cài đặt.'); }
         else Scene3D.overlay(ctx, dpr, P, state);
+        if (mode === 'play') MiniMap.tick(P, state);
         return requestAnimationFrame(frame);
       }
       const k = dpr * Z;
       const c2 = { ...cam, x: Math.round(cam.x * k) / k, y: Math.round(cam.y * k) / k };
       World.draw(ctx, c2, Z, dpr, P, state);
+      if (mode === 'play') MiniMap.tick(P, state);
     }
     requestAnimationFrame(frame);
   }
@@ -491,6 +493,7 @@
   $('#b-reset').addEventListener('click', () => dialog('Xoá toàn bộ tiến trình và bắt đầu lại?', 'Xoá', () => { S = fresh(); persist(); location.reload(); }));
 
   $('#b-help').addEventListener('click', () => openModal('#help'));
+  $('#mini').addEventListener('click', () => { MiniMap.render(P, state); openModal('#map'); });
   $('#act').addEventListener('click', () => { if (state.near) interact(state.near); });
 
   function showCert(R = S.region) {
