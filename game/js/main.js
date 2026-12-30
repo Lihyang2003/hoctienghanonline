@@ -366,9 +366,7 @@
     initAudio();
     P.target = null; P.goal = null; keys.clear();
     if (o.type === 'gate') {
-      const to = o.to, R = S.region;
-      if (REGION_ORDER.indexOf(to) > REGION_ORDER.indexOf(R) && !passed(R)) return dialog(`Bạn chưa thi xong ở ${RG().name}. Vẫn muốn sang ${REGIONS[to].name} trước? Lúc nào cũng quay lại được.`, 'Đi luôn', () => travel(to));
-      return travel(to);
+      return travel(o.to);
     }
     if (o.type === 'npc') {
       const topic = NPCS[o.id].topic, n = RG().topics.length;
@@ -410,6 +408,35 @@
       speak(REGIONS[to].ko);
     }, 450);
   }
+
+  // ───── chọn vùng: học cấp TOPIK nào trước cũng được, không vùng nào bị khoá ─────
+  const LV_NOTE = { 1: 'Sơ cấp', 2: 'Sơ cấp', 3: 'Trung cấp', 4: 'Trung cấp', 5: 'Cao cấp', 6: 'Cao cấp' };
+  const lvOf = R => REGIONS[R].lv || 1, regsOf = lv => REGION_ORDER.filter(R => lvOf(R) === lv);
+  let goLv = 1, goNext = null; // goNext: vùng đã chọn trước khi chọn nhân vật
+  function renderGo() {
+    const lvs = [...new Set(REGION_ORDER.map(lvOf))], here = S.char ? S.region : null;
+    $('#go .tabs').innerHTML = lvs.map(lv => `<button class="tab${lv === goLv ? ' on' : ''}" data-golv="${lv}" aria-pressed="${lv === goLv}">TOPIK ${lv}<small>${LV_NOTE[lv]} · ${regsOf(lv).filter(passed).length}/${regsOf(lv).length}</small></button>`).join('');
+    $('#go .gog').innerHTML = regsOf(goLv).map(R => {
+      const G = REGIONS[R], n = doneCount(R), st = R === here ? '<em class="here">Đang ở đây</em>' : passed(R) ? '<em class="ok">Đã qua</em>' : n ? `<em>${n}/${G.topics.length} chủ đề</em>` : '';
+      return `<button class="goc${R === here ? ' cur' : ''}" data-goto="${R}"><span class="gn">Vùng ${G.n}${st}</span><b>${esc(G.name)}</b><span class="k">${esc(G.ko)}</span><small>${G.topics.map(t => esc(TOPIC_NAME[t])).join(' · ')}</small></button>`;
+    }).join('');
+    $('#go .pb').scrollTop = 0;
+  }
+  function openGo(lv) { goLv = lv || lvOf(S.region); renderGo(); openModal('#go'); }
+  function startAt(R) { S.region = R; S.pos = null; World.layout(R); [P.x, P.y] = REGIONS[R].spawn; P.dir = 'down'; persist(); voPreload(R); enterWorld(); }
+  function goTo(R) {
+    closeModals();
+    if (!S.char) { goNext = R; return showPick(); }
+    if (mode === 'play') { if (R !== S.region) travel(R); return; }
+    $('#intro').hidden = true;
+    if (R === S.region && S.pos) enterWorld(); else startAt(R);
+  }
+  document.addEventListener('click', e => {
+    const lv = e.target.closest('[data-golv]'), go = e.target.closest('[data-goto]'), op = e.target.closest('[data-go]');
+    if (lv) { goLv = +lv.dataset.golv; renderGo(); $(`#go [data-golv="${goLv}"]`)?.focus({ preventScroll: true }); }
+    else if (go) goTo(go.dataset.goto);
+    else if (op) { closeModals(); openGo(+op.dataset.go); }
+  });
 
   // ───── HUD và hộp thoại ─────
   function hud() {
@@ -504,7 +531,7 @@
     $('#cert .ctop').textContent = REGIONS[R].topics.map(t => TOPIC_NAME[t].charAt(0).toLowerCase() + TOPIC_NAME[t].slice(1)).join(', ');
     $('#cert .cby').textContent = `${NPCS[REGIONS[R].test].ko} · ${NPCS[REGIONS[R].test].name}`;
     const nx = nextRegion(R);
-    $('#cert .cnext').textContent = nx ? `${REGIONS[nx].name} (${REGIONS[nx].ko}) đã mở. ${QUEST['done_' + R].text}.` : (QUEST['done_' + R] ? `${QUEST['done_' + R].text}.` : `Vùng ${REGIONS[R].n + 1} sẽ mở ở bản sau.`);
+    $('#cert .cnext').textContent = nx ? `Vùng tiếp theo: ${REGIONS[nx].name} (${REGIONS[nx].ko}). ${QUEST['done_' + R].text}.` : (QUEST['done_' + R] ? `${QUEST['done_' + R].text}.` : `Vùng ${REGIONS[R].n + 1} sẽ mở ở bản sau.`);
     $('#cert .who').textContent = `${nm.Nv} · ${nm.N}`;
     const d = new Date();
     $('#cert .date').textContent = `${d.getDate()}/${d.getMonth() + 1}/${d.getFullYear()}`;
@@ -518,8 +545,8 @@
     $('#hud').hidden = true;
     const has = !!S.char;
     $('#title .btns').innerHTML = has
-      ? `<button class="btn pri big" id="b-cont">Chơi tiếp ▶</button><button class="btn ghost" id="b-new">Chơi lại từ đầu</button>`
-      : `<button class="btn pri big" id="b-start">Bắt đầu ▶</button>`;
+      ? `<button class="btn pri big" id="b-cont">Chơi tiếp ▶</button><button class="btn ghost" data-go="0">Chọn TOPIK</button><button class="btn ghost" id="b-new">Chơi lại từ đầu</button>`
+      : `<button class="btn pri big" id="b-start">Bắt đầu ▶</button><button class="btn ghost" data-go="0">Chọn TOPIK</button>`;
     titleRoute(has);
     $('#title').hidden = false;
   }
@@ -530,12 +557,12 @@
     $('#t-route').innerHTML = lvs.map(lv => {
       const rs = REGION_ORDER.filter(k => (REGIONS[k].lv || 1) === lv);
       const dots = rs.map(k => `<i class="${has && k === S.region ? 'cur' : passed(k) ? 'ok' : ''}" title="Vùng ${REGIONS[k].n} · ${REGIONS[k].name}"></i>`).join('') + '<i class="soon"></i>'.repeat(Math.max(0, PLAN[lv] - rs.length));
-      return `<div class="lvg"><span class="lvn"><b>TOPIK ${lv}</b> · ${rs.length < PLAN[lv] ? (rs.length ? `${rs.length}/${PLAN[lv]} vùng` : 'sắp mở') : `${PLAN[lv]} vùng`}</span><span class="dots">${dots}</span></div>`;
+      return `<button class="lvg" data-go="${lv}" aria-label="Chọn vùng TOPIK ${lv}"><span class="lvn"><b>TOPIK ${lv}</b> · ${rs.length < PLAN[lv] ? (rs.length ? `${rs.length}/${PLAN[lv]} vùng` : 'sắp mở') : `${PLAN[lv]} vùng`}</span><span class="dots">${dots}</span></button>`;
     }).join('');
     const done = REGION_ORDER.filter(passed).length, Rg = REGIONS[S.region] || REGIONS.village;
     $('#t-where').innerHTML = has
       ? `Đang ở <b>Vùng ${Rg.n} · ${Rg.name}</b><br>Đã qua ${done}/${REGION_ORDER.length} vùng`
-      : `<b>${REGION_ORDER.length} vùng</b> để khám phá · miễn phí · chơi màn hình ngang`;
+      : `<b>${REGION_ORDER.length} vùng</b> để khám phá · học TOPIK nào trước cũng được`;
     const duo = $('#title .duo'); duo.innerHTML = '';
     const order = S.char === 'nam' ? ['nam', 'mai'] : ['mai', 'nam'];
     for (const c of order) duo.appendChild(portraitCanvas(LOOK[c], 200, 300, 4.3));
@@ -548,8 +575,8 @@
     initAudio(); unlockSpeech();
     if (id === 'b-full') return tryFull();
     if (id === 'b-cont') return enterWorld();
-    if (id === 'b-start') return showPick();
-    if (id === 'b-new') dialog('Bắt đầu lại từ đầu? Tiến trình cũ sẽ bị xoá.', 'Bắt đầu lại', () => { S = fresh(); persist(); showPick(); });
+    if (id === 'b-start') { goNext = null; return showPick(); }
+    if (id === 'b-new') dialog('Bắt đầu lại từ đầu? Tiến trình cũ sẽ bị xoá.', 'Bắt đầu lại', () => { S = fresh(); persist(); goNext = null; showPick(); });
   });
   function showPick() {
     $('#title').hidden = true;
@@ -562,12 +589,13 @@
     const b = e.target.closest('[data-c]'); if (!b) return;
     sfx('pop'); S.char = b.dataset.c; persist();
     $('#pick').hidden = true;
+    if (goNext) { const R = goNext; goNext = null; return startAt(R); }
     $('#intro .nm').textContent = NAMES[S.char].Nv;
     $('#intro').hidden = false;
   });
   $('#intro').addEventListener('click', e => {
     if (!e.target.closest('#b-go')) return;
-    $('#intro').hidden = true; S.region = 'village'; World.layout('village'); [P.x, P.y] = REGIONS.village.spawn; S.pos = null; enterWorld();
+    $('#intro').hidden = true; startAt('village');
   });
   function enterWorld() {
     $('#title').hidden = true;

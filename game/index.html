@@ -51,10 +51,11 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 #title .feat li{display:inline-flex;align-items:center;gap:6px;background:#fff;border-radius:999px;padding:5px 12px 5px 7px;font-weight:700;font-size:14px;color:#4a3a45;box-shadow:0 2px 0 #f0d6e1}
 #title .feat svg{width:22px;height:22px;flex:none;border-radius:50%;padding:3px;background:var(--blush);color:var(--pinkd)}
 .route{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap}
-.route .lvg{display:flex;flex-direction:column;gap:5px}
+.route .lvg{display:flex;flex-direction:column;gap:5px;border:0;background:transparent;padding:6px 8px;margin:-6px -8px;border-radius:12px;min-height:44px;text-align:left}
+.route .lvg:hover{background:rgba(255,93,143,.12)}.route .lvg:active{background:rgba(255,93,143,.2)}
 .route .lvn{font-size:12px;font-weight:800;letter-spacing:.4px;color:var(--mute);text-transform:uppercase}
 .route .lvn b{color:var(--ink)}
-.route .dots{position:relative;display:flex;gap:5px;align-items:center}
+.route .dots{position:relative;margin:0;align-self:flex-start;display:flex;gap:5px;align-items:center}
 .route .dots::before{content:"";position:absolute;left:6px;right:6px;top:50%;height:3px;margin-top:-1.5px;background:#ecd9e2;border-radius:2px}
 .route i{position:relative;width:clamp(13px,3.8vh,17px);height:clamp(13px,3.8vh,17px);border-radius:50%;background:#fff;box-shadow:inset 0 0 0 2.5px #e0c6d2}
 .route i.ok{background:var(--gold);box-shadow:inset 0 0 0 2.5px #e5a91a}
@@ -75,6 +76,7 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 #b-full{position:absolute;z-index:2;right:max(16px,var(--sr));top:max(14px,var(--st));display:inline-flex;gap:6px;align-items:center}
 #pick,#intro{background:radial-gradient(circle at 70% 40%,rgba(255,240,245,.82),rgba(255,236,243,.97));align-items:center;text-align:center;padding-left:24px}
 #pick h2,#intro h2{margin:0 0 14px;font-size:clamp(24px,4vw,34px);font-weight:800}
+.btns2{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;align-items:center}
 .pk{display:flex;gap:22px}
 .pcard{border:0;background:#fff;border-radius:24px;padding:10px 26px 16px;display:flex;flex-direction:column;align-items:center;box-shadow:0 6px 0 #f0d6e1,0 14px 34px rgba(120,60,90,.15);transition:transform .12s}
 .pcard:hover,.pcard:focus-visible{transform:translateY(-4px)}
@@ -91,6 +93,7 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 .tl>*{pointer-events:auto}
 .reg{display:inline-flex;gap:10px;align-items:center;background:rgba(43,34,48,.82);color:#fff;border-radius:14px;padding:6px 14px;font-weight:700;font-size:14px}
 .reg .st{color:var(--gold)}
+button.reg{border:0;min-height:44px;cursor:pointer;max-width:calc(100vw - 220px - var(--sl) - var(--sr))}#reg-nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.reg .st{flex:none}.reg .chg{flex:none}.reg .chg{background:rgba(255,255,255,.18);border-radius:9px;padding:2px 9px;font-size:12.5px;white-space:nowrap}
 #quest{background:#fff;border-radius:12px;padding:6px 12px 6px 26px;font-weight:600;font-size:13px;max-width:min(320px,44vw);box-shadow:0 3px 0 rgba(43,34,48,.12);position:relative}
 #quest::before{content:"";position:absolute;left:10px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 3px rgba(255,93,143,.25)}
 .tr{position:absolute;right:max(12px,var(--sr));top:max(10px,var(--st));display:flex;gap:10px}
@@ -132,6 +135,15 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 .me{position:absolute;transform:translate(-50%,-50%);z-index:4;pointer-events:none;width:0;height:0}.me i{position:absolute;left:-8px;top:-8px;width:16px;height:16px;border-radius:50%;background:#e5386d;border:3px solid #fff;box-shadow:0 0 0 4px rgba(229,56,109,.35),0 2px 6px rgba(0,0,0,.4)}
 .me span{top:auto;bottom:12px;background:#e5386d}
 @media (prefers-reduced-motion:reduce){.pin.go i{animation:none}}
+
+/* chọn vùng */
+#go .panel{width:min(900px,96vw);padding:12px 18px 0}#go .bk-h{align-items:center}#go .bk-h .ib{flex:none}
+#go .tabs{gap:8px;margin-top:6px;padding-bottom:8px;scrollbar-width:none}#go .tab{flex:1 0 auto;min-height:48px;font-size:15px;font-weight:800;line-height:1.2;text-align:left}#go .tab small{display:block;font-size:11.5px}
+.gog{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;padding:2px 2px 16px}
+.goc{display:flex;flex-direction:column;align-items:flex-start;text-align:left;border:2px solid var(--line);border-radius:16px;background:#fff;padding:9px 13px 11px;box-shadow:0 3px 0 var(--line);transition:transform .08s}
+.goc:hover{border-color:var(--pink)}.goc:active{transform:translateY(2px);box-shadow:0 1px 0 var(--line)}.goc.cur{border-color:var(--pink);background:#fff4f8}
+.goc .gn{display:flex;justify-content:space-between;gap:8px;width:100%;font-size:12.5px;font-weight:700;color:var(--mute)}.goc em{font-style:normal;color:#5a4a55}.goc em.ok{color:var(--jaded)}.goc em.here{color:var(--pinkd)}
+.goc b{font-size:16px;line-height:1.3}.goc .k{font-size:14px;color:#5a4a55}.goc small{font-size:12.5px;line-height:1.35;color:#6b5a66;margin-top:4px}
 
 /* hộp thoại */
 .modal{position:fixed;inset:0;z-index:30;background:rgba(30,20,35,.5);display:grid;place-items:center;padding:12px max(12px,var(--sr)) 12px max(12px,var(--sl))}
@@ -385,13 +397,13 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 
 <section id="intro" class="scr" hidden>
   <h2>Chào <span class="nm"></span>!</h2>
-  <p class="story">Bạn vừa đến Hàn Quốc. Xe buýt dừng ở <b>Làng Hoa Anh Đào</b>. Dân làng chỉ nói tiếng Hàn, nên hãy học dần từng câu: chào hỏi, giới thiệu, gia đình, nhà cửa. Học xong thì thi thử với trưởng thôn.</p>
-  <button class="btn pri big" id="b-go">Xuống xe</button>
+  <p class="story">Bạn vừa đến Hàn Quốc. Xe buýt dừng ở <b>Làng Hoa Anh Đào</b>. Dân làng chỉ nói tiếng Hàn, nên hãy học dần từng câu: chào hỏi, giới thiệu, gia đình, nhà cửa. Học xong thì thi thử với trưởng thôn. Đã biết tiếng Hàn rồi thì chọn thẳng cấp TOPIK bạn muốn học.</p>
+  <div class="btns2"><button class="btn pri big" id="b-go">Xuống xe ở Làng</button><button class="btn ghost" data-go="1">Chọn TOPIK khác</button></div>
 </section>
 
 <div id="hud" hidden>
   <div class="tl">
-    <span class="reg"><span id="reg-nm">Làng Hoa Anh Đào</span> <span class="st" id="reg-st">★ 0/12</span></span>
+    <button class="reg" data-go="0" aria-label="Đổi vùng hoặc cấp TOPIK"><span id="reg-nm">Làng Hoa Anh Đào</span> <span class="st" id="reg-st">★ 0/12</span><span class="chg">Đổi vùng ▾</span></button>
     <span id="quest"></span>
   </div>
   <div class="tr">
@@ -418,6 +430,10 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
   <div class="bk-h"><h3></h3><small></small><span class="sp"></span><button class="ib ghost" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
   <div class="mapw"><div class="mapv"><canvas></canvas><div class="pins"></div></div><div class="mlist"></div></div>
 </div></div>
+<div class="modal" id="go" hidden><div class="panel">
+  <div class="bk-h"><h3>Chọn vùng</h3><small>Học TOPIK nào trước cũng được</small><span class="sp"></span><button class="ib ghost" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
+  <div class="tabs"></div><div class="pb"><div class="gog"></div></div>
+</div></div>
 <div class="modal" id="set" hidden><div class="panel" style="width:min(480px,92vw)">
   <div class="bk-h"><h3>Cài đặt</h3><span class="sp"></span><button class="ib ghost" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
   <div class="pb"><div class="opts2"></div>
@@ -425,8 +441,8 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
   <div class="row"><button class="btn ghost" id="b-test-voice">Thử giọng đọc</button><span class="sp"></span><button class="btn warn" id="b-reset">Xoá tiến trình</button></div>
 </div></div>
 <div class="modal" id="help" hidden><div class="panel">
-  <div class="bk-h"><h3>Hướng dẫn</h3><small>TOPIK 1 · Làng và Chợ</small><span class="sp"></span><button class="ib ghost" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
-  <div class="pb"><p style="margin:8px 0 0;font-size:14px;color:#5a4a55">Mỗi vùng có 4 chủ đề. Học xong thì thi thử để nhận giấy chứng nhận. Đường phía đông của làng dẫn sang Khu chợ (Vùng 2).</p>
+  <div class="bk-h"><h3>Hướng dẫn</h3><small>TOPIK 1 đến 5 · 33 vùng</small><span class="sp"></span><button class="ib ghost" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
+  <div class="pb"><p style="margin:8px 0 0;font-size:14px;color:#5a4a55">Muốn học TOPIK nào thì vào thẳng vùng đó: chạm tên vùng ở góc trái rồi chọn. Mỗi vùng có 4 chủ đề, học xong thì thi thử để nhận giấy chứng nhận. Đi qua cổng ở hai đầu đường cũng sang được vùng bên cạnh.</p>
   <div class="help">
     <div>
       <h4>Đi lại và nói chuyện</h4>
@@ -439,7 +455,7 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
       <h4>Ký hiệu trên đầu</h4>
       <div class="hl2"><span class="sym" style="background:#f59f00">!</span>Nên học người này tiếp theo</div>
       <div class="hl2"><span class="sym" style="background:#ff5d8f">!</span>Chủ đề chưa học</div>
-      <div class="hl2"><span class="sym" style="background:#9a93a0">?</span>Chưa mở: học xong 4 chủ đề của vùng trước</div>
+      <div class="hl2"><span class="sym" style="background:#9a93a0">?</span>Bài thi thử: học xong 4 chủ đề của vùng này thì mở</div>
       <div class="hl2"><span class="sym st">★</span>Số sao bạn đạt ở chủ đề đó</div>
       <div class="hl2"><span class="sym dia"></span>Chữ Hàn để đọc: chạm vào để học từ mới</div>
     </div>
