@@ -14,20 +14,20 @@ const Scene3D = (() => {
     hanok: [[1500, 930, 1940, 1110]], jeju: [[1400, 900, 2400, 1200]], ski: [[640, 960, 1110, 1130]], gyeongju: [[1860, 1000, 2360, 1180]], suncheon: [[940, 940, 1460, 1150]], incheon: [[0, 870, 1520, 1010]],
     daejeon: [[0, 1040, 2400, 1200]], gwangalli: [[0, 1050, 2400, 1300]], hahoe: [[0, 1040, 2400, 1300]], chuncheon: [[0, 1050, 2400, 1300]], seongsu: [[0, 1050, 2400, 1300]], daegu: [[0, 1060, 2400, 1300]],
     sokcho: [[0, 1060, 2400, 1300]], gwanghwamun: [[0, 1060, 2400, 1300]], boseong: [[0, 1060, 2400, 1300]], paju: [[0, 1085, 2400, 1300, 'all']], ulsan: [[0, 1075, 2400, 1300]], sejong: [[1880, 780, 2340, 980], [0, 1075, 2400, 1300]],
-    gwangju: [[0, 1075, 2400, 1300]], cheongju: [[0, 1075, 2400, 1300]], mokpo: [[0, 1075, 2400, 1300]]
+    gwangju: [[0, 1075, 2400, 1300]], cheongju: [[0, 1075, 2400, 1300]], mokpo: [[0, 1075, 2400, 1300]], goheung: [[0, 1075, 2400, 1300]]
   };
   const SNOW = new Set(['ski', 'chuncheon', 'gwanghwamun', 'cheongju', 'mokpo']);
   // sắc ánh sáng: [đỏ, lục, lam], độ đậm của bóng
   const MOOD = {
     suncheon: { tint: [1.06, .99, .9], sh: .36 }, hahoe: { tint: [1.05, 1, .93], sh: .34 }, gwangju: { tint: [1.05, 1, .94], sh: .34 }, sokcho: { tint: [1.03, 1, .96], sh: .34 },
     gwangalli: { tint: [.98, .97, 1.08], sh: .2, night: 1 }, paju: { tint: [.95, .99, 1.05], sh: .14, rain: 1 }, ski: { tint: [.99, 1, 1.03], sh: .26 }, chuncheon: { tint: [.99, 1, 1.03], sh: .24 },
-    gwanghwamun: { tint: [.99, 1, 1.03], sh: .2 }, cheongju: { tint: [.99, 1, 1.03], sh: .22 }, mokpo: { tint: [.98, 1, 1.04], sh: .24 }, daegu: { tint: [1.04, 1.01, .95], sh: .38 }
+    gwanghwamun: { tint: [.99, 1, 1.03], sh: .2 }, cheongju: { tint: [.99, 1, 1.03], sh: .22 }, mokpo: { tint: [.98, 1, 1.04], sh: .24 }, daegu: { tint: [1.04, 1.01, .95], sh: .38 }, goheung: { tint: [1.04, 1, .96], sh: .34 }
   };
-  const PETAL = { hahoe: ['#f0a03a', '#d9572e'], suncheon: ['#f6eedb', '#e6d8b4'], seongsu: ['#ffffff', '#f1eee6'], daegu: ['#fff6d6', '#ffe9a8'], sokcho: ['#ffc43a', '#e5484d'], ulsan: ['#ffffff', '#fff6c8'], sejong: ['#f2c14e', '#e8913a'], gwangju: ['#f2b630', '#d9542f'], gwangalli: ['#ffe9a8', '#ffd1dc'] };
+  const PETAL = { hahoe: ['#f0a03a', '#d9572e'], suncheon: ['#f6eedb', '#e6d8b4'], seongsu: ['#ffffff', '#f1eee6'], daegu: ['#fff6d6', '#ffe9a8'], sokcho: ['#ffc43a', '#e5484d'], ulsan: ['#ffffff', '#fff6c8'], sejong: ['#f2c14e', '#e8913a'], gwangju: ['#f2b630', '#d9542f'], gwangalli: ['#ffe9a8', '#ffd1dc'], goheung: ['#ffffff', '#ffe0e8'] };
   // vật nằm trên mặt đất, không dựng đứng
   const FLATDYN = /\b(glFoam|glBridgeLights|glBurst|glDrones|hhRiver|ccLake|ssRiver|ssBridgeCars|dgStream|pjRipples)\(/;
   const SWAY = /tree|pine|cedar|ginkgo|persimmon|camellia|bamboo|crape|reeds|eoksae|cosmos|mugunghwa|grass|azalea/i;
-  const NOTHICK = /tree|pine|cedar|ginkgo|persimmon|camellia|bamboo|tomb|fence|railing|wall|bridge|boat|ferry|truck|bus|car$|van|airplane|fountain|garden|row|hedge|laundry|line|rack|mat|table|dock|skywalk|parasol|stones|snowman|playground|goalpost|bikes|ladder|statue|sejong|haechi|laver|stop|podium|cosmos|gukhwa|well|swing|rock|petroglyph|container|skydeck/i;
+  const NOTHICK = /tree|pine|cedar|ginkgo|persimmon|camellia|bamboo|tomb|fence|railing|wall|bridge|boat|ferry|truck|bus|car$|van|airplane|fountain|garden|row|hedge|laundry|line|rack|mat|table|dock|skywalk|parasol|stones|snowman|playground|goalpost|bikes|ladder|statue|sejong|haechi|laver|stop|podium|cosmos|gukhwa|well|swing|rock|petroglyph|container|skydeck|nrdeck|rocketmodel|kiln/i;
 
   let T = null, R = null, scene, camera, ok = false, failed = false, rid = null, items = [], pool = [], sprites = new Set();
   let rtMain, rtSh, rtRf, rtA, rtB, quadScene, quadCam, quad, matBlur, matOut, floor, wall, grass, weather, low = null, unit, unitThick, night = 0;
@@ -342,6 +342,7 @@ const Scene3D = (() => {
       for (const d of World.dyn) {
         const src = d.f.toString(), it = { d, get x() { return d.x; }, get y() { return d.y; }, f: k => { k.translate(-d.x, -d.y); d.f(k); }, hz: 16, ss: 1.6 };
         if (/^c => \{ c\.save\(\); c\.translate\([^;]*; drawChibi\([^;]*; c\.restore\(\); \}$/.test(src)) { it.box = CH; it.hz = 14; it.ss = 0; }
+        else if (d.box) { it.box = d.box; it.noShade = d.y < fold || /smoke|bot\(/i.test(src); if (d.box[2] * d.box[3] > 9e4) it.ss = 1.2; }
         else {
           let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
           c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, N, N);

@@ -366,7 +366,7 @@ Object.assign(QUEST, {
   ocean: { text: 'Gặp chú Daeho, ngư dân nuôi rong biển, bên giàn phơi rong trên bến cá', npc: 'fisherseo' },
   modernhistory: { text: 'Đi cùng thầy Seokjin đến Bảo tàng lịch sử cận đại gạch đỏ', npc: 'teacherbang' },
   test_mokpo: { text: 'Làm bài thi thử với chú Jeonghun, thuyền trưởng tàu khách, trước bến tàu khách', npc: 'captainmo' },
-  done_mokpo: { text: 'Bạn đã học xong Vùng 32. Vùng 33 sẽ sớm mở', npc: null }
+  done_mokpo: { text: 'Bạn đã học xong Vùng 32. Đi xe buýt ở cổng phía đông tới Vùng 33 (Goheung, thị trấn vũ trụ đầu xuân)', npc: null }
 });
 
 TEST_INTRO.mokpo = [

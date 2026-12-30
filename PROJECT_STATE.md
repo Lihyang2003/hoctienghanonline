@@ -5,7 +5,7 @@
 - **Dự án:** game học tiếng Hàn cho người Việt. Người chơi đi lại trong một thế giới chia vùng, mỗi vùng là một nhóm chủ đề của một cấp TOPIK. Luyện nghe, đọc và viết. Điện thoại, màn hình ngang, miễn phí.
 - **Ngày khởi tạo:** 2026-12-22.
 - **Loại dự án:** Mới (Track A).
-- **Giai đoạn hiện tại:** bản 0.34 (cảnh 3D, tiếng môi trường và bản đồ cho cả 32 vùng) = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3) + Vùng 13 Cố đô Gyeongju (TOPIK 2 vùng 4) + Vùng 14 Vịnh sinh thái Suncheon (TOPIK 2 vùng 5) + Vùng 15 Thành phố sân bay Incheon (TOPIK 2 vùng 6, đủ TOPIK 2) + Vùng 16 Phố truyền thông Sangam (TOPIK 3 vùng 1) + Vùng 17 Thành phố khoa học Daejeon (TOPIK 3 vùng 2) + Vùng 18 Làng văn hoá Gamcheon ở Busan (TOPIK 3 vùng 3) + Vùng 19 Bãi biển Gwangalli ở Busan (TOPIK 3 vùng 4) + Vùng 20 Làng Hahoe ở Andong (TOPIK 3 vùng 5) + Vùng 21 Thành phố hồ Chuncheon (TOPIK 3 vùng 6, đủ TOPIK 3) + Vùng 22 Phố Seongsu và rừng Seoul (TOPIK 4 vùng 1) + Vùng 23 Daegu giữa mùa hè (TOPIK 4 vùng 2) + Vùng 24 Sokcho và núi Seorak mùa thu (TOPIK 4 vùng 3) + Vùng 25 Gwanghwamun mùa tuyết (TOPIK 4 vùng 4) + Vùng 26 Đồi chè Boseong mùa xuân (TOPIK 4 vùng 5) + Vùng 27 Thành phố sách Paju mùa mưa (TOPIK 4 vùng 6, đủ TOPIK 4) + Vùng 28 Thành phố công nghiệp Ulsan cuối hè (TOPIK 5 vùng 1) + Vùng 29 Thành phố hành chính Sejong đầu thu (TOPIK 5 vùng 2) + Vùng 30 Thành phố nghệ thuật Gwangju cuối thu (TOPIK 5 vùng 3) + Vùng 31 Cheongju quê hương sách in Jikji đầu đông (TOPIK 5 vùng 4) + Vùng 32 Mokpo thành phố cảng giữa mùa đông (TOPIK 5 vùng 5), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
+- **Giai đoạn hiện tại:** bản 0.35 (cảnh 3D, tiếng môi trường và bản đồ cho cả 33 vùng) = Vùng 1 Làng + Vùng 2 Chợ + Vùng 3 Trường tiếng Hàn + Vùng 4 Công viên sông Hàn + Vùng 5 Bãi biển Haeundae + Vùng 6 Phố Myeongdong + Vùng 7 Làng Hanok Jeonju + Vùng 8 Đảo Jeju + Vùng 9 Phố đại học Sinchon (đủ TOPIK 1, 9 vùng) + Vùng 10 Khu trượt tuyết Pyeongchang (TOPIK 2 vùng 1) + Vùng 11 Khu chung cư Ilsan (TOPIK 2 vùng 2) + Vùng 12 Phố văn phòng Yeouido (TOPIK 2 vùng 3) + Vùng 13 Cố đô Gyeongju (TOPIK 2 vùng 4) + Vùng 14 Vịnh sinh thái Suncheon (TOPIK 2 vùng 5) + Vùng 15 Thành phố sân bay Incheon (TOPIK 2 vùng 6, đủ TOPIK 2) + Vùng 16 Phố truyền thông Sangam (TOPIK 3 vùng 1) + Vùng 17 Thành phố khoa học Daejeon (TOPIK 3 vùng 2) + Vùng 18 Làng văn hoá Gamcheon ở Busan (TOPIK 3 vùng 3) + Vùng 19 Bãi biển Gwangalli ở Busan (TOPIK 3 vùng 4) + Vùng 20 Làng Hahoe ở Andong (TOPIK 3 vùng 5) + Vùng 21 Thành phố hồ Chuncheon (TOPIK 3 vùng 6, đủ TOPIK 3) + Vùng 22 Phố Seongsu và rừng Seoul (TOPIK 4 vùng 1) + Vùng 23 Daegu giữa mùa hè (TOPIK 4 vùng 2) + Vùng 24 Sokcho và núi Seorak mùa thu (TOPIK 4 vùng 3) + Vùng 25 Gwanghwamun mùa tuyết (TOPIK 4 vùng 4) + Vùng 26 Đồi chè Boseong mùa xuân (TOPIK 4 vùng 5) + Vùng 27 Thành phố sách Paju mùa mưa (TOPIK 4 vùng 6, đủ TOPIK 4) + Vùng 28 Thành phố công nghiệp Ulsan cuối hè (TOPIK 5 vùng 1) + Vùng 29 Thành phố hành chính Sejong đầu thu (TOPIK 5 vùng 2) + Vùng 30 Thành phố nghệ thuật Gwangju cuối thu (TOPIK 5 vùng 3) + Vùng 31 Cheongju quê hương sách in Jikji đầu đông (TOPIK 5 vùng 4) + Vùng 32 Mokpo thành phố cảng giữa mùa đông (TOPIK 5 vùng 5) + Vùng 33 Goheung thị trấn vũ trụ đầu xuân (TOPIK 5 vùng 6, đủ TOPIK 5), ngữ pháp, giọng Hàn thu sẵn, nhạc và tiếng bấm. Duyệt 1 đã ĐỒNG Ý ngày 2026-12-22.
 - **Link chơi:** artifact https://claude.ai/artifact/3GTcLC26ePzKwD6Gq4woZG và GitHub Pages https://lihyang2003.github.io/hoctienghanonline/game/ (tự cập nhật vài phút sau mỗi lần đẩy lên nhánh main).
 - **Cổng:** Duyệt 1 = bản 0.1 Vùng 1, đã ĐỒNG Ý ngày 2026-12-22. Không tự duyệt.
 - **Phạm vi dùng:** chỉ dùng nội bộ, không phát hành (chủ dự án, 2026-12-22), nên giọng edge-tts dùng được.
@@ -333,6 +333,18 @@ Bản đồ 2400×1300 giữa hè: trời nắng gắt, núi Palgong và tháp 8
 
 Bản đồ 2400×1300 mùa thu: trời xanh trong, núi Seorak đá xám lởm chởm và sườn núi đỏ vàng lá phong; hàng phía bắc là cổng núi Seorak 설악산, biển cẩn thận cháy rừng 산불 조심, trạm quan trắc khí hậu có chong chóng đo gió quay và hộp đo nhiệt, cổng chợ hải sản 관광수산시장 có đèn lồng, tiệm gà sốt 닭강정, giàn phơi mực đung đưa, nhà nghỉ gỗ lợp pin mặt trời có tia nắng lướt qua, điểm thu gom rác năm thùng phân loại; vỉa hè lát gạch phủ lá rụng; khu chân núi có tảng đá rung 흔들바위 trên nền đá granite, đường mòn rào dây, biển cấm vào, cây phong đỏ, sơn dương gặm cỏ; làng Abai 아바이마을 có cổng gỗ, ba nhà thấp, quán dồi có nồi hấp bốc hơi; đường gỗ ven hồ Cheongchoho 청초호; bến phà kéo dây 갯배 có phà chở người kéo dây qua lại; phía đông có hải đăng, ghế ngắm biển, đình Yeonggeumjeong 영금정 trên ghềnh đá có sóng vỗ, hải âu bay; lá phong rơi khắp nơi.
 
+## Nội dung Vùng 33 · Goheung thị trấn vũ trụ đầu xuân 이른 봄 우주 마을 고흥 (TOPIK 5 · vùng 6)
+| Chủ đề | Nhân vật | Từ và câu |
+|---|---|---|
+| Phát triển vũ trụ 우주 개발 | Chị Jian, nghiên cứu viên làm tên lửa (trước trung tâm vũ trụ) | 16 |
+| Trí tuệ nhân tạo và xã hội 인공지능과 미래 사회 | Anh Ijun, nghiên cứu viên trí tuệ nhân tạo (trước nhà trải nghiệm AI, cạnh robot Byeori) | 16 |
+| Thảm họa và an toàn 재난과 안전 | Cô Eungyeong, đội trưởng đội cứu hộ 119 (trước trạm an toàn 119) | 16 |
+| Chế độ giáo dục 교육 제도 | Thầy Haneul, giáo viên phân hiệu ven biển (sân trường) | 16 |
+| Khám phá 고흥 우주 마을과 봄 바다 | biển hiệu, chim vành khuyên 동박새 | 13 |
+| Thi thử | Ông Seokho, người chỉ huy phóng (đài ngắm phóng) | 10 câu |
+
+Bản đồ 2400×1300 đầu xuân: núi Palyeongsan, dãy nhà vũ trụ ở phố bắc, bệ phóng bên kia vịnh; phía nam có phân hiệu, quảng trường vẽ quỹ đạo, quán cá thu nướng, vườn yuja, lối dạo gỗ, biển và đảo Ssuk. Hoa mơ nở. Cứ 64 giây có một lần phóng tên lửa: bảng đếm ngược, khai hỏa, bay lên, khói; tiếng bíp và tiếng phóng khớp với hình.
+
 ## Nội dung Vùng 32 · Mokpo thành phố cảng giữa mùa đông 한겨울 항구 도시 목포 (TOPIK 5 · vùng 5)
 | Chủ đề | Nhân vật | Từ và câu |
 |---|---|---|
@@ -462,6 +474,7 @@ Bản đồ 2400×1080 mùa đông có tuyết rơi: trời xám nhạt, núi Bu
 - Vùng 30 (trong gwangju.js, TOPIK 5): N에 있어서, N을/를 바탕으로, -(으)ㄹ 법하다, -(으)ㅁ으로써, N은/는 물론, -는 둥 마는 둥, -거니와, -(으)ㄴ/는 터라.
 - Vùng 31 (trong cheongju.js, TOPIK 5): -기에 망정이지, -(으)니만큼, -(으)ㄴ들, -노라면, N에 걸쳐(서), -는 데 그치지 않고, N(으)로 말미암아, N을/를 무릅쓰고.
 - Vùng 32 (trong mokpo.js, TOPIK 5): -(으)ㄹ지언정, -고서야, -(으)ㄹ세라, N 못지않게, -(으)ㄹ락 말락 하다, -(으)ㄹ 바에는, -건만, -는 셈 치고.
+- Vùng 33 (trong goheung.js, TOPIK 5): N을/를 앞두고, N에 힘입어, -(으)ㄹ 여지가 있다/없다, -(으)ㄹ뿐더러, -기(가) 무섭게, -(으)ㄴ/는 와중에, N은/는 고사하고, -(으)려야 -(으)ㄹ 수(가) 없다.
 - Mỗi điểm: thẻ ngữ pháp trong bài (bảng ví dụ chạm để nghe + giải thích tiếng Việt) rồi 1–2 câu luyện; Ôn nhanh xen 2 câu ngữ pháp; Sổ từ có tab Ngữ pháp theo vùng.
 
 ## Trạng thái artifact
@@ -572,6 +585,9 @@ Bản đồ 2400×1080 mùa đông có tuyết rơi: trời xám nhạt, núi Bu
 | Bản 0.34 | Frontend | Theo góp ý của chủ dự án: (1) cảnh 3D không còn xoay hay nghiêng khi đi; camera đổi sang chiếu song song, góc cố định, cả bản đồ trượt đều theo hướng đi; giảm nhoè ở mép trên và mép dưới. (2) Ô tròn bản đồ ở góc phải (minimap.js): chỗ đang đứng, người dạy, lối sang vùng, nơi cần tới. Chạm vào thì mở bản đồ tổng quan của vùng, có ghim và danh sách chủ đề, lối đi, địa điểm kèm tiếng Hàn, phiên âm, nghĩa tiếng Việt; chạm để nghe. Có đủ ở 32 vùng | 2026-12-30 |
 | Kiểm tra 0.34 | Tester | Đi 4 hướng, đo 5 điểm trên cảnh: mọi điểm dịch cùng một đoạn (lệch 0 điểm ảnh); chạm màn hình đổi ra toạ độ đúng. Bản đồ 32 vùng: số ghim và số dòng khớp dữ liệu, xem ảnh đủ 32 bản đồ, nhãn không bị cắt ở màn hình 740×340. Chế độ 2D vẫn có ô tròn. Chưa thử trên điện thoại thật | 2026-12-30 |
 | Artifact bản 0.34 | DevOps | Version 1798599250-f2d0, 141 file | 2026-12-30 |
+| Bản 0.35 | Frontend | (1) Vùng 33 Goheung thị trấn vũ trụ đầu xuân, vùng 6 và cũng là vùng cuối của TOPIK 5 (goheung.js, art_goheung.js, bố cục trong world.js), cổng Mokpo ↔ Goheung, nhạc và tiếng môi trường riêng, 36 biểu tượng mới, cảnh phóng tên lửa. (2) Theo góp ý của chủ dự án: nút của mọi hộp thoại đứng yên ở đáy, chỉ phần chữ ở giữa cuộn (Hướng dẫn, Cài đặt, Giấy chứng nhận, thẻ từ, hộp hỏi lại); Sổ từ giữ yên thanh chọn vùng và chủ đề; màn học cũng vậy. (3) Nút hồng ở cổng ghi ngắn "Sang Goheung" thay cho câu dài bị tràn. (4) gen_voice.py có thêm --only <vùng> để chỉ ghép giọng vùng mới | 2026-12-30 |
+| Kiểm tra 0.35 | Tester | Bot chạy trọn 4 bài (40 bước mỗi bài) và bài thi 10/10, 0 lỗi; 12 biển và chim đều mở được nghĩa; qua lại cổng Mokpo được cả hai chiều; 229 câu giọng thường và 229 câu đọc chậm đều có tiếng, giọng của 32 vùng cũ không đổi. Hộp thoại và màn học thử ở 915×412 và 667×330: mọi nút nằm trọn trong màn hình. Chế độ 2D chạy được. Chưa thử trên điện thoại thật, chưa có người giỏi tiếng Hàn soát câu | 2026-12-30 |
+| Artifact bản 0.35 | DevOps | Version 1798601392-2d8b, 145 file | 2026-12-30 |
 
 ## Log phê duyệt (chỉ con người)
 | Cổng | Kết quả | Người duyệt | Ngày | Ghi chú |
@@ -591,10 +607,11 @@ Bản đồ 2400×1080 mùa đông có tuyết rơi: trời xám nhạt, núi Bu
 - `game/js/lesson.js`: các dạng bài: lời thoại, chọn câu trả lời, thẻ từ, thẻ ngữ pháp, nghe/đọc chọn đáp án, chọn hình, xếp câu, gõ chữ, nghe rồi gõ, thi thử, ôn nhanh.
 - `game/js/main.js`: lưu, giọng đọc, âm thanh tự tạo, điều khiển, HUD, hộp thoại.
 - Chạy thử: `python -m http.server` trong `game/` rồi mở trình duyệt ở cỡ 844×390. Thêm `?dev` vào địa chỉ để có `window.__hdk` (dịch chuyển người chơi, đi vùng) và `Lesson._L` cho bot kiểm thử; không có `?dev` thì hai thứ này tắt.
-- Mỗi cổng mang sẵn label, lx, ly, arrow, act (chữ nút) trong world.js; vùng mới chỉ cần thêm cổng và dòng ARRIVE.
+- Mỗi cổng mang sẵn label, lx, ly, arrow, act (chữ nút) trong world.js; vùng mới chỉ cần thêm cổng và dòng ARRIVE. Nút hồng ở cổng tự ghi "Sang <tên ngắn của vùng>".
+- Hộp thoại mới: đặt phần chữ trong `<div class="pb">`, hàng nút `.row` nằm ngay sau nó để nút luôn đứng yên.
 
 ## Việc tiếp theo (sau Duyệt 1)
 - Thử trên điện thoại thật: giọng đọc tiếng Hàn trên iOS và Android, cỡ chữ, nút bấm.
 - Nhờ người giỏi tiếng Hàn soát lại toàn bộ câu chữ.
-- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11), vùng 3 (Vùng 12), vùng 4 (Vùng 13), vùng 5 (Vùng 14) và vùng 6 (Vùng 15): đủ 6 vùng TOPIK 2. TOPIK 3: 6 vùng (chủ dự án chốt 2026-12-23); đã xong vùng 1 (Vùng 16), vùng 2 (Vùng 17), vùng 3 (Vùng 18), vùng 4 (Vùng 19), vùng 5 (Vùng 20) và vùng 6 (Vùng 21): đủ 6 vùng TOPIK 3. TOPIK 4: 6 vùng (chủ dự án chốt 2026-12-28); đã xong vùng 1 (Vùng 22), vùng 2 (Vùng 23), vùng 3 (Vùng 24), vùng 4 (Vùng 25), vùng 5 (Vùng 26) và vùng 6 (Vùng 27): đủ 6 vùng TOPIK 4. TOPIK 5: 6 vùng (chủ dự án chốt 2026-12-28); đã xong vùng 1 (Vùng 28), vùng 2 (Vùng 29), vùng 3 (Vùng 30), vùng 4 (Vùng 31) và vùng 5 (Vùng 32). Số vùng của TOPIK 6 chưa chốt.
+- TOPIK 2: 6 vùng (chủ dự án chốt). Đã xong vùng 1 (Vùng 10), vùng 2 (Vùng 11), vùng 3 (Vùng 12), vùng 4 (Vùng 13), vùng 5 (Vùng 14) và vùng 6 (Vùng 15): đủ 6 vùng TOPIK 2. TOPIK 3: 6 vùng (chủ dự án chốt 2026-12-23); đã xong vùng 1 (Vùng 16), vùng 2 (Vùng 17), vùng 3 (Vùng 18), vùng 4 (Vùng 19), vùng 5 (Vùng 20) và vùng 6 (Vùng 21): đủ 6 vùng TOPIK 3. TOPIK 4: 6 vùng (chủ dự án chốt 2026-12-28); đã xong vùng 1 (Vùng 22), vùng 2 (Vùng 23), vùng 3 (Vùng 24), vùng 4 (Vùng 25), vùng 5 (Vùng 26) và vùng 6 (Vùng 27): đủ 6 vùng TOPIK 4. TOPIK 5: 6 vùng (chủ dự án chốt 2026-12-28); đã xong vùng 1 (Vùng 28), vùng 2 (Vùng 29), vùng 3 (Vùng 30), vùng 4 (Vùng 31), vùng 5 (Vùng 32) và vùng 6 (Vùng 33): đủ 6 vùng TOPIK 5. Số vùng của TOPIK 6 chưa chốt, phải hỏi chủ dự án trước khi làm.
 - Trước khi phát hành thật: đổi nguồn giọng đọc sang dịch vụ có giấy phép rõ ràng.

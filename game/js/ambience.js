@@ -1,6 +1,6 @@
 // Âm thanh môi trường, tiếng bước chân và tiếng con vật, tất cả tự tổng hợp bằng WebAudio (không có file thu sẵn)
 const Ambience = (() => {
-  let X = null, out = null, wet = null, step1 = null, N = {}, beds = [], evs = [], rid = null, level = 0, scan = 0, near = 0, alt = 1;
+  let X = null, out = null, wet = null, step1 = null, N = {}, beds = [], evs = [], rid = null, level = 0, scan = 0, near = 0, alt = 1, lsec = -1;
   const R = (a, b) => a + Math.random() * (b - a), pick = a => a[Math.floor(Math.random() * a.length)];
 
   // beds: tiếng nền kéo dài. [loại, độ to] hoặc [loại, độ to, x, y, bán kính] nếu phát ra từ một chỗ; 'water' to dần khi lại gần nước.
@@ -37,7 +37,8 @@ const Ambience = (() => {
     sejong: { beds: [['wind', .6], ['city', .3], ['water', .6, 'lap']], ev: [['bus', 18, 36, .5], ['sparrow', 5, 13, .7], ['duck', 14, 30, .5], ['bikebell', 16, 34, .5]] },
     gwangju: { beds: [['wind', 1], ['crowd', .7], ['water', .7, 'lap']], ev: [['leaves', 5, 12, .8], ['magpie', 12, 26, .6], ['gayageum', 26, 50, .4], ['trainwhistle', 38, 70, .4]] },
     cheongju: { beds: [['wind', .8], ['water', .7, 'stream']], ev: [['chime', 9, 20, .6], ['snowfall', 12, 26, .6], ['duck', 14, 30, .5], ['jingle', 16, 34, .4]] },
-    mokpo: { beds: [['wind', .7], ['water', 1.2, 'sea']], ev: [['gull', 5, 12, .9], ['horn', 24, 44, .6], ['cable', 12, 24, .5], ['snowfall', 16, 34, .4]] }
+    mokpo: { beds: [['wind', .7], ['water', 1.2, 'sea']], ev: [['gull', 5, 12, .9], ['horn', 24, 44, .6], ['cable', 12, 24, .5], ['snowfall', 16, 34, .4]] },
+    goheung: { beds: [['wind', .6], ['water', 1.1, 'sea']], ev: [['sparrow', 5, 12, .7], ['gull', 9, 20, .6], ['robot', 20, 40, .35], ['horn', 45, 80, .3]] }
   };
 
   // ───── nguyên liệu ─────
@@ -140,6 +141,9 @@ const Ambience = (() => {
     whale(v) { const g = spot(v * .06, 5, undefined, 1); note(g, 180, 0, 2.8, 1, { f2: [330, 210, 420, 260], atk: .5, curve: 'lin' }); note(g, 361, 0, 2.8, .3, { f2: [662, 421, 842, 521], atk: .5, curve: 'lin' }); },
     hammer(v) { const g = spot(v * .06, 3, undefined, .7); for (let i = 0, n = 3 + Math.random() * 3 | 0; i < n; i++) { bellAt(g, 840, .5, .35, i * .46); puff(g, 'bandpass', 2400, 1, i * .46, .04, .8); } },
     firework(v) { const g = spot(v * .2, 5, undefined, .9); note(g, 500, 0, .7, .06, { f2: 1700, atk: .1 }); puff(g, 'lowpass', 520, .5, .8, 1.1, 1.3, { f2: 90, kind: 'brown' }); for (let i = 0; i < 26; i++) puff(g, 'highpass', 3800, .5, 1 + Math.random() * 1.2, .03, R(.05, .22)); },
+    // tên lửa: tiếng nổ khai hỏa rồi ầm ầm kéo dài, xa dần
+    launch(v) { const g = spot(v * .3, 16, 0, .7); puff(g, 'lowpass', 300, .5, 0, 13, 1.1, { f2: 70, kind: 'brown', atk: .5 }); puff(g, 'bandpass', 900, .5, .3, 10, .22, { f2: 260, kind: 'pink', atk: 1 }); for (let i = 0; i < 22; i++) puff(g, 'bandpass', R(300, 900), 1.2, 1 + i * .42 + R(0, .2), .16, R(.08, .2) * (1 - i / 26), { f2: 160 }); },
+    beep(v) { const g = spot(v * .07, 1, 0, .3); note(g, 880, 0, .14, .8, { type: 'triangle' }); },
     thunder(v) { const g = spot(v * .3, 7, undefined, .8); puff(g, 'lowpass', 240, .5, 0, 5, 1.1, { f2: 60, kind: 'brown', atk: .35 }); puff(g, 'lowpass', 340, .5, .7, 3, .7, { f2: 70, kind: 'brown', atk: .2 }); },
     drip(v) { const g = spot(v * .06, 1), f = R(900, 1700); note(g, f, 0, .09, 1, { f2: f * 1.7 }); },
     splash(v) { const g = spot(v * .09, 2); puff(g, 'bandpass', 1300, .7, 0, .45, 1, { f2: 500 }); for (let i = 0; i < 5; i++) { const f = R(700, 1500); note(g, f, .15 + i * .07, .06, .4, { f2: f * 1.6 }); } },
@@ -152,7 +156,7 @@ const Ambience = (() => {
   // hệ số cân độ to, tính từ độ to đo được của từng tiếng (OfflineAudioContext)
   const CAL = {
     bed: { wind: 0.72, sea: 0.29, lap: 1.06, stream: 1.14, fountain: 0.46, rain: 0.46, city: 0.27, crowd: 3.91, cicada: 2.67, reeds: 1.37, motor: 0.44, sizzle: 0.51, wheel: 1.29, press: 1.96 },
-    ev: { sparrow: 1.78, skylark: 1.63, cuckoo: 0.6, magpie: 6.67, gull: 1.18, crow: 3, duck: 2.4, crane: 2.61, dove: 0.51, owl: 0.45, cricket: 2.08, frog: 1.97, dog: 1.69, cat: 1.6, horse: 1, squeak: 2.4, chime: 1.28, bell: 0.35, drum: 0.95, janggu: 1.38, gayageum: 0.79, jingle: 2.06, clink: 3.16, bikebell: 1.71, school: 1.56, subway: 1.5, dingdong: 1.09, chimeup: 1.24, robot: 2.22, car: 0.53, bus: 0.52, scooter: 1.54, plane: 0.78, train: 1.26, railbike: 4.07, trainwhistle: 0.92, cable: 7.69, turbine: 4.29, horn: 0.64, whale: 0.49, hammer: 2.67, firework: 2.37, thunder: 1.19, drip: 1.67, splash: 2.55, leaves: 3.33, mist: 1.56, ski: 1.67, snowfall: 2.4 },
+    ev: { sparrow: 1.78, skylark: 1.63, cuckoo: 0.6, magpie: 6.67, gull: 1.18, crow: 3, duck: 2.4, crane: 2.61, dove: 0.51, owl: 0.45, cricket: 2.08, frog: 1.97, dog: 1.69, cat: 1.6, horse: 1, squeak: 2.4, chime: 1.28, bell: 0.35, drum: 0.95, janggu: 1.38, gayageum: 0.79, jingle: 2.06, clink: 3.16, bikebell: 1.71, school: 1.56, subway: 1.5, dingdong: 1.09, chimeup: 1.24, robot: 2.22, car: 0.53, bus: 0.52, scooter: 1.54, plane: 0.78, train: 1.26, railbike: 4.07, trainwhistle: 0.92, cable: 7.69, turbine: 4.29, horn: 0.64, whale: 0.49, hammer: 2.67, firework: 2.37, launch: 1.1, beep: 1, thunder: 1.19, drip: 1.67, splash: 2.55, leaves: 3.33, mist: 1.56, ski: 1.67, snowfall: 2.4 },
     step: { stone: 1.27, wood: 1.21, grass: 2.5, dirt: 1.71, sand: 4.17, snow: 6.36, puddle: 2 }
   };
   const LOUD = 2.7; // độ to chung của tiếng môi trường so với giọng đọc và nhạc
@@ -174,7 +178,7 @@ const Ambience = (() => {
   }
 
   // tiếng con vật khi người chơi chạm vào
-  const PET = { dog: 'dog', cat: 'cat', pigeon: 'dove', ducks: 'duck', gull: 'gull', sparrows: 'sparrow', kkachi: 'magpie', horse: 'horse', crane: 'crane', pjfrog: 'frog', jikbakguri: 'sparrow', cheongdungori: 'duck', cjmandarin: 'duck', waegari: 'crane', ulegret: 'crane', mpcormorant: 'crow', streetcat: 'cat', kitten: 'cat', jindo: 'dog', seal: 'dog', tortoise: 'drip', hermit: 'drip', jamjari: 'leaves', sjhedgehog: 'leaves' };
+  const PET = { dog: 'dog', cat: 'cat', pigeon: 'dove', ducks: 'duck', gull: 'gull', sparrows: 'sparrow', kkachi: 'magpie', horse: 'horse', crane: 'crane', pjfrog: 'frog', jikbakguri: 'sparrow', cheongdungori: 'duck', cjmandarin: 'duck', waegari: 'crane', ulegret: 'crane', mpcormorant: 'crow', nrwhiteeye: 'sparrow', streetcat: 'cat', kitten: 'cat', jindo: 'dog', seal: 'dog', tortoise: 'drip', hermit: 'drip', jamjari: 'leaves', sjhedgehog: 'leaves' };
   function pet(kind) { if (!X) return; if (level <= .01) return; play(PET[kind] || 'squeak', 1.5); }
 
   // ───── điều khiển ─────
@@ -195,6 +199,8 @@ const Ambience = (() => {
       scan = .25; if (beds.some(b => b.water)) near = waterNear(P);
       for (const b of beds) { let v = b.v; if (b.water) v *= .1 + .9 * near * near; else if (b.x !== undefined) v *= Math.max(0, 1 - Math.hypot(P.x - b.x, P.y - b.y) / b.rad) ** 1.4; b.g.gain.setTargetAtTime(v, X.currentTime, .35); }
     }
+    // Goheung: mười tiếng bíp đếm ngược rồi tên lửa khai hỏa, khớp với hình
+    if (r === 'goheung') { const u = Math.floor(nrLaunchT(performance.now() / 1000)); if (u !== lsec) { if (lsec >= 0) { if (u === NRL.ign) play('launch', 1); else if (u >= NRL.go - 10 && u < NRL.ign) play('beep', 1); } lsec = u; } } else lsec = -1;
     for (const e of evs) if ((e.t -= dt) <= 0) { e.t = R(e.a, e.b); play(e.k, e.v); }
   }
   return { attach, update, step, play, CAL, pet, MAP, EV, BED, STEP, enter, get level() { return level; }, get near() { return near; }, get out() { return out; } };

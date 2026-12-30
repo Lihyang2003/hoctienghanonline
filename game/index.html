@@ -135,9 +135,12 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 
 /* hộp thoại */
 .modal{position:fixed;inset:0;z-index:30;background:rgba(30,20,35,.5);display:grid;place-items:center;padding:12px max(12px,var(--sr)) 12px max(12px,var(--sl))}
-.panel{background:#fff;border-radius:24px;padding:18px 22px;width:min(680px,94vw);max-height:92vh;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.3);animation:pin .25s ease-out;touch-action:pan-y}
+.panel{background:#fff;border-radius:24px;padding:18px 22px;width:min(680px,94vw);max-height:92vh;max-height:92dvh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.3);animation:pin .25s ease-out;touch-action:pan-y}
+/* phần giữa cuộn được; đầu (.bk-h) và hàng nút (.row cuối) luôn đứng yên */
+.panel>*{flex:none}.panel>.pb{flex:0 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin}
+.panel>.pb+.row{margin:0 -22px -18px;padding:10px 22px 14px;border-top:1px solid var(--line);background:inherit}
 .panel h3{margin:0;font-size:20px;font-weight:800}
-#pop .panel{width:min(420px,90vw);text-align:center}
+#pop .panel{width:min(420px,90vw);text-align:center}#pop .pb{padding-bottom:12px}#dlg .pb{padding-bottom:12px}
 #pop .tag{display:inline-block;background:#e6f7f2;color:var(--jaded);font-weight:700;font-size:13px;border-radius:10px;padding:4px 10px}
 .huge{font-size:clamp(36px,7vw,54px);line-height:1.2;margin-top:6px}
 #pop .vi{font-size:18px}
@@ -187,7 +190,8 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 #cert .seal{font:20px "Jua",sans-serif;color:#fff;background:var(--bad);width:70px;height:70px;border-radius:50%;display:grid;place-items:center;margin:0 auto 6px;transform:rotate(-8deg)}
 #cert h3{font-size:24px}
 #cert .who{font-size:22px;font-weight:800;color:var(--pink);margin:6px 0}
-#cert p{margin:6px 0;color:#5a4a55}
+#cert p{margin:6px 0;color:#5a4a55}#cert .pb{padding-bottom:10px}#cert .pb+.row{border-top-color:#eadbc2;background:#fff6e6}#cert [data-close]{min-width:180px}
+#set .pb{padding-bottom:12px}#help .pb{padding-bottom:12px}
 
 /* màn học */
 #lesson{position:fixed;inset:0;z-index:10;background:linear-gradient(160deg,#fff 0%,#fff2f6 60%,#ffe9f0 100%);display:flex;flex-direction:column;padding:var(--st) var(--sr) 0 var(--sl);overflow:hidden;touch-action:manipulation}
@@ -265,8 +269,8 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 .ov{display:block;flex-basis:100%;font-size:13px;color:#0f7d67;font-weight:600}
 .opt{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px;padding:6px 14px;min-height:44px}
 .opt small{display:inline}
-.bub{max-height:100%;overflow:auto;scrollbar-width:none}
-.bub::-webkit-scrollbar{display:none}
+.bub{max-height:100%;display:flex;flex-direction:column}.bub>*{flex:none}.bub>.bb{flex:0 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin}
+.ncard,.card{flex:0 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin}.learn>.row,.note>.row,.build>.row{flex:none}
 .hintline:empty{min-height:0;margin:0}
 .bub.reply{padding:12px 18px}
 .reply .ctx{margin-bottom:4px}
@@ -334,6 +338,7 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 #rot{display:none}
 @media (orientation:portrait) and (max-width:820px){#rot{display:grid;position:fixed;inset:0;z-index:99;background:var(--ink);color:#fff;place-items:center;text-align:center;padding:30px}#rot .ph2{width:54px;height:92px;border:4px solid #fff;border-radius:12px;margin:0 auto 18px;animation:turn 2s ease-in-out infinite}#rot b{font-size:20px}#rot p{color:#d9c9d3;margin:6px 0 0}}
 @media (max-height:340px){.lz-top{height:44px}.card{padding:12px 22px}.bub{padding:12px 16px}.row{margin-top:8px}}
+@media (max-height:440px){.regs,.tabs{scrollbar-width:none;padding-bottom:0}.regs::-webkit-scrollbar,.tabs::-webkit-scrollbar{display:none}#book .panel{padding:10px 18px 0}#book .pb{padding-bottom:10px}#book .bk-sub{display:none}#help .panel,#set .panel{padding-top:10px}#cert .panel{padding-top:10px}#cert .seal{width:56px;height:56px;font-size:17px}}
 #loading{position:fixed;inset:0;z-index:50;background:#fff4f7;display:grid;place-items:center;font:22px "Jua",sans-serif;color:var(--pink)}
 
 @keyframes shake{0%,100%{transform:none}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
@@ -404,10 +409,10 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 <div id="toast" hidden></div>
 
 <div class="modal" id="pop" hidden><div class="panel pc"></div></div>
-<div class="modal" id="dlg" hidden><div class="panel"><p class="msg"></p><div class="row"><span class="sp"></span><button class="btn ghost" data-close>Thôi</button><button class="btn pri" data-ok>OK</button></div></div></div>
+<div class="modal" id="dlg" hidden><div class="panel"><div class="pb"><p class="msg"></p></div><div class="row"><span class="sp"></span><button class="btn ghost" data-close>Thôi</button><button class="btn pri" data-ok>OK</button></div></div></div>
 <div class="modal" id="book" hidden><div class="panel">
   <div class="bk-h"><h3>Sổ từ</h3><small></small><span class="sp"></span><button class="btn pri" id="bk-rev">Ôn nhanh</button><button class="ib ghost" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
-  <div class="regs"></div><div class="tabs"></div><div class="bk-sub"></div><div class="wgrid"></div>
+  <div class="regs"></div><div class="tabs"></div><div class="bk-sub"></div><div class="pb"><div class="wgrid"></div></div>
 </div></div>
 <div class="modal" id="map" hidden><div class="panel">
   <div class="bk-h"><h3></h3><small></small><span class="sp"></span><button class="ib ghost" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
@@ -415,13 +420,13 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 </div></div>
 <div class="modal" id="set" hidden><div class="panel" style="width:min(480px,92vw)">
   <div class="bk-h"><h3>Cài đặt</h3><span class="sp"></span><button class="ib ghost" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
-  <div class="opts2"></div>
-  <p class="voice"></p>
+  <div class="pb"><div class="opts2"></div>
+  <p class="voice"></p></div>
   <div class="row"><button class="btn ghost" id="b-test-voice">Thử giọng đọc</button><span class="sp"></span><button class="btn warn" id="b-reset">Xoá tiến trình</button></div>
 </div></div>
 <div class="modal" id="help" hidden><div class="panel">
   <div class="bk-h"><h3>Hướng dẫn</h3><small>TOPIK 1 · Làng và Chợ</small><span class="sp"></span><button class="ib ghost" data-close aria-label="Đóng"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
-  <p style="margin:8px 0 0;font-size:14px;color:#5a4a55">Mỗi vùng có 4 chủ đề. Học xong thì thi thử để nhận giấy chứng nhận. Đường phía đông của làng dẫn sang Khu chợ (Vùng 2).</p>
+  <div class="pb"><p style="margin:8px 0 0;font-size:14px;color:#5a4a55">Mỗi vùng có 4 chủ đề. Học xong thì thi thử để nhận giấy chứng nhận. Đường phía đông của làng dẫn sang Khu chợ (Vùng 2).</p>
   <div class="help">
     <div>
       <h4>Đi lại và nói chuyện</h4>
@@ -451,16 +456,16 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
       <div class="hl2"><span class="sym" style="background:#17a085">◎</span>Ô tròn là bản đồ quanh bạn. Chạm vào để xem bản đồ cả vùng</div>
       <div class="hl2"><span class="sym" style="background:#2b2230">⚙</span>Cài đặt: phiên âm, nghĩa tiếng Việt, giọng đọc, nhạc</div>
     </div>
-  </div>
+  </div></div>
   <div class="row"><span class="sp"></span><button class="btn pri" data-close>Đã hiểu</button></div>
 </div></div>
 <div class="modal" id="cert" hidden><div class="panel">
-  <div class="seal">합격</div>
+  <div class="pb"><div class="seal">합격</div>
   <h3>Giấy chứng nhận</h3>
   <p class="who"></p>
   <p>Đã hoàn thành <b>Vùng <span class="cnum">1</span> · <span class="cname">Làng Hoa Anh Đào</span></b> <span class="cko"></span> (TOPIK <span class="clv">1</span>): <span class="ctop"></span>.</p>
   <p><span class="cby"></span> · <span class="date"></span></p>
-  <p class="cnext" style="font-weight:700;color:#17a085"></p>
+  <p class="cnext" style="font-weight:700;color:#17a085"></p></div>
   <div class="row"><span class="sp"></span><button class="btn pri" data-close>Tiếp tục</button><span class="sp"></span></div>
 </div></div>
 
@@ -499,6 +504,7 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 <script src="js/gwangju.js"></script>
 <script src="js/cheongju.js"></script>
 <script src="js/mokpo.js"></script>
+<script src="js/goheung.js"></script>
 <script src="js/hangul.js"></script>
 <script src="js/art.js"></script>
 <script src="js/art_market.js"></script>
@@ -532,6 +538,7 @@ button:focus-visible,input:focus-visible+i{outline:3px solid var(--gold);outline
 <script src="js/art_gwangju.js"></script>
 <script src="js/art_cheongju.js"></script>
 <script src="js/art_mokpo.js"></script>
+<script src="js/art_goheung.js"></script>
 <script src="js/world.js"></script>
 <script src="js/scene3d.js"></script>
 <script src="js/ambience.js"></script>

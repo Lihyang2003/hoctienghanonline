@@ -115,7 +115,7 @@ const Lesson = (() => {
     body.classList.add('say');
     body.innerHTML = `<div class="por"></div>
       <div class="bub"><div class="who">${esc(NPCS[L.npc].name)} <span>${esc(NPCS[L.npc].ko)}</span></div>
-        <div class="ko big" data-a="spk">${esc(ln.ko)}</div>${romHTML(ln.rom)}${viHTML(ln.vi)}
+        <div class="bb"><div class="ko big" data-a="spk">${esc(ln.ko)}</div>${romHTML(ln.rom)}${viHTML(ln.vi)}</div>
         <div class="row">${spkBtns()}<span class="sp"></span><button class="btn pri" data-a="next">Tiếp</button></div></div>
       ${st.pic ? '<div class="pic"></div>' : ''}`;
     body.querySelector('.por').appendChild(portrait(L.npc, true));
@@ -132,7 +132,7 @@ const Lesson = (() => {
     body.innerHTML = `<div class="por"></div>
       <div class="bub reply">${last ? `<div class="ctx"><b>${esc(last.ko)}</b><span>${esc(last.vi)}</span></div>` : ''}
         <div class="ins">Bạn nói gì? <span>${esc(st.h || '')}</span><button class="ib sm peekall" data-a="rvi">Xem nghĩa</button></div>
-        <div class="opts">${opts.map((o, i) => `<button class="opt" data-a="reply" data-i="${i}"><b>${esc(o.ko)}</b>${romOn() ? `<small>${esc(o.rom)}</small>` : ''}<span class="ov" hidden>${esc(o.vi)}</span></button>`).join('')}</div>
+        <div class="bb"><div class="opts">${opts.map((o, i) => `<button class="opt" data-a="reply" data-i="${i}"><b>${esc(o.ko)}</b>${romOn() ? `<small>${esc(o.rom)}</small>` : ''}<span class="ov" hidden>${esc(o.vi)}</span></button>`).join('')}</div></div>
         <div class="hintline" aria-live="polite"></div></div>
       <div class="por me"></div>`;
     body.querySelector('.por').appendChild(portrait(L.npc, false));

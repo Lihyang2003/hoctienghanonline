@@ -48,6 +48,7 @@ VOICES = {
     'curatorbaek': (F, 2, 6), 'poetmoon': (F, -4, -2), 'singerim': (F, -10, -18), 'profkwon': (M, -4, -6), 'gogumaoh': (H, -8, -12),
     'doctorseong': (M, 0, 2), 'counselorna': (F, -2, -4), 'researcherpyo': (M, 4, 6), 'guidejin': (F, -8, -14), 'sweeperguk': (H, -6, -10),
     'diplomatyoo': (F, -6, -10), 'mentorthu': (F, 2, 4), 'fisherseo': (H, -4, -8), 'teacherbang': (M, 0, 2), 'captainmo': (H, -2, -6),
+    'rocketeerok': (F, 4, 2), 'mentortak': (M, 4, 4), 'rescuechiefma': (F, 0, -8), 'teachergeum': (H, 2, 2), 'directorban': (M, -6, -10),
 }
 SLOW = -34  # đọc chậm: giảm thêm
 
@@ -102,6 +103,9 @@ def pack(clips, name, kbps):
 
 async def main():
     lines = json.load(open(os.path.join(ROOT, 'tools', 'voice_lines.json'), encoding='utf-8'))
+    # `gen_voice.py --only goheung`: chỉ tạo và ghép các vùng nêu tên, giữ nguyên giọng của vùng khác
+    only = sys.argv[sys.argv.index('--only') + 1:] if '--only' in sys.argv else []
+    if only: lines = [ln for ln in lines if ln['region'] in only]
     os.makedirs(CACHE, exist_ok=True); os.makedirs(OUT, exist_ok=True)
     sem = asyncio.Semaphore(6)
     jobs = []
@@ -114,10 +118,13 @@ async def main():
     print('tts jobs', len(jobs))
     await asyncio.gather(*jobs)
     files, reg, clips = [], {}, {}
+    if only:
+        old = json.load(open(os.path.join(OUT, 'voice.json'), encoding='utf-8'))
+        files, reg, clips = old['f'], old['reg'], old['c']
     for R in sorted({ln['region'] for ln in lines}):
         group = [ln for ln in lines if ln['region'] == R and os.path.exists(ln['n']) and os.path.exists(ln['s'])]
-        fn, fs = len(files), len(files) + 1
-        files += [f'v_{R}.mp3', f'v_{R}_s.mp3']
+        if f'v_{R}.mp3' not in files: files += [f'v_{R}.mp3', f'v_{R}_s.mp3']
+        fn = files.index(f'v_{R}.mp3'); fs = fn + 1
         reg[R] = [fn]
         pn = pack([(ln['key'], ln['n']) for ln in group], f'v_{R}', 40)
         ps = pack([(ln['key'], ln['s']) for ln in group], f'v_{R}_s', 32)
