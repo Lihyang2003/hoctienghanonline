@@ -591,6 +591,7 @@ Bản đồ 2400×1080 mùa đông có tuyết rơi: trời xám nhạt, núi Bu
 | Artifact bản 0.35 | DevOps | Version 1798601392-2d8b, 145 file | 2026-12-30 |
 | Bản 0.36 | Frontend | Bảng “Chọn vùng” (5 cấp TOPIK, thẻ từng vùng ghi chủ đề và tiến độ), mở từ trang chủ, màn chào và nút tên vùng trong game; bỏ hộp hỏi “chưa thi xong” ở cổng; sửa câu chữ Hướng dẫn và Giấy chứng nhận. Vùng mới tự có trong bảng | 2026-12-30 |
 | Kiểm tra 0.36 | Tester | Người mới vào thẳng TOPIK 3, đổi vùng trong game sang TOPIK 5 và mở bài học ngay, đổi ý ở màn chào sang TOPIK 2, qua cổng không bị hỏi, 33 điểm xuất phát đều đứng được, 0 lỗi; xem ở 915×412 và 667×330. Chưa thử trên điện thoại thật | 2026-12-30 |
+| Artifact bản 0.36 | DevOps | Version 1798605958-6244, 145 file | 2026-12-30 |
 
 ## Log phê duyệt (chỉ con người)
 | Cổng | Kết quả | Người duyệt | Ngày | Ghi chú |
